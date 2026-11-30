@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 91.13,
+ "capital": 89.15,
  "positions": [
-  {
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "sens": "ACHAT",
-   "entree": 0.54536,
-   "stop": 0.54336,
-   "objectif": 0.54934,
-   "unites": 1000,
-   "risque": 1.83,
-   "marge": 24.96,
-   "reel": true,
-   "ouvert_le": "2026-11-30T06:45+00:00",
-   "t_entree": 1796021041,
-   "t_reel": 1796021149
-  },
   {
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
@@ -110,24 +95,29 @@
    "ferme_le": "2026-11-30T01:10+00:00",
    "frais_nuit": 0.02,
    "resultat": -1.98
+  },
+  {
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "sens": "ACHAT",
+   "entree": 0.54536,
+   "stop": 0.54336,
+   "objectif": 0.54934,
+   "unites": 1000,
+   "risque": 1.83,
+   "marge": 24.96,
+   "reel": true,
+   "ouvert_le": "2026-11-30T06:45+00:00",
+   "t_entree": 1796021041,
+   "t_reel": 1796021149,
+   "sortie": 0.5432011054992676,
+   "motif": "Stop touché",
+   "ferme_le": "2026-11-30T12:30+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.98
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T07:35+00:00",
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "prix": 0.54481,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T07:40+00:00",
    "marche": "NZDUSD",
@@ -1001,6 +991,21 @@
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
    "prix": 0.54357,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T12:30+00:00",
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "prix": 0.54348,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -3004,15 +3009,19 @@
   {
    "quand": "2026-11-30T12:25+00:00",
    "valeur": 88.49
+  },
+  {
+   "quand": "2026-11-30T12:30+00:00",
+   "valeur": 88.08
   }
  ],
- "valeur": 88.49,
+ "valeur": 88.08,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T12:25+00:00",
+ "mis_a_jour": "2026-11-30T12:30+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Dollar néo-zélandais / Dollar",
  "regle": "Dollar néo-zélandais / Dollar seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
