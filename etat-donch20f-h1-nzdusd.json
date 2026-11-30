@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 93.2,
- "positions": [],
+ "positions": [
+  {
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "sens": "VENTE",
+   "entree": 0.54443,
+   "stop": 0.54521,
+   "objectif": 0.54289,
+   "unites": 1000,
+   "risque": 0.71,
+   "marge": 24.94,
+   "reel": true,
+   "ouvert_le": "2026-11-30T08:00+00:00",
+   "t_entree": 1796025602,
+   "t_reel": 1796025626
+  }
+ ],
  "historique": [
   {
    "marche": "NZDUSD",
@@ -164,21 +180,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-27T18:20+00:00",
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "prix": 0.54651,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-27T18:25+00:00",
    "marche": "NZDUSD",
@@ -1062,6 +1063,19 @@
    "raisons": [
     "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T08:00+00:00",
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "prix": 0.54448,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -2837,15 +2851,19 @@
   {
    "quand": "2026-11-30T07:55+00:00",
    "valeur": 93.2
+  },
+  {
+   "quand": "2026-11-30T08:00+00:00",
+   "valeur": 92.97
   }
  ],
- "valeur": 93.2,
+ "valeur": 92.97,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T07:55+00:00",
+ "mis_a_jour": "2026-11-30T08:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Dollar néo-zélandais / Dollar",
  "regle": "Dollar néo-zélandais / Dollar seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
