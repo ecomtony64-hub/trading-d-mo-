@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 86.13,
- "positions": [
-  {
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "sens": "ACHAT",
-   "entree": 84.31,
-   "stop": 83.44,
-   "objectif": 86.04,
-   "unites": 4,
-   "risque": 3.18,
-   "marge": 30.92,
-   "reel": true,
-   "ouvert_le": "2026-11-30T13:30+00:00",
-   "t_entree": 1796044806,
-   "t_reel": 1796045411
-  }
- ],
+ "capital": 82.87,
+ "positions": [],
  "historique": [
   {
    "marche": "PETROLE",
@@ -177,25 +161,29 @@
    "ferme_le": "2026-11-30T13:15+00:00",
    "frais_nuit": 0.0,
    "resultat": -2.92
+  },
+  {
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "sens": "ACHAT",
+   "entree": 84.31,
+   "stop": 83.44,
+   "objectif": 86.04,
+   "unites": 4,
+   "risque": 3.18,
+   "marge": 30.92,
+   "reel": true,
+   "ouvert_le": "2026-11-30T13:30+00:00",
+   "t_entree": 1796044806,
+   "t_reel": 1796045411,
+   "sortie": 83.425,
+   "motif": "Stop touché",
+   "ferme_le": "2026-11-30T17:40+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -3.26
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T12:55+00:00",
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "prix": 83.9,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T13:00+00:00",
    "marche": "PETROLE",
@@ -1109,6 +1097,21 @@
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T17:55+00:00",
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "prix": 83.44,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -3369,15 +3372,19 @@
   {
    "quand": "2026-11-30T17:50+00:00",
    "valeur": 83.44
+  },
+  {
+   "quand": "2026-11-30T17:55+00:00",
+   "valeur": 82.87
   }
  ],
- "valeur": 83.44,
+ "valeur": 82.87,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T17:50+00:00",
+ "mis_a_jour": "2026-11-30T17:55+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Pétrole WTI (risque fort)",
  "regle": "Pétrole WTI seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
