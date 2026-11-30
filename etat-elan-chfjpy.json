@@ -41,19 +41,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T06:45+00:00",
-   "marche": "CHFJPY",
-   "nom": "Franc suisse / Yen",
-   "prix": 190.28,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "TRADE",
-   "sens": "VENTE",
-   "raisons": [],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T06:50+00:00",
    "marche": "CHFJPY",
    "nom": "Franc suisse / Yen",
@@ -947,6 +934,21 @@
    "marche": "CHFJPY",
    "nom": "Franc suisse / Yen",
    "prix": 190.308,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 54.64 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T11:45+00:00",
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "prix": 190.284,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -2910,15 +2912,19 @@
   {
    "quand": "2026-11-30T11:40+00:00",
    "valeur": 103.5
+  },
+  {
+   "quand": "2026-11-30T11:45+00:00",
+   "valeur": 103.64
   }
  ],
- "valeur": 103.5,
+ "valeur": 103.64,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T11:40+00:00",
+ "mis_a_jour": "2026-11-30T11:45+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Franc suisse / Yen (risque fort)",
  "regle": "Franc suisse / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
