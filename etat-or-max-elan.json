@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 188.0,
+ "capital": 178.04,
  "positions": [
   {
    "marche": "OR",
    "nom": "Or",
    "sens": "ACHAT",
-   "entree": 3666.8,
-   "stop": 3642.9,
-   "objectif": 3714.5,
-   "unites": 0.45,
-   "risque": 9.85,
-   "marge": 75.69,
+   "entree": 3641.6,
+   "stop": 3618.3,
+   "objectif": 3688.1,
+   "unites": 0.46,
+   "risque": 9.82,
+   "marge": 76.89,
    "reel": true,
-   "ouvert_le": "2026-11-30T13:35+00:00",
-   "t_entree": 1796045098,
-   "t_reel": 1796045702
+   "ouvert_le": "2026-11-30T14:20+00:00",
+   "t_entree": 1796047797,
+   "t_reel": 1796048402
   }
  ],
  "historique": [
@@ -250,24 +250,29 @@
    "ferme_le": "2026-11-30T13:55+00:00",
    "frais_nuit": 0.0,
    "resultat": -9.88
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3666.8,
+   "stop": 3642.9,
+   "objectif": 3714.5,
+   "unites": 0.45,
+   "risque": 9.85,
+   "marge": 75.69,
+   "reel": true,
+   "ouvert_le": "2026-11-30T13:35+00:00",
+   "t_entree": 1796045098,
+   "t_reel": 1796045702,
+   "sortie": 3642.7000000000003,
+   "motif": "Stop touché",
+   "ferme_le": "2026-11-30T14:05+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -9.96
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T09:25+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3680.0,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 1 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T09:30+00:00",
    "marche": "OR",
@@ -1145,6 +1150,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 1 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T14:20+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3641.1,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4388,16 +4406,20 @@
   {
    "quand": "2026-11-30T14:15+00:00",
    "valeur": 179.0
+  },
+  {
+   "quand": "2026-11-30T14:20+00:00",
+   "valeur": 177.83
   }
  ],
  "risque_trade": 10.0,
- "valeur": 179.0,
+ "valeur": 177.83,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T14:15+00:00",
+ "mis_a_jour": "2026-11-30T14:20+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Élan 24 h (risque fort) (risque max)",
  "regle": "Or seulement. Le prix a bougé de plus de 0,3 % en 24 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
