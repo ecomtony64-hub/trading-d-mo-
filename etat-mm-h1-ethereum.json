@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 93.24,
+ "capital": 92.29,
  "positions": [
   {
    "marche": "ETHEREUM",
    "nom": "Ethereum",
-   "sens": "VENTE",
-   "entree": 1644.9,
-   "stop": 1669.3,
-   "objectif": 1596.1,
+   "sens": "ACHAT",
+   "entree": 1663.0,
+   "stop": 1636.4,
+   "objectif": 1716.3,
    "unites": 0.04,
-   "risque": 0.9,
-   "marge": 30.23,
+   "risque": 0.98,
+   "marge": 30.49,
    "reel": true,
-   "ouvert_le": "2026-11-30T22:05+00:00",
-   "t_entree": 1796076306,
-   "t_reel": 1796076318
+   "ouvert_le": "2026-11-30T22:20+00:00",
+   "t_entree": 1796077207,
+   "t_reel": 1796077218
   }
  ],
  "historique": [
@@ -235,24 +235,29 @@
    "ferme_le": "2026-11-30T13:45+00:00",
    "frais_nuit": 0.0,
    "resultat": -0.88
+  },
+  {
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "sens": "VENTE",
+   "entree": 1644.9,
+   "stop": 1669.3,
+   "objectif": 1596.1,
+   "unites": 0.04,
+   "risque": 0.9,
+   "marge": 30.23,
+   "reel": true,
+   "ouvert_le": "2026-11-30T22:05+00:00",
+   "t_entree": 1796076306,
+   "t_reel": 1796076318,
+   "sortie": 1670.8,
+   "motif": "Stop touché",
+   "ferme_le": "2026-11-30T22:15+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -0.95
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T17:25+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1639.7,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T17:30+00:00",
    "marche": "ETHEREUM",
@@ -1134,6 +1139,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T22:20+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1659.3,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3605,15 +3623,19 @@
   {
    "quand": "2026-11-30T22:15+00:00",
    "valeur": 92.73
+  },
+  {
+   "quand": "2026-11-30T22:20+00:00",
+   "valeur": 92.15
   }
  ],
- "valeur": 92.73,
+ "valeur": 92.15,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T22:15+00:00",
+ "mis_a_jour": "2026-11-30T22:20+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Ethereum",
  "regle": "Ethereum seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
