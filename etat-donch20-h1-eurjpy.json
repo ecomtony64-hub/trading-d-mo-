@@ -45,21 +45,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T13:10+00:00",
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "prix": 173.902,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T13:15+00:00",
    "marche": "EURJPY",
    "nom": "Euro / Yen",
@@ -934,6 +919,21 @@
    "marche": "EURJPY",
    "nom": "Euro / Yen",
    "prix": 173.653,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "prix": 173.659,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -3204,6 +3204,10 @@
   },
   {
    "quand": "2026-11-30T18:00+00:00",
+   "valeur": 97.63
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
    "valeur": 97.63
   },
   {

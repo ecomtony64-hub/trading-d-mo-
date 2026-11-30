@@ -165,22 +165,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T13:10+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 159.632,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Discours Ueda (BOJ) ce matin, hausse de taux en decembre evoquee : contre la tendance haussiere",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T13:15+00:00",
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
@@ -1072,6 +1056,21 @@
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
    "prix": 159.672,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Discours Ueda (BOJ) ce matin, hausse de taux en decembre evoquee : contre la tendance haussiere"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 159.669,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -3342,6 +3341,10 @@
   },
   {
    "quand": "2026-11-30T18:00+00:00",
+   "valeur": 100.5
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
    "valeur": 100.5
   },
   {

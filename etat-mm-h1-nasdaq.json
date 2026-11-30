@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-11-30T13:10+00:00",
-   "marche": "NASDAQ",
-   "nom": "Nasdaq 100 (États-Unis)",
-   "prix": 26726.4,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T13:15+00:00",
    "marche": "NASDAQ",
    "nom": "Nasdaq 100 (États-Unis)",
@@ -894,6 +879,21 @@
    "marche": "NASDAQ",
    "nom": "Nasdaq 100 (États-Unis)",
    "prix": 27123.7,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
+   "marche": "NASDAQ",
+   "nom": "Nasdaq 100 (États-Unis)",
+   "prix": 27120.5,
    "jour": "RANGE",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -3164,6 +3164,10 @@
   },
   {
    "quand": "2026-11-30T18:00+00:00",
+   "valeur": 100.0
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
    "valeur": 100.0
   },
   {

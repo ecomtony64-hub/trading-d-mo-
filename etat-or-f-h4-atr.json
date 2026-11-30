@@ -185,21 +185,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T13:10+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3672.7,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T13:15+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1074,6 +1059,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3668.8,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3669.1,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -4509,10 +4509,14 @@
   {
    "quand": "2026-11-30T18:05+00:00",
    "valeur": 116.57
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
+   "valeur": 116.49
   }
  ],
  "risque_trade": 5.0,
- "valeur": 116.57,
+ "valeur": 116.49,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

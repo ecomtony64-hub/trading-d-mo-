@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 91.53,
- "positions": [],
+ "positions": [
+  {
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "sens": "ACHAT",
+   "entree": 0.9284,
+   "stop": 0.9072,
+   "objectif": 0.9707,
+   "unites": 70,
+   "risque": 1.36,
+   "marge": 29.75,
+   "reel": true,
+   "ouvert_le": "2026-11-30T18:05+00:00",
+   "t_entree": 1796061945,
+   "t_reel": 1796061954
+  }
+ ],
  "historique": [
   {
    "marche": "XRP",
@@ -104,22 +120,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T13:10+00:00",
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "prix": 0.9403,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h.",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T13:15+00:00",
    "marche": "XRP",
@@ -1022,6 +1022,19 @@
    "raisons": [
     "Pas de tendance claire sur le graphique de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "prix": 0.9246,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3289,9 +3302,13 @@
   {
    "quand": "2026-11-30T18:05+00:00",
    "valeur": 91.53
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
+   "valeur": 91.29
   }
  ],
- "valeur": 91.53,
+ "valeur": 91.29,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

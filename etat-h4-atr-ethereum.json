@@ -123,22 +123,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T13:10+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1655.7,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h.",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T13:15+00:00",
    "marche": "ETHEREUM",
    "nom": "Ethereum",
@@ -1033,6 +1017,21 @@
    "marche": "ETHEREUM",
    "nom": "Ethereum",
    "prix": 1636.6,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1636.8,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -3303,6 +3302,10 @@
   },
   {
    "quand": "2026-11-30T18:00+00:00",
+   "valeur": 89.75
+  },
+  {
+   "quand": "2026-11-30T18:05+00:00",
    "valeur": 89.75
   },
   {
