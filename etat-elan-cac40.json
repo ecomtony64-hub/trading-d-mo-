@@ -15,25 +15,25 @@
    "reel": true,
    "ouvert_le": "2026-11-26T10:50+00:00",
    "t_entree": 1795689300
+  },
+  {
+   "marche": "CAC40",
+   "nom": "CAC 40 (France)",
+   "sens": "ACHAT",
+   "entree": 8164.3,
+   "stop": 8136.7,
+   "objectif": 8219.6,
+   "unites": 0.1,
+   "risque": 2.76,
+   "marge": 40.81,
+   "reel": true,
+   "ouvert_le": "2026-11-30T16:15+00:00",
+   "t_entree": 1796054400,
+   "t_reel": 1796055310
   }
  ],
  "historique": [],
  "analyses": [
-  {
-   "quand": "2026-11-30T11:20+00:00",
-   "marche": "CAC40",
-   "nom": "CAC 40 (France)",
-   "prix": 8167.7,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T11:25+00:00",
    "marche": "CAC40",
@@ -917,6 +917,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T16:15+00:00",
+   "marche": "CAC40",
+   "nom": "CAC 40 (France)",
+   "prix": 8162.5,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3092,15 +3105,19 @@
   {
    "quand": "2026-11-30T16:10+00:00",
    "valeur": 102.66
+  },
+  {
+   "quand": "2026-11-30T16:15+00:00",
+   "valeur": 101.93
   }
  ],
- "valeur": 102.66,
+ "valeur": 101.93,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T16:10+00:00",
+ "mis_a_jour": "2026-11-30T16:15+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · CAC 40 (France) (risque fort)",
  "regle": "CAC 40 (France) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
