@@ -85,22 +85,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T14:10+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.4265,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "PIB Canada (annonce rouge) 13h30 UTC : fenetre 30 min"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T14:15+00:00",
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
@@ -982,6 +966,21 @@
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
    "prix": 1.42753,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T19:05+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.42677,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -3305,6 +3304,10 @@
   {
    "quand": "2026-11-30T19:00+00:00",
    "valeur": 95.16
+  },
+  {
+   "quand": "2026-11-30T19:05+00:00",
+   "valeur": 95.16
   }
  ],
  "valeur": 95.16,
@@ -3313,7 +3316,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T19:00+00:00",
+ "mis_a_jour": "2026-11-30T19:05+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Dollar / Dollar canadien",
  "regle": "Dollar / Dollar canadien seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
