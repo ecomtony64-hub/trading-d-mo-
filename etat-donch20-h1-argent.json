@@ -16,25 +16,25 @@
    "ouvert_le": "2026-11-27T15:30+00:00",
    "t_entree": 1795792806,
    "t_reel": 1795793418
+  },
+  {
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "sens": "VENTE",
+   "entree": 43.162,
+   "stop": 43.741,
+   "objectif": 42.006,
+   "unites": 8,
+   "risque": 4.25,
+   "marge": 31.72,
+   "reel": true,
+   "ouvert_le": "2026-11-30T15:00+00:00",
+   "t_entree": 1796050215,
+   "t_reel": 1796050827
   }
  ],
  "historique": [],
  "analyses": [
-  {
-   "quand": "2026-11-30T10:05+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 44.025,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T10:10+00:00",
    "marche": "ARGENT",
@@ -918,6 +918,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T15:00+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 43.17,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3033,15 +3046,19 @@
   {
    "quand": "2026-11-30T14:55+00:00",
    "valeur": 94.99
+  },
+  {
+   "quand": "2026-11-30T15:00+00:00",
+   "valeur": 94.97
   }
  ],
- "valeur": 94.99,
+ "valeur": 94.97,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T14:55+00:00",
+ "mis_a_jour": "2026-11-30T15:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Argent (métal)",
  "regle": "Argent (métal) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
