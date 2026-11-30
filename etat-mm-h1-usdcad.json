@@ -91,21 +91,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T07:20+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.42595,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 30.53 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T07:25+00:00",
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
@@ -987,6 +972,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 30.56 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T12:20+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.42846,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 30.57 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -2971,15 +2971,19 @@
   {
    "quand": "2026-11-30T12:15+00:00",
    "valeur": 104.87
+  },
+  {
+   "quand": "2026-11-30T12:20+00:00",
+   "valeur": 105.08
   }
  ],
- "valeur": 104.87,
+ "valeur": 105.08,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T12:15+00:00",
+ "mis_a_jour": "2026-11-30T12:20+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar / Dollar canadien",
  "regle": "Dollar / Dollar canadien seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
