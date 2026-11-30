@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 95.37,
+ "capital": 98.82,
  "positions": [
-  {
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "sens": "VENTE",
-   "entree": 174.306,
-   "stop": 174.606,
-   "objectif": 173.707,
-   "unites": 1000,
-   "risque": 1.72,
-   "marge": 33.33,
-   "reel": true,
-   "ouvert_le": "2026-11-30T09:45+00:00",
-   "t_entree": 1796031903,
-   "t_reel": 1796031923
-  },
   {
    "marche": "EURJPY",
    "nom": "Euro / Yen",
@@ -91,24 +76,29 @@
    "ferme_le": "2026-11-30T09:10+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.53
+  },
+  {
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "sens": "VENTE",
+   "entree": 174.306,
+   "stop": 174.606,
+   "objectif": 173.707,
+   "unites": 1000,
+   "risque": 1.72,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-11-30T09:45+00:00",
+   "t_entree": 1796031903,
+   "t_reel": 1796031923,
+   "sortie": 173.707,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-11-30T15:00+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 3.45
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T10:10+00:00",
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "prix": 174.223,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T10:15+00:00",
    "marche": "EURJPY",
@@ -982,6 +972,21 @@
    "marche": "EURJPY",
    "nom": "Euro / Yen",
    "prix": 173.74,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T15:05+00:00",
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "prix": 173.604,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -3109,15 +3114,19 @@
   {
    "quand": "2026-11-30T15:00+00:00",
    "valeur": 98.74
+  },
+  {
+   "quand": "2026-11-30T15:05+00:00",
+   "valeur": 99.83
   }
  ],
- "valeur": 98.74,
+ "valeur": 99.83,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T15:00+00:00",
+ "mis_a_jour": "2026-11-30T15:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Euro / Yen (risque fort)",
  "regle": "Euro / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
