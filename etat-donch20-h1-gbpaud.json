@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 101.41,
- "positions": [
-  {
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "sens": "ACHAT",
-   "entree": 1.97572,
-   "stop": 1.9724,
-   "objectif": 1.98236,
-   "unites": 1000,
-   "risque": 2.01,
-   "marge": 59.9,
-   "reel": true,
-   "ouvert_le": "2026-11-30T09:00+00:00",
-   "t_entree": 1796029209,
-   "t_reel": 1796029225
-  }
- ],
+ "capital": 99.27,
+ "positions": [],
  "historique": [
   {
    "marche": "GBPAUD",
@@ -58,24 +42,29 @@
    "ferme_le": "2026-11-27T11:40+00:00",
    "frais_nuit": 0.0,
    "resultat": -2.2
+  },
+  {
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "sens": "ACHAT",
+   "entree": 1.97572,
+   "stop": 1.9724,
+   "objectif": 1.98236,
+   "unites": 1000,
+   "risque": 2.01,
+   "marge": 59.9,
+   "reel": true,
+   "ouvert_le": "2026-11-30T09:00+00:00",
+   "t_entree": 1796029209,
+   "t_reel": 1796029225,
+   "sortie": 1.9722,
+   "motif": "Stop touché",
+   "ferme_le": "2026-11-30T14:40+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.14
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T09:50+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.97648,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T09:55+00:00",
    "marche": "GBPAUD",
@@ -989,6 +978,21 @@
    "marche": "GBPAUD",
    "nom": "Livre / Dollar australien",
    "prix": 1.97327,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T14:45+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.97275,
    "jour": "HAUSSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -3096,15 +3100,19 @@
   {
    "quand": "2026-11-30T14:40+00:00",
    "valeur": 99.92
+  },
+  {
+   "quand": "2026-11-30T14:45+00:00",
+   "valeur": 99.27
   }
  ],
- "valeur": 99.92,
+ "valeur": 99.27,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T14:40+00:00",
+ "mis_a_jour": "2026-11-30T14:45+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Livre / Dollar australien",
  "regle": "Livre / Dollar australien seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
