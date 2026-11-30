@@ -141,21 +141,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T15:50+00:00",
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "prix": 89.3,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T15:55+00:00",
    "marche": "BRENT",
    "nom": "Pétrole Brent",
@@ -1033,6 +1018,21 @@
   },
   {
    "quand": "2026-11-30T20:40+00:00",
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "prix": 88.33,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T20:45+00:00",
    "marche": "BRENT",
    "nom": "Pétrole Brent",
    "prix": 88.33,
@@ -3439,6 +3439,10 @@
   {
    "quand": "2026-11-30T20:40+00:00",
    "valeur": 94.63
+  },
+  {
+   "quand": "2026-11-30T20:45+00:00",
+   "valeur": 94.63
   }
  ],
  "valeur": 94.63,
@@ -3447,7 +3451,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T20:40+00:00",
+ "mis_a_jour": "2026-11-30T20:45+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Pétrole Brent (risque fort)",
  "regle": "Pétrole Brent seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
