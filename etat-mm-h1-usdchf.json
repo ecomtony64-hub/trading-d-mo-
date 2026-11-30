@@ -31,6 +31,21 @@
    "ouvert_le": "2026-11-30T17:10+00:00",
    "t_entree": 1796058604,
    "t_reel": 1796058625
+  },
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.84209,
+   "stop": 0.84041,
+   "objectif": 0.84544,
+   "unites": 1000,
+   "risque": 1.83,
+   "marge": 30.63,
+   "reel": true,
+   "ouvert_le": "2026-11-30T21:10+00:00",
+   "t_entree": 1796073004,
+   "t_reel": 1796073018
   }
  ],
  "historique": [
@@ -235,21 +250,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T16:15+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.84262,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T16:20+00:00",
    "marche": "USDCHF",
@@ -1131,6 +1131,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T21:10+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.84144,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3546,15 +3559,19 @@
   {
    "quand": "2026-11-30T21:05+00:00",
    "valeur": 113.5
+  },
+  {
+   "quand": "2026-11-30T21:10+00:00",
+   "valeur": 112.77
   }
  ],
- "valeur": 113.5,
+ "valeur": 112.77,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T21:05+00:00",
+ "mis_a_jour": "2026-11-30T21:10+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar / Franc suisse",
  "regle": "Dollar / Franc suisse seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
