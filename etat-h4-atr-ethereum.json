@@ -16,6 +16,21 @@
    "ouvert_le": "2026-11-30T06:45+00:00",
    "t_entree": 1796021140,
    "t_reel": 1796021152
+  },
+  {
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "sens": "ACHAT",
+   "entree": 1664.3,
+   "stop": 1625.2,
+   "objectif": 1742.4,
+   "unites": 0.04,
+   "risque": 1.43,
+   "marge": 30.45,
+   "reel": true,
+   "ouvert_le": "2026-11-30T10:50+00:00",
+   "t_entree": 1796035813,
+   "t_reel": 1796035823
   }
  ],
  "historique": [
@@ -98,21 +113,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-27T21:05+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1665.1,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-27T21:10+00:00",
    "marche": "ETHEREUM",
@@ -994,6 +994,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T10:50+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1660.6,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -2905,15 +2918,19 @@
   {
    "quand": "2026-11-30T10:45+00:00",
    "valeur": 92.22
+  },
+  {
+   "quand": "2026-11-30T10:50+00:00",
+   "valeur": 92.02
   }
  ],
- "valeur": 92.22,
+ "valeur": 92.02,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T10:45+00:00",
+ "mis_a_jour": "2026-11-30T10:50+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Ethereum",
  "regle": "Ethereum seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
