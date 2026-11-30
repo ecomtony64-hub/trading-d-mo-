@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 102.55,
+ "capital": 106.35,
  "positions": [
-  {
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "sens": "ACHAT",
-   "entree": 0.83648,
-   "stop": 0.83472,
-   "objectif": 0.84,
-   "unites": 1000,
-   "risque": 1.93,
-   "marge": 30.47,
-   "reel": true,
-   "ouvert_le": "2026-11-27T15:35+00:00",
-   "t_entree": 1795793704,
-   "t_reel": 1795793723
-  },
   {
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
@@ -46,6 +31,21 @@
    "ouvert_le": "2026-11-30T08:20+00:00",
    "t_entree": 1796026805,
    "t_reel": 1796026829
+  },
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.84038,
+   "stop": 0.83879,
+   "objectif": 0.84356,
+   "unites": 1000,
+   "risque": 1.74,
+   "marge": 30.6,
+   "reel": true,
+   "ouvert_le": "2026-11-30T13:10+00:00",
+   "t_entree": 1796044204,
+   "t_reel": 1796044224
   }
  ],
  "historique": [
@@ -187,24 +187,29 @@
    "ferme_le": "2026-11-30T08:15+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.41
+  },
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.83648,
+   "stop": 0.83472,
+   "objectif": 0.84,
+   "unites": 1000,
+   "risque": 1.93,
+   "marge": 30.47,
+   "reel": true,
+   "ouvert_le": "2026-11-27T15:35+00:00",
+   "t_entree": 1795793704,
+   "t_reel": 1795793723,
+   "sortie": 0.84,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-11-30T13:05+00:00",
+   "frais_nuit": 0.05,
+   "resultat": 3.8
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T08:15+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.83837,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T08:20+00:00",
    "marche": "USDCHF",
@@ -1086,6 +1091,19 @@
    "raisons": [
     "Compte trop petit : le courtier demanderait 30.59 € de garantie pour cette position."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T13:10+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.84013,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3113,15 +3131,19 @@
   {
    "quand": "2026-11-30T13:05+00:00",
    "valeur": 110.72
+  },
+  {
+   "quand": "2026-11-30T13:10+00:00",
+   "valeur": 111.81
   }
  ],
- "valeur": 110.72,
+ "valeur": 111.81,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T13:05+00:00",
+ "mis_a_jour": "2026-11-30T13:10+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar / Franc suisse",
  "regle": "Dollar / Franc suisse seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
