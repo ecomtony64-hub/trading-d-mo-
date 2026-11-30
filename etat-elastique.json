@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 121.11,
- "positions": [],
+ "positions": [
+  {
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "sens": "ACHAT",
+   "entree": 1.08767,
+   "stop": 1.08493,
+   "objectif": 1.09316,
+   "unites": 1000,
+   "risque": 2.52,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-11-30T16:20+00:00",
+   "t_entree": 1796055540,
+   "t_reel": 1796055600
+  }
+ ],
  "historique": [
   {
    "marche": "EURUSD",
@@ -62,36 +78,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T13:50+00:00",
-   "marche": "EURUSD",
-   "nom": "Euro / Dollar",
-   "prix": 1.08932,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
-  {
-   "quand": "2026-11-30T13:50+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3653.6,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T13:55+00:00",
    "marche": "EURUSD",
@@ -952,6 +938,34 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3667.0,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T16:20+00:00",
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "prix": 1.08755,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T16:20+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3663.4,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -6267,15 +6281,19 @@
   {
    "quand": "2026-11-30T16:15+00:00",
    "valeur": 121.11
+  },
+  {
+   "quand": "2026-11-30T16:20+00:00",
+   "valeur": 121.0
   }
  ],
- "valeur": 121.11,
+ "valeur": 121.0,
  "news": "",
  "methode": "elastique",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T16:15+00:00",
+ "mis_a_jour": "2026-11-30T16:20+00:00",
  "erreur_calendrier": null,
  "nom": "Élastique jour",
  "regle": "Contre-pied quand le prix est très loin de sa moyenne de 20 jours, objectif 2 fois le risque"

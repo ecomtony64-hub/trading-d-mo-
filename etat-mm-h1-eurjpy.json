@@ -174,21 +174,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T11:25+00:00",
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "prix": 174.07,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T11:30+00:00",
    "marche": "EURJPY",
    "nom": "Euro / Yen",
@@ -1061,6 +1046,21 @@
    "marche": "EURJPY",
    "nom": "Euro / Yen",
    "prix": 173.705,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T16:20+00:00",
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "prix": 173.632,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -3248,15 +3248,19 @@
   {
    "quand": "2026-11-30T16:15+00:00",
    "valeur": 98.2
+  },
+  {
+   "quand": "2026-11-30T16:20+00:00",
+   "valeur": 99.04
   }
  ],
- "valeur": 98.2,
+ "valeur": 99.04,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T16:15+00:00",
+ "mis_a_jour": "2026-11-30T16:20+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro / Yen",
  "regle": "Euro / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
