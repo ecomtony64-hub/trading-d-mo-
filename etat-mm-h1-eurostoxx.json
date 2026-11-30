@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 96.1,
+ "capital": 101.17,
  "positions": [
   {
    "marche": "EUROSTOXX",
    "nom": "Euro Stoxx 50 (Europe)",
    "sens": "ACHAT",
-   "entree": 6063.9,
-   "stop": 6036.7,
-   "objectif": 6118.3,
+   "entree": 6152.7,
+   "stop": 6117.4,
+   "objectif": 6223.4,
    "unites": 0.1,
-   "risque": 2.72,
-   "marge": 30.31,
+   "risque": 3.53,
+   "marge": 30.75,
    "reel": true,
-   "ouvert_le": "2026-11-27T14:55+00:00",
-   "t_entree": 1795790385,
-   "t_reel": 1795791325
+   "ouvert_le": "2026-11-30T08:20+00:00",
+   "t_entree": 1796025900,
+   "t_reel": 1796026830
   }
  ],
  "historique": [
@@ -38,24 +38,29 @@
    "ferme_le": "2026-11-27T14:40+00:00",
    "frais_nuit": 0.0,
    "resultat": -3.9
+  },
+  {
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "sens": "ACHAT",
+   "entree": 6063.9,
+   "stop": 6036.7,
+   "objectif": 6118.3,
+   "unites": 0.1,
+   "risque": 2.72,
+   "marge": 30.31,
+   "reel": true,
+   "ouvert_le": "2026-11-27T14:55+00:00",
+   "t_entree": 1795790385,
+   "t_reel": 1795791325,
+   "sortie": 6118.3,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-11-30T08:00+00:00",
+   "frais_nuit": 0.37,
+   "resultat": 5.07
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-27T18:40+00:00",
-   "marche": "EUROSTOXX",
-   "nom": "Euro Stoxx 50 (Europe)",
-   "prix": 6089.2,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-27T18:45+00:00",
    "marche": "EUROSTOXX",
@@ -939,6 +944,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T08:20+00:00",
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "prix": 6150.2,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -2730,15 +2748,19 @@
   {
    "quand": "2026-11-30T08:15+00:00",
    "valeur": 98.26
+  },
+  {
+   "quand": "2026-11-30T08:20+00:00",
+   "valeur": 100.92
   }
  ],
- "valeur": 98.26,
+ "valeur": 100.92,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T08:15+00:00",
+ "mis_a_jour": "2026-11-30T08:20+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro Stoxx 50 (Europe)",
  "regle": "Euro Stoxx 50 (Europe) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
