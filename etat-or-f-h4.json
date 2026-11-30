@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 103.99,
- "positions": [],
+ "positions": [
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3655.6,
+   "stop": 3634.6,
+   "objectif": 3697.5,
+   "unites": 0.27,
+   "risque": 5.19,
+   "marge": 45.31,
+   "reel": true,
+   "ouvert_le": "2026-11-30T20:15+00:00",
+   "t_entree": 1796069098,
+   "t_reel": 1796069701
+  }
+ ],
  "historique": [
   {
    "marche": "OR",
@@ -177,21 +193,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T15:20+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3667.6,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T15:25+00:00",
    "marche": "OR",
@@ -1075,6 +1076,19 @@
    "raisons": [
     "Pas de tendance claire sur le graphique de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T20:15+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3655.1,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4606,16 +4620,20 @@
   {
    "quand": "2026-11-30T20:10+00:00",
    "valeur": 103.99
+  },
+  {
+   "quand": "2026-11-30T20:15+00:00",
+   "valeur": 103.87
   }
  ],
  "risque_trade": 5.0,
- "valeur": 103.99,
+ "valeur": 103.87,
  "news": "",
  "methode": "h4",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T20:10+00:00",
+ "mis_a_jour": "2026-11-30T20:15+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Tendance 4 h (risque fort)",
  "regle": "Or seulement. Tendance du graphique de 4 h seul, objectif 2 fois le risque ; risque 5 % du compte par trade, pause sous 50 € ; 4 trades ouverts au plus"
