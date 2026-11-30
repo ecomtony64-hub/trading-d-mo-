@@ -16,6 +16,21 @@
    "ouvert_le": "2026-11-30T09:20+00:00",
    "t_entree": 1796030412,
    "t_reel": 1796030417
+  },
+  {
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "sens": "VENTE",
+   "entree": 1645.4,
+   "stop": 1668.0,
+   "objectif": 1600.3,
+   "unites": 0.04,
+   "risque": 0.83,
+   "marge": 30.22,
+   "reel": true,
+   "ouvert_le": "2026-11-30T13:40+00:00",
+   "t_entree": 1796046009,
+   "t_reel": 1796046013
   }
  ],
  "historique": [
@@ -200,21 +215,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T08:45+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1656.0,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T08:50+00:00",
    "marche": "ETHEREUM",
@@ -1111,6 +1111,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T13:40+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1646.2,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3162,15 +3175,19 @@
   {
    "quand": "2026-11-30T13:35+00:00",
    "valeur": 95.61
+  },
+  {
+   "quand": "2026-11-30T13:40+00:00",
+   "valeur": 95.28
   }
  ],
- "valeur": 95.61,
+ "valeur": 95.28,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T13:35+00:00",
+ "mis_a_jour": "2026-11-30T13:40+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Ethereum (risque fort)",
  "regle": "Ethereum seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
