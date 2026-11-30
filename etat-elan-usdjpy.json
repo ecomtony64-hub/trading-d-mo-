@@ -5,22 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-11-30T15:55+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 159.743,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
-    "Discours Ueda (BOJ) ce matin, hausse de taux en decembre evoquee : contre la tendance haussiere"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T16:00+00:00",
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
@@ -953,6 +937,22 @@
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
    "prix": 159.559,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
+    "Discours Ueda (BOJ) ce matin, hausse de taux en decembre evoquee : contre la tendance haussiere"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T20:50+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 159.577,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -3361,6 +3361,10 @@
   {
    "quand": "2026-11-30T20:45+00:00",
    "valeur": 100.0
+  },
+  {
+   "quand": "2026-11-30T20:50+00:00",
+   "valeur": 100.0
   }
  ],
  "valeur": 100.0,
@@ -3369,7 +3373,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T20:45+00:00",
+ "mis_a_jour": "2026-11-30T20:50+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar / Yen (risque fort)",
  "regle": "Dollar / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
