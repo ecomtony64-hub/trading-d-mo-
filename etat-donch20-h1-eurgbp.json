@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 95.93,
- "positions": [
-  {
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "sens": "ACHAT",
-   "entree": 0.83527,
-   "stop": 0.8344,
-   "objectif": 0.83701,
-   "unites": 1000,
-   "risque": 1.04,
-   "marge": 33.33,
-   "reel": true,
-   "ouvert_le": "2026-11-30T15:55+00:00",
-   "t_entree": 1796054105,
-   "t_reel": 1796054120
-  }
- ],
+ "capital": 94.8,
+ "positions": [],
  "historique": [
   {
    "marche": "EURGBP",
@@ -98,24 +82,29 @@
    "ferme_le": "2026-11-30T15:55+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.1
+  },
+  {
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "sens": "ACHAT",
+   "entree": 0.83527,
+   "stop": 0.8344,
+   "objectif": 0.83701,
+   "unites": 1000,
+   "risque": 1.04,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-11-30T15:55+00:00",
+   "t_entree": 1796054105,
+   "t_reel": 1796054120,
+   "sortie": 0.834325,
+   "motif": "Stop touché",
+   "ferme_le": "2026-11-30T17:00+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.13
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T12:10+00:00",
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "prix": 0.83504,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T12:15+00:00",
    "marche": "EURGBP",
@@ -1007,6 +996,21 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T17:05+00:00",
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "prix": 0.83431,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
    "alerte": null
   }
@@ -3223,15 +3227,19 @@
   {
    "quand": "2026-11-30T17:00+00:00",
    "valeur": 94.97
+  },
+  {
+   "quand": "2026-11-30T17:05+00:00",
+   "valeur": 94.8
   }
  ],
- "valeur": 94.97,
+ "valeur": 94.8,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T17:00+00:00",
+ "mis_a_jour": "2026-11-30T17:05+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Euro / Livre",
  "regle": "Euro / Livre seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
