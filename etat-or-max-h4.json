@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 91.89,
- "positions": [
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "ACHAT",
-   "entree": 3677.1,
-   "stop": 3672.6,
-   "objectif": 3686.0,
-   "unites": 2.45,
-   "risque": 9.99,
-   "marge": 412.73,
-   "reel": true,
-   "ouvert_le": "2026-11-30T12:15+00:00",
-   "t_entree": 1796040297,
-   "t_reel": 1796040902
-  }
- ],
+ "capital": 78.19,
+ "positions": [],
  "historique": [
   {
    "marche": "OR",
@@ -230,24 +214,29 @@
    "ferme_le": "2026-11-27T18:00+00:00",
    "frais_nuit": 0.18,
    "resultat": -9.85
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3677.1,
+   "stop": 3672.6,
+   "objectif": 3686.0,
+   "unites": 2.45,
+   "risque": 9.99,
+   "marge": 412.73,
+   "reel": true,
+   "ouvert_le": "2026-11-30T12:15+00:00",
+   "t_entree": 1796040297,
+   "t_reel": 1796040902,
+   "sortie": 3670.999951171875,
+   "motif": "Stop touché",
+   "ferme_le": "2026-11-30T12:15+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -13.7
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T07:30+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3691.2,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Impossible de placer un stop logique."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T07:35+00:00",
    "marche": "OR",
@@ -1130,6 +1119,21 @@
    "raisons": [
     "Pas de tendance claire sur le graphique de 4 h.",
     "Un trade a été ouvert sur ce marché il y a moins de 1 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T12:25+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3671.2,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
    ],
    "alerte": null
   }
@@ -4282,10 +4286,14 @@
   {
    "quand": "2026-11-30T12:25+00:00",
    "valeur": 79.54
+  },
+  {
+   "quand": "2026-11-30T12:25+00:00",
+   "valeur": 78.19
   }
  ],
  "risque_trade": 10.0,
- "valeur": 79.54,
+ "valeur": 78.19,
  "news": "",
  "methode": "h4",
  "ratio": 2.0,

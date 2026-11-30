@@ -114,21 +114,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T07:30+00:00",
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "prix": 0.5452,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T07:35+00:00",
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
@@ -986,6 +971,21 @@
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
    "prix": 0.54363,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T12:25+00:00",
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "prix": 0.54357,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -2996,6 +2996,10 @@
   {
    "quand": "2026-11-30T12:20+00:00",
    "valeur": 88.6
+  },
+  {
+   "quand": "2026-11-30T12:25+00:00",
+   "valeur": 88.49
   },
   {
    "quand": "2026-11-30T12:25+00:00",

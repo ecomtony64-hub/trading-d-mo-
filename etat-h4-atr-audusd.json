@@ -94,21 +94,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T07:30+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66335,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T07:35+00:00",
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
@@ -968,6 +953,21 @@
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
    "prix": 0.66076,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T12:25+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.66085,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -2978,6 +2978,10 @@
   {
    "quand": "2026-11-30T12:20+00:00",
    "valeur": 101.47
+  },
+  {
+   "quand": "2026-11-30T12:25+00:00",
+   "valeur": 101.31
   },
   {
    "quand": "2026-11-30T12:25+00:00",
