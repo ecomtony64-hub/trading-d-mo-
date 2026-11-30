@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 90.31,
- "positions": [],
+ "positions": [
+  {
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "sens": "ACHAT",
+   "entree": 5.5843,
+   "stop": 5.5522,
+   "objectif": 5.6483,
+   "unites": 60,
+   "risque": 1.77,
+   "marge": 30.74,
+   "reel": true,
+   "ouvert_le": "2026-11-30T23:20+00:00",
+   "t_entree": 1796080193,
+   "t_reel": 1796080819
+  }
+ ],
  "historique": [
   {
    "marche": "CUIVRE",
@@ -65,21 +81,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T18:20+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.5385,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T18:25+00:00",
    "marche": "CUIVRE",
@@ -963,6 +964,19 @@
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T23:20+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.578,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3482,15 +3496,19 @@
   {
    "quand": "2026-11-30T23:15+00:00",
    "valeur": 90.31
+  },
+  {
+   "quand": "2026-11-30T23:20+00:00",
+   "valeur": 89.96
   }
  ],
- "valeur": 90.31,
+ "valeur": 89.96,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T23:15+00:00",
+ "mis_a_jour": "2026-11-30T23:20+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Cuivre",
  "regle": "Cuivre seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
