@@ -16,26 +16,25 @@
    "ouvert_le": "2026-11-27T17:30+00:00",
    "t_entree": 1795800606,
    "t_reel": 1795800618
+  },
+  {
+   "marche": "SP500",
+   "nom": "S&P 500 (États-Unis)",
+   "sens": "ACHAT",
+   "entree": 7319.4,
+   "stop": 7221.2,
+   "objectif": 7515.8,
+   "unites": 0.1,
+   "risque": 9.02,
+   "marge": 33.59,
+   "reel": true,
+   "ouvert_le": "2026-11-30T15:30+00:00",
+   "t_entree": 1796052611,
+   "t_reel": 1796052626
   }
  ],
  "historique": [],
  "analyses": [
-  {
-   "quand": "2026-11-30T10:35+00:00",
-   "marche": "SP500",
-   "nom": "S&P 500 (États-Unis)",
-   "prix": 7297.5,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T10:40+00:00",
    "marche": "SP500",
@@ -966,6 +965,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T15:30+00:00",
+   "marche": "SP500",
+   "nom": "S&P 500 (États-Unis)",
+   "prix": 7318.8,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3105,15 +3117,19 @@
   {
    "quand": "2026-11-30T15:25+00:00",
    "valeur": 103.12
+  },
+  {
+   "quand": "2026-11-30T15:30+00:00",
+   "valeur": 102.62
   }
  ],
- "valeur": 103.12,
+ "valeur": 102.62,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T15:25+00:00",
+ "mis_a_jour": "2026-11-30T15:30+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · S&P 500 (États-Unis)",
  "regle": "S&P 500 (États-Unis) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
