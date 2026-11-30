@@ -109,21 +109,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T18:50+00:00",
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "prix": 58340.0,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 26.8 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T18:55+00:00",
    "marche": "BITCOIN",
    "nom": "Bitcoin",
@@ -1005,6 +990,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 27.4 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T23:45+00:00",
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "prix": 59585.0,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 27.36 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -3549,9 +3549,13 @@
   {
    "quand": "2026-11-30T23:45+00:00",
    "valeur": 96.39
+  },
+  {
+   "quand": "2026-11-30T23:45+00:00",
+   "valeur": 96.6
   }
  ],
- "valeur": 96.39,
+ "valeur": 96.6,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

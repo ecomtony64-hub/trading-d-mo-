@@ -262,21 +262,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T18:50+00:00",
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "prix": 0.9268,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T18:55+00:00",
    "marche": "XRP",
    "nom": "XRP (Ripple)",
@@ -1150,6 +1135,21 @@
    "marche": "XRP",
    "nom": "XRP (Ripple)",
    "prix": 0.9441,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T23:45+00:00",
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "prix": 0.9437,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -3696,6 +3696,10 @@
   },
   {
    "quand": "2026-11-30T23:40+00:00",
+   "valeur": 91.3
+  },
+  {
+   "quand": "2026-11-30T23:45+00:00",
    "valeur": 91.3
   },
   {

@@ -36,21 +36,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-11-30T18:50+00:00",
-   "marche": "GAZ",
-   "nom": "Gaz naturel",
-   "prix": 3.378,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Stop trop loin du prix (plus de 3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T18:55+00:00",
    "marche": "GAZ",
    "nom": "Gaz naturel",
@@ -910,6 +895,21 @@
    "marche": "GAZ",
    "nom": "Gaz naturel",
    "prix": 3.405,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Trop de risque en jeu : 27.26 € avec ce trade (maximum 20 % du compte au total)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T23:45+00:00",
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "prix": 3.407,
    "jour": "HAUSSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -3472,6 +3472,10 @@
   {
    "quand": "2026-11-30T23:40+00:00",
    "valeur": 105.39
+  },
+  {
+   "quand": "2026-11-30T23:45+00:00",
+   "valeur": 105.02
   },
   {
    "quand": "2026-11-30T23:45+00:00",

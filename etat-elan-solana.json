@@ -321,21 +321,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T18:50+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 70.54,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T18:55+00:00",
    "marche": "SOLANA",
    "nom": "Solana",
@@ -1214,6 +1199,21 @@
    "marche": "SOLANA",
    "nom": "Solana",
    "prix": 72.67,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T23:45+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 72.55,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -3765,9 +3765,13 @@
   {
    "quand": "2026-11-30T23:45+00:00",
    "valeur": 91.07
+  },
+  {
+   "quand": "2026-11-30T23:45+00:00",
+   "valeur": 90.97
   }
  ],
- "valeur": 91.07,
+ "valeur": 90.97,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
