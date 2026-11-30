@@ -16,25 +16,25 @@
    "ouvert_le": "2026-11-27T21:05+00:00",
    "t_entree": 1795813502,
    "t_reel": 1795813504
+  },
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.83926,
+   "stop": 0.83807,
+   "objectif": 0.84164,
+   "unites": 1000,
+   "risque": 1.3,
+   "marge": 30.54,
+   "reel": true,
+   "ouvert_le": "2026-11-30T06:45+00:00",
+   "t_entree": 1796021131,
+   "t_reel": 1796021134
   }
  ],
  "historique": [],
  "analyses": [
-  {
-   "quand": "2026-11-27T17:05+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.83564,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-27T17:10+00:00",
    "marche": "USDCHF",
@@ -922,6 +922,19 @@
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T06:45+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.83901,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -2637,15 +2650,19 @@
   {
    "quand": "2026-11-27T21:55+00:00",
    "valeur": 99.03
+  },
+  {
+   "quand": "2026-11-30T06:45+00:00",
+   "valeur": 101.99
   }
  ],
- "valeur": 99.03,
+ "valeur": 101.99,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-27T21:55+00:00",
+ "mis_a_jour": "2026-11-30T06:45+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar / Franc suisse (risque fort)",
  "regle": "Dollar / Franc suisse seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"

@@ -1,7 +1,8 @@
 {
  "capital_depart": 100.0,
- "capital": 100.0,
- "positions": [
+ "capital": 97.83,
+ "positions": [],
+ "historique": [
   {
    "marche": "GBPAUD",
    "nom": "Livre / Dollar australien",
@@ -15,26 +16,15 @@
    "reel": true,
    "ouvert_le": "2026-11-27T18:30+00:00",
    "t_entree": 1795804205,
-   "t_reel": 1795804206
+   "t_reel": 1795804206,
+   "sortie": 1.9732399999999999,
+   "motif": "Stop touché",
+   "ferme_le": "2026-11-30T01:40+00:00",
+   "frais_nuit": 0.06,
+   "resultat": -2.17
   }
  ],
- "historique": [],
  "analyses": [
-  {
-   "quand": "2026-11-27T17:05+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.9717,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-27T17:10+00:00",
    "marche": "GBPAUD",
@@ -947,6 +937,21 @@
    "sens": null,
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T06:45+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.97046,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
    "alerte": null
   }
@@ -2663,15 +2668,19 @@
   {
    "quand": "2026-11-27T21:55+00:00",
    "valeur": 100.54
+  },
+  {
+   "quand": "2026-11-30T06:45+00:00",
+   "valeur": 97.83
   }
  ],
- "valeur": 100.54,
+ "valeur": 97.83,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-27T21:55+00:00",
+ "mis_a_jour": "2026-11-30T06:45+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Livre / Dollar australien (risque fort)",
  "regle": "Livre / Dollar australien seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"

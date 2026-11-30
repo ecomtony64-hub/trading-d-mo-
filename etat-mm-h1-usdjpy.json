@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 99.3,
+ "capital": 98.28,
  "positions": [
   {
    "marche": "USDJPY",
@@ -31,21 +31,6 @@
    "ouvert_le": "2026-11-27T13:00+00:00",
    "t_entree": 1795784402,
    "t_reel": 1795784423
-  },
-  {
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "sens": "ACHAT",
-   "entree": 159.536,
-   "stop": 159.374,
-   "objectif": 159.86,
-   "unites": 1000,
-   "risque": 0.93,
-   "marge": 30.47,
-   "reel": true,
-   "ouvert_le": "2026-11-27T17:00+00:00",
-   "t_entree": 1795798802,
-   "t_reel": 1795798824
   }
  ],
  "historique": [
@@ -127,24 +112,29 @@
    "ferme_le": "2026-11-27T09:20+00:00",
    "frais_nuit": 0.0,
    "resultat": 1.2
+  },
+  {
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "sens": "ACHAT",
+   "entree": 159.536,
+   "stop": 159.374,
+   "objectif": 159.86,
+   "unites": 1000,
+   "risque": 0.93,
+   "marge": 30.47,
+   "reel": true,
+   "ouvert_le": "2026-11-27T17:00+00:00",
+   "t_entree": 1795798802,
+   "t_reel": 1795798824,
+   "sortie": 159.3665,
+   "motif": "Stop touché",
+   "ferme_le": "2026-11-30T02:45+00:00",
+   "frais_nuit": 0.05,
+   "resultat": -1.02
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-27T17:05+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 159.497,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-27T17:10+00:00",
    "marche": "USDJPY",
@@ -1027,6 +1017,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 30.48 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T06:45+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 159.666,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Discours Ueda (BOJ) ce matin, hausse de taux en decembre evoquee : contre la tendance haussiere"
    ],
    "alerte": null
   }
@@ -2743,15 +2748,19 @@
   {
    "quand": "2026-11-27T21:55+00:00",
    "valeur": 100.05
+  },
+  {
+   "quand": "2026-11-30T06:45+00:00",
+   "valeur": 100.43
   }
  ],
- "valeur": 100.05,
+ "valeur": 100.43,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-27T21:55+00:00",
+ "mis_a_jour": "2026-11-30T06:45+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar / Yen",
  "regle": "Dollar / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
