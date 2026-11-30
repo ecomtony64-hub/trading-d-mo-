@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 100.47,
+ "capital": 101.98,
  "positions": [
   {
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
    "sens": "VENTE",
-   "entree": 0.66393,
-   "stop": 0.66475,
-   "objectif": 0.66228,
+   "entree": 0.66208,
+   "stop": 0.66306,
+   "objectif": 0.66012,
    "unites": 1000,
-   "risque": 0.75,
-   "marge": 30.4,
+   "risque": 0.9,
+   "marge": 30.31,
    "reel": true,
-   "ouvert_le": "2026-11-30T06:45+00:00",
-   "t_entree": 1796021041,
-   "t_reel": 1796021157
+   "ouvert_le": "2026-11-30T09:30+00:00",
+   "t_entree": 1796030999,
+   "t_reel": 1796031028
   }
  ],
  "historique": [
@@ -196,24 +196,29 @@
    "ferme_le": "2026-11-27T15:00+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.53
+  },
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "VENTE",
+   "entree": 0.66393,
+   "stop": 0.66475,
+   "objectif": 0.66228,
+   "unites": 1000,
+   "risque": 0.75,
+   "marge": 30.4,
+   "reel": true,
+   "ouvert_le": "2026-11-30T06:45+00:00",
+   "t_entree": 1796021041,
+   "t_reel": 1796021157,
+   "sortie": 0.66228,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-11-30T09:29+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 1.51
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-27T19:50+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66498,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-27T19:55+00:00",
    "marche": "AUDUSD",
@@ -1095,6 +1100,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-11-30T09:30+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.66212,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -2942,15 +2960,19 @@
   {
    "quand": "2026-11-30T09:25+00:00",
    "valeur": 101.71
+  },
+  {
+   "quand": "2026-11-30T09:30+00:00",
+   "valeur": 101.81
   }
  ],
- "valeur": 101.71,
+ "valeur": 101.81,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-11-30T09:25+00:00",
+ "mis_a_jour": "2026-11-30T09:30+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar australien / Dollar",
  "regle": "Dollar australien / Dollar seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
