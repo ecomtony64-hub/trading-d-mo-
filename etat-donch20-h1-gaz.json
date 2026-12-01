@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 103.17,
- "positions": [],
+ "positions": [
+  {
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "sens": "ACHAT",
+   "entree": 3.462,
+   "stop": 3.437,
+   "objectif": 3.513,
+   "unites": 90,
+   "risque": 2.1,
+   "marge": 28.5,
+   "reel": true,
+   "ouvert_le": "2026-12-01T13:10+00:00",
+   "t_entree": 1796130006,
+   "t_reel": 1796130617
+  }
+ ],
  "historique": [
   {
    "marche": "GAZ",
@@ -65,21 +81,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T08:15+00:00",
-   "marche": "GAZ",
-   "nom": "Gaz naturel",
-   "prix": 3.436,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T08:20+00:00",
    "marche": "GAZ",
@@ -963,6 +964,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T13:10+00:00",
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "prix": 3.456,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4158,15 +4172,19 @@
   {
    "quand": "2026-12-01T13:05+00:00",
    "valeur": 103.17
+  },
+  {
+   "quand": "2026-12-01T13:10+00:00",
+   "valeur": 102.68
   }
  ],
- "valeur": 103.17,
+ "valeur": 102.68,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T13:05+00:00",
+ "mis_a_jour": "2026-12-01T13:10+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Gaz naturel",
  "regle": "Gaz naturel seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 129.13,
- "positions": [],
+ "positions": [
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "VENTE",
+   "entree": 3689.8,
+   "stop": 3718.7,
+   "objectif": 3631.9,
+   "unites": 0.37,
+   "risque": 9.82,
+   "marge": 62.56,
+   "reel": true,
+   "ouvert_le": "2026-12-01T13:10+00:00",
+   "t_entree": 1796129999,
+   "t_reel": 1796130602
+  }
+ ],
  "historique": [
   {
    "marche": "OR",
@@ -63,21 +79,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T08:15+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3673.8,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : la moyenne de 20 bougies croise celle de 50 sur le graphique 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T08:20+00:00",
    "marche": "OR",
@@ -961,6 +962,19 @@
    "raisons": [
     "Pas de signal : la moyenne de 20 bougies croise celle de 50 sur le graphique 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T13:10+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3689.9,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5316,16 +5330,20 @@
   {
    "quand": "2026-12-01T13:05+00:00",
    "valeur": 129.13
+  },
+  {
+   "quand": "2026-12-01T13:10+00:00",
+   "valeur": 128.98
   }
  ],
  "risque_trade": 10.0,
- "valeur": 129.13,
+ "valeur": 128.98,
  "news": "",
  "methode": "c:mm20-50-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T13:05+00:00",
+ "mis_a_jour": "2026-12-01T13:10+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Moyennes 20/50 1 h (risque max)",
  "regle": "Or seulement. La moyenne de 20 bougies croise celle de 50 sur le graphique 1 h, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
