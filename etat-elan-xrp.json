@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 94.54,
+ "capital": 93.79,
  "positions": [
   {
    "marche": "XRP",
@@ -36,16 +36,16 @@
    "marche": "XRP",
    "nom": "XRP (Ripple)",
    "sens": "ACHAT",
-   "entree": 0.9626,
-   "stop": 0.9524,
-   "objectif": 0.9829,
+   "entree": 0.9559,
+   "stop": 0.9463,
+   "objectif": 0.9752,
    "unites": 70,
-   "risque": 0.65,
-   "marge": 30.73,
+   "risque": 0.62,
+   "marge": 30.54,
    "reel": true,
-   "ouvert_le": "2026-12-01T10:05+00:00",
-   "t_entree": 1796119507,
-   "t_reel": 1796119512
+   "ouvert_le": "2026-12-01T13:20+00:00",
+   "t_entree": 1796131210,
+   "t_reel": 1796131212
   }
  ],
  "historique": [
@@ -425,24 +425,29 @@
    "ferme_le": "2026-12-01T09:30+00:00",
    "frais_nuit": 0.04,
    "resultat": 1.56
+  },
+  {
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "sens": "ACHAT",
+   "entree": 0.9626,
+   "stop": 0.9524,
+   "objectif": 0.9829,
+   "unites": 70,
+   "risque": 0.65,
+   "marge": 30.73,
+   "reel": true,
+   "ouvert_le": "2026-12-01T10:05+00:00",
+   "t_entree": 1796119507,
+   "t_reel": 1796119512,
+   "sortie": 0.9509000000000001,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T13:15+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -0.75
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T08:25+00:00",
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "prix": 0.9508,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T08:30+00:00",
    "marche": "XRP",
@@ -1324,6 +1329,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T13:20+00:00",
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "prix": 0.9522,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4527,15 +4545,19 @@
   {
    "quand": "2026-12-01T13:15+00:00",
    "valeur": 94.87
+  },
+  {
+   "quand": "2026-12-01T13:20+00:00",
+   "valeur": 94.1
   }
  ],
- "valeur": 94.87,
+ "valeur": 94.1,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T13:15+00:00",
+ "mis_a_jour": "2026-12-01T13:20+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · XRP (Ripple) (risque fort)",
  "regle": "XRP (Ripple) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
