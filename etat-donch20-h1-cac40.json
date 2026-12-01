@@ -42,21 +42,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:55+00:00",
-   "marche": "CAC40",
-   "nom": "CAC 40 (France)",
-   "prix": 8197.9,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T12:00+00:00",
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
@@ -928,6 +913,21 @@
   },
   {
    "quand": "2026-12-01T16:46+00:00",
+   "marche": "CAC40",
+   "nom": "CAC 40 (France)",
+   "prix": 8215.2,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:50+00:00",
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
    "prix": 8215.2,
@@ -4314,6 +4314,10 @@
   {
    "quand": "2026-12-01T16:46+00:00",
    "valeur": 101.08
+  },
+  {
+   "quand": "2026-12-01T16:50+00:00",
+   "valeur": 101.08
   }
  ],
  "valeur": 101.08,
@@ -4322,7 +4326,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T16:46+00:00",
+ "mis_a_jour": "2026-12-01T16:50+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · CAC 40 (France)",
  "regle": "CAC 40 (France) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
