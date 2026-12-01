@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-01T14:05+00:00",
    "t_entree": 1796133907,
    "t_reel": 1796133921
+  },
+  {
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "sens": "ACHAT",
+   "entree": 60721.0,
+   "stop": 60044.0,
+   "objectif": 62077.0,
+   "unites": 0.001,
+   "risque": 0.62,
+   "marge": 27.92,
+   "reel": true,
+   "ouvert_le": "2026-12-01T18:40+00:00",
+   "t_entree": 1796150409,
+   "t_reel": 1796150426
   }
  ],
  "historique": [
@@ -238,21 +253,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T13:45+00:00",
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "prix": 60626.0,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T13:50+00:00",
    "marche": "BITCOIN",
@@ -1136,6 +1136,19 @@
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T18:40+00:00",
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "prix": 60659.0,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4599,15 +4612,19 @@
   {
    "quand": "2026-12-01T18:35+00:00",
    "valeur": 96.18
+  },
+  {
+   "quand": "2026-12-01T18:40+00:00",
+   "valeur": 96.22
   }
  ],
- "valeur": 96.18,
+ "valeur": 96.22,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T18:35+00:00",
+ "mis_a_jour": "2026-12-01T18:40+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Bitcoin",
  "regle": "Bitcoin seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
