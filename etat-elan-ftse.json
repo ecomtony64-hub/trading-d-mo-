@@ -21,21 +21,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-01T05:00+00:00",
-   "marche": "FTSE",
-   "nom": "FTSE 100 (Londres)",
-   "prix": 10695.2,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T05:05+00:00",
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
@@ -910,6 +895,21 @@
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
    "prix": 10754.5,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 64.44 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T09:55+00:00",
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "prix": 10756.0,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -3953,15 +3953,19 @@
   {
    "quand": "2026-12-01T09:50+00:00",
    "valeur": 104.93
+  },
+  {
+   "quand": "2026-12-01T09:55+00:00",
+   "valeur": 105.12
   }
  ],
- "valeur": 104.93,
+ "valeur": 105.12,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T09:50+00:00",
+ "mis_a_jour": "2026-12-01T09:55+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · FTSE 100 (Londres) (risque fort)",
  "regle": "FTSE 100 (Londres) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
