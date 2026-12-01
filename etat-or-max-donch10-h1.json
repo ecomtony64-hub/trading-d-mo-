@@ -45,6 +45,21 @@
    "ouvert_le": "2026-12-01T16:00+00:00",
    "t_entree": 1796140196,
    "t_reel": 1796140801
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "VENTE",
+   "entree": 3621.9,
+   "stop": 3650.5,
+   "objectif": 3564.7,
+   "unites": 0.37,
+   "risque": 9.75,
+   "marge": 61.67,
+   "reel": true,
+   "ouvert_le": "2026-12-01T18:10+00:00",
+   "t_entree": 1796147999,
+   "t_reel": 1796148601
   }
  ],
  "historique": [
@@ -284,22 +299,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T13:15+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3691.4,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu).",
-    "Déjà 4 trade(s) ouvert(s) sur ce compte."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T13:20+00:00",
    "marche": "OR",
@@ -1217,6 +1216,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T18:10+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3622.0,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5816,16 +5828,20 @@
   {
    "quand": "2026-12-01T18:05+00:00",
    "valeur": 122.88
+  },
+  {
+   "quand": "2026-12-01T18:10+00:00",
+   "valeur": 122.41
   }
  ],
  "risque_trade": 10.0,
- "valeur": 122.88,
+ "valeur": 122.41,
  "news": "",
  "methode": "c:donch10-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T18:05+00:00",
+ "mis_a_jour": "2026-12-01T18:10+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Cassure 10 bougies 1 h (risque max)",
  "regle": "Or seulement. Le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
