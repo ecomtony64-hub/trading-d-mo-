@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 100.16,
- "positions": [],
+ "positions": [
+  {
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "sens": "ACHAT",
+   "entree": 1708.2,
+   "stop": 1681.6,
+   "objectif": 1761.4,
+   "unites": 0.04,
+   "risque": 0.98,
+   "marge": 31.28,
+   "reel": true,
+   "ouvert_le": "2026-12-01T04:00+00:00",
+   "t_entree": 1796097609,
+   "t_reel": 1796097620
+  }
+ ],
  "historique": [
   {
    "marche": "ETHEREUM",
@@ -65,21 +81,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T23:05+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1661.2,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T23:10+00:00",
    "marche": "ETHEREUM",
@@ -963,6 +964,19 @@
    "raisons": [
     "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T04:00+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1704.5,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3710,15 +3724,19 @@
   {
    "quand": "2026-12-01T03:55+00:00",
    "valeur": 100.16
+  },
+  {
+   "quand": "2026-12-01T04:00+00:00",
+   "valeur": 100.02
   }
  ],
- "valeur": 100.16,
+ "valeur": 100.02,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T03:55+00:00",
+ "mis_a_jour": "2026-12-01T04:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Ethereum",
  "regle": "Ethereum seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

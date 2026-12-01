@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 99.27,
- "positions": [],
+ "positions": [
+  {
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "sens": "VENTE",
+   "entree": 1.96653,
+   "stop": 1.97065,
+   "objectif": 1.95829,
+   "unites": 1000,
+   "risque": 2.51,
+   "marge": 59.92,
+   "reel": true,
+   "ouvert_le": "2026-12-01T04:00+00:00",
+   "t_entree": 1796097605,
+   "t_reel": 1796097617
+  }
+ ],
  "historique": [
   {
    "marche": "GBPAUD",
@@ -65,21 +81,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T23:05+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.97153,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T23:10+00:00",
    "marche": "GBPAUD",
@@ -963,6 +964,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T04:00+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.96663,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3706,15 +3720,19 @@
   {
    "quand": "2026-12-01T03:55+00:00",
    "valeur": 99.27
+  },
+  {
+   "quand": "2026-12-01T04:00+00:00",
+   "valeur": 98.97
   }
  ],
- "valeur": 99.27,
+ "valeur": 98.97,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T03:55+00:00",
+ "mis_a_jour": "2026-12-01T04:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Livre / Dollar australien",
  "regle": "Livre / Dollar australien seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
