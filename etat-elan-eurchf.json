@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 95.38,
- "positions": [],
+ "positions": [
+  {
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.9178,
+   "stop": 0.9161,
+   "objectif": 0.92119,
+   "unites": 1000,
+   "risque": 1.85,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-01T11:40+00:00",
+   "t_entree": 1796125204,
+   "t_reel": 1796125205
+  }
+ ],
  "historique": [
   {
    "marche": "EURCHF",
@@ -45,21 +61,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T06:45+00:00",
-   "marche": "EURCHF",
-   "nom": "Euro / Franc suisse",
-   "prix": 0.91563,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T06:50+00:00",
    "marche": "EURCHF",
@@ -943,6 +944,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T11:40+00:00",
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "prix": 0.91755,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4066,15 +4080,19 @@
   {
    "quand": "2026-12-01T11:35+00:00",
    "valeur": 95.38
+  },
+  {
+   "quand": "2026-12-01T11:40+00:00",
+   "valeur": 95.11
   }
  ],
- "valeur": 95.38,
+ "valeur": 95.11,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T11:35+00:00",
+ "mis_a_jour": "2026-12-01T11:40+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Euro / Franc suisse (risque fort)",
  "regle": "Euro / Franc suisse seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
