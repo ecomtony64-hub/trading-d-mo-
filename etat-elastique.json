@@ -94,36 +94,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T08:55+00:00",
-   "marche": "EURUSD",
-   "nom": "Euro / Dollar",
-   "prix": 1.09194,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
-  {
-   "quand": "2026-12-01T08:55+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3676.8,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T09:00+00:00",
    "marche": "EURUSD",
    "nom": "Euro / Dollar",
@@ -986,6 +956,36 @@
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T11:20+00:00",
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "prix": 1.09218,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T11:20+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3686.4,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -7226,6 +7226,10 @@
   {
    "quand": "2026-12-01T11:15+00:00",
    "valeur": 128.45
+  },
+  {
+   "quand": "2026-12-01T11:20+00:00",
+   "valeur": 128.45
   }
  ],
  "valeur": 128.45,
@@ -7234,7 +7238,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T11:15+00:00",
+ "mis_a_jour": "2026-12-01T11:20+00:00",
  "erreur_calendrier": null,
  "nom": "Élastique jour",
  "regle": "Contre-pied quand le prix est très loin de sa moyenne de 20 jours, objectif 2 fois le risque"
