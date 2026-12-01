@@ -185,21 +185,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T06:10+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3659.4,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Trop de risque en jeu : 24.44 € avec ce trade (maximum 20 % du compte au total)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T06:15+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1074,6 +1059,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3680.0,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T11:05+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3679.3,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -5337,10 +5337,14 @@
   {
    "quand": "2026-12-01T11:05+00:00",
    "valeur": 113.81
+  },
+  {
+   "quand": "2026-12-01T11:05+00:00",
+   "valeur": 113.97
   }
  ],
  "risque_trade": 5.0,
- "valeur": 113.81,
+ "valeur": 113.97,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

@@ -236,21 +236,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T06:10+00:00",
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "prix": 89.25,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T06:15+00:00",
    "marche": "BRENT",
    "nom": "Pétrole Brent",
@@ -1104,6 +1089,21 @@
    "marche": "BRENT",
    "nom": "Pétrole Brent",
    "prix": 89.46,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T11:05+00:00",
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "prix": 89.44,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -4218,6 +4218,10 @@
   {
    "quand": "2026-12-01T11:00+00:00",
    "valeur": 84.99
+  },
+  {
+   "quand": "2026-12-01T11:05+00:00",
+   "valeur": 85.14
   },
   {
    "quand": "2026-12-01T11:05+00:00",

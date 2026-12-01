@@ -95,21 +95,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T06:10+00:00",
-   "marche": "EUROSTOXX",
-   "nom": "Euro Stoxx 50 (Europe)",
-   "prix": 6092.1,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 30.46 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T06:15+00:00",
    "marche": "EUROSTOXX",
    "nom": "Euro Stoxx 50 (Europe)",
@@ -991,6 +976,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 30.62 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T11:05+00:00",
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "prix": 6125.5,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 30.63 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -4087,9 +4087,13 @@
   {
    "quand": "2026-12-01T11:05+00:00",
    "valeur": 89.68
+  },
+  {
+   "quand": "2026-12-01T11:05+00:00",
+   "valeur": 89.93
   }
  ],
- "valeur": 89.68,
+ "valeur": 89.93,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-01T06:10+00:00",
-   "marche": "SP500",
-   "nom": "S&P 500 (États-Unis)",
-   "prix": 7344.7,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T06:15+00:00",
    "marche": "SP500",
    "nom": "S&P 500 (États-Unis)",
@@ -876,6 +861,21 @@
   },
   {
    "quand": "2026-12-01T11:00+00:00",
+   "marche": "SP500",
+   "nom": "S&P 500 (États-Unis)",
+   "prix": 7344.7,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T11:05+00:00",
    "marche": "SP500",
    "nom": "S&P 500 (États-Unis)",
    "prix": 7344.7,
@@ -3992,6 +3992,10 @@
   },
   {
    "quand": "2026-12-01T11:00+00:00",
+   "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-01T11:05+00:00",
    "valeur": 100.0
   },
   {

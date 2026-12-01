@@ -256,21 +256,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T06:10+00:00",
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "prix": 83.78,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T06:15+00:00",
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
@@ -1175,6 +1160,21 @@
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
    "prix": 83.46,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T11:05+00:00",
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "prix": 83.47,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -4278,9 +4278,13 @@
   {
    "quand": "2026-12-01T11:05+00:00",
    "valeur": 78.24
+  },
+  {
+   "quand": "2026-12-01T11:05+00:00",
+   "valeur": 78.17
   }
  ],
- "valeur": 78.24,
+ "valeur": 78.17,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
