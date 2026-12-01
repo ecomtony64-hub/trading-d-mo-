@@ -1,38 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 103.57,
- "positions": [
-  {
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "sens": "VENTE",
-   "entree": 1.30373,
-   "stop": 1.30567,
-   "objectif": 1.29984,
-   "unites": 1000,
-   "risque": 1.78,
-   "marge": 39.92,
-   "reel": true,
-   "ouvert_le": "2026-11-30T18:25+00:00",
-   "t_entree": 1796063043,
-   "t_reel": 1796063102
-  },
-  {
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "sens": "VENTE",
-   "entree": 1.30419,
-   "stop": 1.30569,
-   "objectif": 1.30118,
-   "unites": 1000,
-   "risque": 1.38,
-   "marge": 39.94,
-   "reel": true,
-   "ouvert_le": "2026-11-30T22:25+00:00",
-   "t_entree": 1796077443,
-   "t_reel": 1796077502
-  }
- ],
+ "capital": 100.21,
+ "positions": [],
  "historique": [
   {
    "marche": "GBPUSD",
@@ -151,22 +120,49 @@
    "ferme_le": "2026-11-30T19:00+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.59
+  },
+  {
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "sens": "VENTE",
+   "entree": 1.30373,
+   "stop": 1.30567,
+   "objectif": 1.29984,
+   "unites": 1000,
+   "risque": 1.78,
+   "marge": 39.92,
+   "reel": true,
+   "ouvert_le": "2026-11-30T18:25+00:00",
+   "t_entree": 1796063043,
+   "t_reel": 1796063102,
+   "sortie": 1.3057450000000002,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T03:15+00:00",
+   "frais_nuit": 0.06,
+   "resultat": -1.91
+  },
+  {
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "sens": "VENTE",
+   "entree": 1.30419,
+   "stop": 1.30569,
+   "objectif": 1.30118,
+   "unites": 1000,
+   "risque": 1.38,
+   "marge": 39.94,
+   "reel": true,
+   "ouvert_le": "2026-11-30T22:25+00:00",
+   "t_entree": 1796077443,
+   "t_reel": 1796077502,
+   "sortie": 1.305765,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T03:15+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.45
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T22:25+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.30422,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "TRADE",
-   "sens": "VENTE",
-   "raisons": [],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T22:30+00:00",
    "marche": "GBPUSD",
@@ -1061,6 +1057,21 @@
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T03:20+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.30555,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -3781,15 +3792,19 @@
   {
    "quand": "2026-12-01T03:15+00:00",
    "valeur": 100.69
+  },
+  {
+   "quand": "2026-12-01T03:20+00:00",
+   "valeur": 100.21
   }
  ],
- "valeur": 100.69,
+ "valeur": 100.21,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T03:15+00:00",
+ "mis_a_jour": "2026-12-01T03:20+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Livre / Dollar (risque fort)",
  "regle": "Livre / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
