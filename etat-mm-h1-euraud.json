@@ -175,21 +175,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T03:00+00:00",
-   "marche": "EURAUD",
-   "nom": "Euro / Dollar australien",
-   "prix": 1.64265,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T03:05+00:00",
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
@@ -1064,6 +1049,22 @@
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
    "prix": 1.64195,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Annonce importante trop proche : RBA Gov Bullock Speaks (AUD).",
+    "Discours RBA (Bullock) 08:15 UTC"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T07:55+00:00",
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "prix": 1.64177,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -4012,15 +4013,19 @@
   {
    "quand": "2026-12-01T07:50+00:00",
    "valeur": 106.02
+  },
+  {
+   "quand": "2026-12-01T07:55+00:00",
+   "valeur": 106.24
   }
  ],
- "valeur": 106.02,
+ "valeur": 106.24,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T07:50+00:00",
+ "mis_a_jour": "2026-12-01T07:55+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro / Dollar australien",
  "regle": "Euro / Dollar australien seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
