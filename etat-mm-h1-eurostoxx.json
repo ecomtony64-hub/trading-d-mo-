@@ -31,6 +31,21 @@
    "ouvert_le": "2026-11-30T13:20+00:00",
    "t_entree": 1796043900,
    "t_reel": 1796044826
+  },
+  {
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "sens": "ACHAT",
+   "entree": 6128.0,
+   "stop": 6097.8,
+   "objectif": 6188.6,
+   "unites": 0.1,
+   "risque": 3.03,
+   "marge": 30.63,
+   "reel": true,
+   "ouvert_le": "2026-12-01T08:20+00:00",
+   "t_entree": 1796112300,
+   "t_reel": 1796113224
   }
  ],
  "historique": [
@@ -96,21 +111,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T03:25+00:00",
-   "marche": "EUROSTOXX",
-   "nom": "Euro Stoxx 50 (Europe)",
-   "prix": 6092.1,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T03:30+00:00",
    "marche": "EUROSTOXX",
@@ -994,6 +994,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T08:20+00:00",
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "prix": 6125.5,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3953,15 +3966,19 @@
   {
    "quand": "2026-12-01T08:15+00:00",
    "valeur": 92.07
+  },
+  {
+   "quand": "2026-12-01T08:20+00:00",
+   "valeur": 98.52
   }
  ],
- "valeur": 92.07,
+ "valeur": 98.52,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T08:15+00:00",
+ "mis_a_jour": "2026-12-01T08:20+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro Stoxx 50 (Europe)",
  "regle": "Euro Stoxx 50 (Europe) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
