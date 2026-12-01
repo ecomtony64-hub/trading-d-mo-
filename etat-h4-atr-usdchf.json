@@ -83,21 +83,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T00:30+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.84149,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T00:35+00:00",
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
@@ -972,6 +957,21 @@
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
    "prix": 0.84124,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T05:25+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.84117,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -3794,6 +3794,10 @@
   },
   {
    "quand": "2026-12-01T05:20+00:00",
+   "valeur": 82.72
+  },
+  {
+   "quand": "2026-12-01T05:25+00:00",
    "valeur": 82.72
   },
   {

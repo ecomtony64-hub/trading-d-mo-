@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-01T00:30+00:00",
-   "marche": "DOW",
-   "nom": "Dow Jones (États-Unis)",
-   "prix": 50823.7,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T00:35+00:00",
    "marche": "DOW",
    "nom": "Dow Jones (États-Unis)",
@@ -876,6 +861,21 @@
   },
   {
    "quand": "2026-12-01T05:20+00:00",
+   "marche": "DOW",
+   "nom": "Dow Jones (États-Unis)",
+   "prix": 50823.7,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T05:25+00:00",
    "marche": "DOW",
    "nom": "Dow Jones (États-Unis)",
    "prix": 50823.7,
@@ -3716,6 +3716,10 @@
   },
   {
    "quand": "2026-12-01T05:20+00:00",
+   "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-01T05:25+00:00",
    "valeur": 100.0
   },
   {

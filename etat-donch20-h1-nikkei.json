@@ -57,21 +57,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T00:30+00:00",
-   "marche": "NIKKEI",
-   "nom": "Nikkei 225 (Japon)",
-   "prix": 59990.0,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T00:35+00:00",
    "marche": "NIKKEI",
    "nom": "Nikkei 225 (Japon)",
@@ -962,6 +947,22 @@
    "marche": "NIKKEI",
    "nom": "Nikkei 225 (Japon)",
    "prix": 60374.0,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T05:25+00:00",
+   "marche": "NIKKEI",
+   "nom": "Nikkei 225 (Japon)",
+   "prix": 60380.0,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -3790,9 +3791,13 @@
   {
    "quand": "2026-12-01T05:25+00:00",
    "valeur": 112.56
+  },
+  {
+   "quand": "2026-12-01T05:25+00:00",
+   "valeur": 112.67
   }
  ],
- "valeur": 112.56,
+ "valeur": 112.67,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,

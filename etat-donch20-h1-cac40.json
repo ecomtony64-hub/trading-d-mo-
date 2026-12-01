@@ -42,21 +42,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T00:30+00:00",
-   "marche": "CAC40",
-   "nom": "CAC 40 (France)",
-   "prix": 8150.1,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T00:35+00:00",
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
@@ -913,6 +898,21 @@
   },
   {
    "quand": "2026-12-01T05:20+00:00",
+   "marche": "CAC40",
+   "nom": "CAC 40 (France)",
+   "prix": 8150.1,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T05:25+00:00",
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
    "prix": 8150.1,
@@ -3753,6 +3753,10 @@
   },
   {
    "quand": "2026-12-01T05:20+00:00",
+   "valeur": 94.58
+  },
+  {
+   "quand": "2026-12-01T05:25+00:00",
    "valeur": 94.58
   },
   {

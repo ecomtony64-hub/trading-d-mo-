@@ -191,21 +191,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T00:30+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3636.6,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T00:35+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1092,6 +1077,21 @@
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T05:25+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3661.3,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -5076,10 +5076,14 @@
   {
    "quand": "2026-12-01T05:25+00:00",
    "valeur": 119.81
+  },
+  {
+   "quand": "2026-12-01T05:25+00:00",
+   "valeur": 119.76
   }
  ],
  "risque_trade": 5.0,
- "valeur": 119.81,
+ "valeur": 119.76,
  "news": "",
  "methode": "c:donch10-h1",
  "ratio": 2.0,
