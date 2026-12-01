@@ -106,22 +106,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T15:15+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 43.715,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T15:20+00:00",
    "marche": "ARGENT",
    "nom": "Argent (métal)",
@@ -1004,6 +988,21 @@
    "prix": 43.515,
    "jour": "BAISSIER",
    "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T20:10+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 43.555,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
    "h1": "RANGE",
    "verdict": "PAS DE TRADE",
    "sens": null,
@@ -4545,6 +4544,10 @@
   {
    "quand": "2026-12-01T20:05+00:00",
    "valeur": 75.03
+  },
+  {
+   "quand": "2026-12-01T20:10+00:00",
+   "valeur": 75.03
   }
  ],
  "valeur": 75.03,
@@ -4553,7 +4556,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T20:05+00:00",
+ "mis_a_jour": "2026-12-01T20:10+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Argent (métal)",
  "regle": "Argent (métal) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
