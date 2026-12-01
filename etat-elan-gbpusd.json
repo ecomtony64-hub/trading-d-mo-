@@ -164,21 +164,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T10:55+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.30832,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:00+00:00",
    "marche": "GBPUSD",
    "nom": "Livre / Dollar",
@@ -1072,6 +1057,21 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
     "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T15:50+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.30295,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
    "alerte": null
   }
@@ -4396,6 +4396,10 @@
   {
    "quand": "2026-12-01T15:45+00:00",
    "valeur": 100.21
+  },
+  {
+   "quand": "2026-12-01T15:50+00:00",
+   "valeur": 100.21
   }
  ],
  "valeur": 100.21,
@@ -4404,7 +4408,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T15:45+00:00",
+ "mis_a_jour": "2026-12-01T15:50+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Livre / Dollar (risque fort)",
  "regle": "Livre / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"

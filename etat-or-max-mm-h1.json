@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 88.58,
- "positions": [],
+ "positions": [
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "VENTE",
+   "entree": 3637.5,
+   "stop": 3667.2,
+   "objectif": 3578.2,
+   "unites": 0.36,
+   "risque": 9.81,
+   "marge": 60.18,
+   "reel": true,
+   "ouvert_le": "2026-12-01T15:50+00:00",
+   "t_entree": 1796139601,
+   "t_reel": 1796140202
+  }
+ ],
  "historique": [
   {
    "marche": "OR",
@@ -260,21 +276,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T10:55+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3678.4,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Déjà 4 trade(s) ouvert(s) sur ce compte."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T11:00+00:00",
    "marche": "OR",
@@ -1197,6 +1198,19 @@
    "raisons": [
     "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T15:50+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3637.6,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5680,16 +5694,20 @@
   {
    "quand": "2026-12-01T15:45+00:00",
    "valeur": 88.58
+  },
+  {
+   "quand": "2026-12-01T15:50+00:00",
+   "valeur": 88.43
   }
  ],
  "risque_trade": 10.0,
- "valeur": 88.58,
+ "valeur": 88.43,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T15:45+00:00",
+ "mis_a_jour": "2026-12-01T15:50+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Moyennes 1 h (risque fort) (risque max)",
  "regle": "Or seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"

@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 92.6,
- "positions": [],
+ "positions": [
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "VENTE",
+   "entree": 3637.5,
+   "stop": 3667.2,
+   "objectif": 3578.2,
+   "unites": 0.16,
+   "risque": 4.36,
+   "marge": 26.75,
+   "reel": true,
+   "ouvert_le": "2026-12-01T15:50+00:00",
+   "t_entree": 1796139601,
+   "t_reel": 1796140202
+  }
+ ],
  "historique": [
   {
    "marche": "OR",
@@ -338,22 +354,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T10:55+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3678.4,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
-    "Un trade a été ouvert sur ce marché il y a moins de 1 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T11:00+00:00",
    "marche": "OR",
@@ -1245,6 +1245,19 @@
    "raisons": [
     "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T15:50+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3637.6,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5728,16 +5741,20 @@
   {
    "quand": "2026-12-01T15:45+00:00",
    "valeur": 92.6
+  },
+  {
+   "quand": "2026-12-01T15:50+00:00",
+   "valeur": 92.53
   }
  ],
  "risque_trade": 5.0,
- "valeur": 92.6,
+ "valeur": 92.53,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T15:45+00:00",
+ "mis_a_jour": "2026-12-01T15:50+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Élan 24 h (risque fort) (risque fort)",
  "regle": "Or seulement. Le prix a bougé de plus de 0,3 % en 24 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 5 % du compte par trade, pause sous 50 € ; 4 trades ouverts au plus"
