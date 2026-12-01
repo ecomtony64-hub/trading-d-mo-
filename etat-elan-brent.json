@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 87.63,
+ "capital": 85.33,
  "positions": [
   {
    "marche": "BRENT",
@@ -21,16 +21,16 @@
    "marche": "BRENT",
    "nom": "Pétrole Brent",
    "sens": "VENTE",
-   "entree": 89.14,
-   "stop": 89.75,
-   "objectif": 87.92,
+   "entree": 89.69,
+   "stop": 90.25,
+   "objectif": 88.59,
    "unites": 4,
-   "risque": 2.25,
-   "marge": 32.73,
+   "risque": 2.03,
+   "marge": 32.94,
    "reel": true,
-   "ouvert_le": "2026-12-01T03:45+00:00",
-   "t_entree": 1796096106,
-   "t_reel": 1796096710
+   "ouvert_le": "2026-12-01T06:30+00:00",
+   "t_entree": 1796106003,
+   "t_reel": 1796106610
   }
  ],
  "historique": [
@@ -172,24 +172,29 @@
    "ferme_le": "2026-12-01T03:35+00:00",
    "frais_nuit": 0.0,
    "resultat": -3.95
+  },
+  {
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "sens": "VENTE",
+   "entree": 89.14,
+   "stop": 89.75,
+   "objectif": 87.92,
+   "unites": 4,
+   "risque": 2.25,
+   "marge": 32.73,
+   "reel": true,
+   "ouvert_le": "2026-12-01T03:45+00:00",
+   "t_entree": 1796096106,
+   "t_reel": 1796096710,
+   "sortie": 89.765,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T06:20+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.3
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T01:35+00:00",
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "prix": 88.06,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T01:40+00:00",
    "marche": "BRENT",
@@ -1071,6 +1076,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T06:30+00:00",
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "prix": 89.7,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3942,15 +3960,19 @@
   {
    "quand": "2026-12-01T06:25+00:00",
    "valeur": 84.37
+  },
+  {
+   "quand": "2026-12-01T06:30+00:00",
+   "valeur": 83.13
   }
  ],
- "valeur": 84.37,
+ "valeur": 83.13,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T06:25+00:00",
+ "mis_a_jour": "2026-12-01T06:30+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Pétrole Brent (risque fort)",
  "regle": "Pétrole Brent seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
