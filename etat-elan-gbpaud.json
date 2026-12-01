@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 97.83,
- "positions": [],
+ "positions": [
+  {
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "sens": "VENTE",
+   "entree": 1.96318,
+   "stop": 1.96747,
+   "objectif": 1.95461,
+   "unites": 1000,
+   "risque": 2.62,
+   "marge": 59.91,
+   "reel": true,
+   "ouvert_le": "2026-12-01T20:00+00:00",
+   "t_entree": 1796155208,
+   "t_reel": 1796155209
+  }
+ ],
  "historique": [
   {
    "marche": "GBPAUD",
@@ -25,21 +41,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T15:05+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.96176,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T15:10+00:00",
    "marche": "GBPAUD",
@@ -923,6 +924,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T20:00+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.96328,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4450,15 +4464,19 @@
   {
    "quand": "2026-12-01T19:55+00:00",
    "valeur": 97.83
+  },
+  {
+   "quand": "2026-12-01T20:00+00:00",
+   "valeur": 97.52
   }
  ],
- "valeur": 97.83,
+ "valeur": 97.52,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T19:55+00:00",
+ "mis_a_jour": "2026-12-01T20:00+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Livre / Dollar australien (risque fort)",
  "regle": "Livre / Dollar australien seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
