@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 78.57,
+ "capital": 74.36,
  "positions": [
   {
    "marche": "ARGENT",
    "nom": "Argent (métal)",
    "sens": "ACHAT",
-   "entree": 44.628,
-   "stop": 43.987,
-   "objectif": 45.908,
+   "entree": 43.957,
+   "stop": 43.266,
+   "objectif": 45.341,
    "unites": 7,
-   "risque": 4.1,
-   "marge": 28.58,
+   "risque": 4.44,
+   "marge": 28.21,
    "reel": true,
-   "ouvert_le": "2026-12-01T11:50+00:00",
-   "t_entree": 1796125203,
-   "t_reel": 1796125809
+   "ouvert_le": "2026-12-01T13:50+00:00",
+   "t_entree": 1796132409,
+   "t_reel": 1796133009
   }
  ],
  "historique": [
@@ -118,25 +118,29 @@
    "ferme_le": "2026-12-01T11:35+00:00",
    "frais_nuit": 0.0,
    "resultat": -3.6
+  },
+  {
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "sens": "ACHAT",
+   "entree": 44.628,
+   "stop": 43.987,
+   "objectif": 45.908,
+   "unites": 7,
+   "risque": 4.1,
+   "marge": 28.58,
+   "reel": true,
+   "ouvert_le": "2026-12-01T11:50+00:00",
+   "t_entree": 1796125203,
+   "t_reel": 1796125809,
+   "sortie": 43.972,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T13:35+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -4.21
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T08:55+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 44.155,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T09:00+00:00",
    "marche": "ARGENT",
@@ -1031,6 +1035,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T13:50+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 43.92,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4258,15 +4275,19 @@
   {
    "quand": "2026-12-01T13:45+00:00",
    "valeur": 75.82
+  },
+  {
+   "quand": "2026-12-01T13:50+00:00",
+   "valeur": 74.12
   }
  ],
- "valeur": 75.82,
+ "valeur": 74.12,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T13:45+00:00",
+ "mis_a_jour": "2026-12-01T13:50+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Argent (métal) (risque fort)",
  "regle": "Argent (métal) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
