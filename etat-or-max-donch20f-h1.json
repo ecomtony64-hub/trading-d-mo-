@@ -161,21 +161,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3695.8,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1071,6 +1056,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3629.1,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3631.3,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -5605,6 +5605,10 @@
   },
   {
    "quand": "2026-12-01T16:40+00:00",
+   "valeur": 138.9
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
    "valeur": 138.9
   },
   {

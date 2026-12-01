@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "NIKKEI",
-   "nom": "Nikkei 225 (Japon)",
-   "prix": 60356.0,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "NIKKEI",
    "nom": "Nikkei 225 (Japon)",
@@ -876,6 +861,21 @@
   },
   {
    "quand": "2026-12-01T16:40+00:00",
+   "marche": "NIKKEI",
+   "nom": "Nikkei 225 (Japon)",
+   "prix": 60356.0,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
    "marche": "NIKKEI",
    "nom": "Nikkei 225 (Japon)",
    "prix": 60356.0,
@@ -4268,6 +4268,10 @@
   },
   {
    "quand": "2026-12-01T16:40+00:00",
+   "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
    "valeur": 100.0
   },
   {

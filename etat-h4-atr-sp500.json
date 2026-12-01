@@ -21,21 +21,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "SP500",
-   "nom": "S&P 500 (États-Unis)",
-   "prix": 7344.7,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Trop de risque en jeu : 28.63 € avec ce trade (maximum 20 % du compte au total)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "SP500",
    "nom": "S&P 500 (États-Unis)",
@@ -910,6 +895,21 @@
    "marche": "SP500",
    "nom": "S&P 500 (États-Unis)",
    "prix": 7394.4,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Trop de risque en jeu : 25.3 € avec ce trade (maximum 20 % du compte au total)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "SP500",
+   "nom": "S&P 500 (États-Unis)",
+   "prix": 7395.5,
    "jour": "RANGE",
    "h4": "BAISSIER",
    "h1": "HAUSSIER",
@@ -4289,9 +4289,13 @@
   {
    "quand": "2026-12-01T16:45+00:00",
    "valeur": 93.98
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 93.88
   }
  ],
- "valeur": 93.98,
+ "valeur": 93.88,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

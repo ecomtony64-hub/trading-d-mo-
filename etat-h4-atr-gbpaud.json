@@ -41,21 +41,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.96481,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 59.85 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "GBPAUD",
    "nom": "Livre / Dollar australien",
@@ -937,6 +922,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 59.93 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.96138,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 59.91 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -4309,9 +4309,13 @@
   {
    "quand": "2026-12-01T16:45+00:00",
    "valeur": 89.63
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 89.43
   }
  ],
- "valeur": 89.63,
+ "valeur": 89.43,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

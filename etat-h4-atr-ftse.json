@@ -61,21 +61,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "FTSE",
-   "nom": "FTSE 100 (Londres)",
-   "prix": 10727.2,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
@@ -933,6 +918,21 @@
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
    "prix": 10779.2,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "prix": 10792.2,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -4323,6 +4323,10 @@
   {
    "quand": "2026-12-01T16:40+00:00",
    "valeur": 75.2
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 76.76
   },
   {
    "quand": "2026-12-01T16:45+00:00",

@@ -56,21 +56,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.639,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Trop de risque en jeu : 19.37 € avec ce trade (maximum 20 % du compte au total)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "CUIVRE",
    "nom": "Cuivre",
@@ -952,6 +937,21 @@
    "sens": null,
    "raisons": [
     "Trop de risque en jeu : 19.04 € avec ce trade (maximum 20 % du compte au total)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.595,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Trop de risque en jeu : 19.03 € avec ce trade (maximum 20 % du compte au total)."
    ],
    "alerte": null
   }
@@ -4324,9 +4324,13 @@
   {
    "quand": "2026-12-01T16:45+00:00",
    "valeur": 92.38
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 92.6
   }
  ],
- "valeur": 92.38,
+ "valeur": 92.6,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

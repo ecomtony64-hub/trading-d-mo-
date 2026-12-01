@@ -114,21 +114,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.426,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
@@ -1010,6 +995,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 30.69 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.42487,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 30.68 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -4382,9 +4382,13 @@
   {
    "quand": "2026-12-01T16:45+00:00",
    "valeur": 87.58
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 87.31
   }
  ],
- "valeur": 87.58,
+ "valeur": 87.31,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

@@ -106,21 +106,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "prix": 83.39,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
@@ -995,6 +980,21 @@
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
    "prix": 86.97,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "prix": 86.94,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -4369,6 +4369,10 @@
   },
   {
    "quand": "2026-12-01T16:40+00:00",
+   "valeur": 106.0
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
    "valeur": 106.0
   },
   {

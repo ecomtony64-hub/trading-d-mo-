@@ -75,21 +75,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "EUROSTOXX",
-   "nom": "Euro Stoxx 50 (Europe)",
-   "prix": 6133.3,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "EUROSTOXX",
    "nom": "Euro Stoxx 50 (Europe)",
@@ -968,6 +953,21 @@
    "verdict": "TRADE",
    "sens": "ACHAT",
    "raisons": [],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "prix": 6137.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
    "alerte": null
   }
  ],
@@ -4339,9 +4339,13 @@
   {
    "quand": "2026-12-01T16:45+00:00",
    "valeur": 78.11
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 78.12
   }
  ],
- "valeur": 78.11,
+ "valeur": 78.12,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

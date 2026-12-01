@@ -139,21 +139,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 159.837,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 30.53 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
@@ -1026,6 +1011,21 @@
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
    "prix": 160.388,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 160.407,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -4405,9 +4405,13 @@
   {
    "quand": "2026-12-01T16:45+00:00",
    "valeur": 97.9
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 98.01
   }
  ],
- "valeur": 97.9,
+ "valeur": 98.01,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

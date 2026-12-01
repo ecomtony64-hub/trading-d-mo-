@@ -60,21 +60,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.30697,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "GBPUSD",
    "nom": "Livre / Dollar",
@@ -959,6 +944,21 @@
    "marche": "GBPUSD",
    "nom": "Livre / Dollar",
    "prix": 1.30183,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.30203,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "HAUSSIER",
@@ -4338,9 +4338,13 @@
   {
    "quand": "2026-12-01T16:45+00:00",
    "valeur": 92.56
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 92.37
   }
  ],
- "valeur": 92.56,
+ "valeur": 92.37,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

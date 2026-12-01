@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 93.08,
+ "capital": 92.26,
  "positions": [
   {
    "marche": "XRP",
@@ -16,21 +16,6 @@
    "ouvert_le": "2026-12-01T01:55+00:00",
    "t_entree": 1796090109,
    "t_reel": 1796090113
-  },
-  {
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "sens": "ACHAT",
-   "entree": 0.9544,
-   "stop": 0.9431,
-   "objectif": 0.9768,
-   "unites": 70,
-   "risque": 0.72,
-   "marge": 30.55,
-   "reel": true,
-   "ouvert_le": "2026-12-01T06:00+00:00",
-   "t_entree": 1796104805,
-   "t_reel": 1796104813
   },
   {
    "marche": "XRP",
@@ -465,24 +450,29 @@
    "ferme_le": "2026-12-01T14:30+00:00",
    "frais_nuit": 0.0,
    "resultat": -0.71
+  },
+  {
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "sens": "ACHAT",
+   "entree": 0.9544,
+   "stop": 0.9431,
+   "objectif": 0.9768,
+   "unites": 70,
+   "risque": 0.72,
+   "marge": 30.55,
+   "reel": true,
+   "ouvert_le": "2026-12-01T06:00+00:00",
+   "t_entree": 1796104805,
+   "t_reel": 1796104813,
+   "sortie": 0.9416000000000001,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T14:35+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -0.82
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "prix": 0.9571,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "XRP",
@@ -1354,6 +1344,21 @@
    "marche": "XRP",
    "nom": "XRP (Ripple)",
    "prix": 0.9524,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "prix": 0.9534,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -4733,9 +4738,13 @@
   {
    "quand": "2026-12-01T16:45+00:00",
    "valeur": 93.6
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 93.04
   }
  ],
- "valeur": 93.6,
+ "valeur": 93.04,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

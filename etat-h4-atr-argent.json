@@ -21,21 +21,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 44.59,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "ARGENT",
    "nom": "Argent (métal)",
@@ -922,6 +907,21 @@
    "marche": "ARGENT",
    "nom": "Argent (métal)",
    "prix": 43.4,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 43.405,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -4301,9 +4301,13 @@
   {
    "quand": "2026-12-01T16:45+00:00",
    "valeur": 96.92
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 96.95
   }
  ],
- "valeur": 96.92,
+ "valeur": 96.95,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

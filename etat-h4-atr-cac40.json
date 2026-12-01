@@ -60,21 +60,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "CAC40",
-   "nom": "CAC 40 (France)",
-   "prix": 8198.8,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
@@ -934,6 +919,21 @@
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
    "prix": 8210.9,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "CAC40",
+   "nom": "CAC 40 (France)",
+   "prix": 8215.2,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -4324,6 +4324,10 @@
   {
    "quand": "2026-12-01T16:40+00:00",
    "valeur": 78.85
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 78.41
   },
   {
    "quand": "2026-12-01T16:45+00:00",

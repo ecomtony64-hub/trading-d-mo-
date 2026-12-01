@@ -396,21 +396,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 73.61,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "SOLANA",
    "nom": "Solana",
@@ -1292,6 +1277,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 30.36 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 73.35,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 30.37 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -4664,9 +4664,13 @@
   {
    "quand": "2026-12-01T16:45+00:00",
    "valeur": 90.49
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 90.59
   }
  ],
- "valeur": 90.49,
+ "valeur": 90.59,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

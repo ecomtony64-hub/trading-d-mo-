@@ -182,21 +182,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T11:50+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.639,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T11:55+00:00",
    "marche": "CUIVRE",
    "nom": "Cuivre",
@@ -1069,6 +1054,21 @@
    "marche": "CUIVRE",
    "nom": "Cuivre",
    "prix": 5.597,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.595,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -4448,9 +4448,13 @@
   {
    "quand": "2026-12-01T16:45+00:00",
    "valeur": 88.47
+  },
+  {
+   "quand": "2026-12-01T16:45+00:00",
+   "valeur": 88.36
   }
  ],
- "valeur": 88.47,
+ "valeur": 88.36,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
