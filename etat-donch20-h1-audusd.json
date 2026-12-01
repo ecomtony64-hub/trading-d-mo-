@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 102.09,
- "positions": [
-  {
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "sens": "ACHAT",
-   "entree": 0.66393,
-   "stop": 0.66292,
-   "objectif": 0.66595,
-   "unites": 1000,
-   "risque": 0.93,
-   "marge": 30.46,
-   "reel": true,
-   "ouvert_le": "2026-12-01T04:05+00:00",
-   "t_entree": 1796097840,
-   "t_reel": 1796097917
-  }
- ],
+ "capital": 103.94,
+ "positions": [],
  "historique": [
   {
    "marche": "AUDUSD",
@@ -78,24 +62,29 @@
    "ferme_le": "2026-11-30T15:04+00:00",
    "frais_nuit": 0.0,
    "resultat": 1.76
+  },
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "ACHAT",
+   "entree": 0.66393,
+   "stop": 0.66292,
+   "objectif": 0.66595,
+   "unites": 1000,
+   "risque": 0.93,
+   "marge": 30.46,
+   "reel": true,
+   "ouvert_le": "2026-12-01T04:05+00:00",
+   "t_entree": 1796097840,
+   "t_reel": 1796097917,
+   "sortie": 0.66595,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-01T09:04+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 1.85
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T04:10+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66366,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T04:15+00:00",
    "marche": "AUDUSD",
@@ -1010,6 +999,21 @@
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
    "prix": 0.66573,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "RBA Bullock parle (08:15 UTC)"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T09:05+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.66596,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -4013,15 +4017,19 @@
   {
    "quand": "2026-12-01T09:00+00:00",
    "valeur": 103.74
+  },
+  {
+   "quand": "2026-12-01T09:05+00:00",
+   "valeur": 103.94
   }
  ],
- "valeur": 103.74,
+ "valeur": 103.94,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T09:00+00:00",
+ "mis_a_jour": "2026-12-01T09:05+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Dollar australien / Dollar",
  "regle": "Dollar australien / Dollar seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
