@@ -99,36 +99,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T12:50+00:00",
-   "marche": "EURUSD",
-   "nom": "Euro / Dollar",
-   "prix": 1.09158,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
-  {
-   "quand": "2026-12-01T12:50+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3696.2,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T12:55+00:00",
    "marche": "EURUSD",
    "nom": "Euro / Dollar",
@@ -997,6 +967,37 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3658.7,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours.",
+    "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T15:20+00:00",
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "prix": 1.08601,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T15:20+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3644.1,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -7433,15 +7434,19 @@
   {
    "quand": "2026-12-01T15:15+00:00",
    "valeur": 117.11
+  },
+  {
+   "quand": "2026-12-01T15:20+00:00",
+   "valeur": 116.89
   }
  ],
- "valeur": 117.11,
+ "valeur": 116.89,
  "news": "",
  "methode": "elastique",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T15:15+00:00",
+ "mis_a_jour": "2026-12-01T15:20+00:00",
  "erreur_calendrier": null,
  "nom": "Élastique jour",
  "regle": "Contre-pied quand le prix est très loin de sa moyenne de 20 jours, objectif 2 fois le risque"
