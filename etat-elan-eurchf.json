@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 97.71,
- "positions": [],
+ "positions": [
+  {
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.91658,
+   "stop": 0.91455,
+   "objectif": 0.92064,
+   "unites": 1000,
+   "risque": 2.21,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-01T01:50+00:00",
+   "t_entree": 1796089803,
+   "t_reel": 1796089805
+  }
+ ],
  "historique": [
   {
    "marche": "EURCHF",
@@ -25,21 +41,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T20:55+00:00",
-   "marche": "EURCHF",
-   "nom": "Euro / Franc suisse",
-   "prix": 0.91563,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T21:00+00:00",
    "marche": "EURCHF",
@@ -923,6 +924,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T01:50+00:00",
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "prix": 0.91633,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3566,15 +3580,19 @@
   {
    "quand": "2026-12-01T01:45+00:00",
    "valeur": 97.71
+  },
+  {
+   "quand": "2026-12-01T01:50+00:00",
+   "valeur": 97.44
   }
  ],
- "valeur": 97.71,
+ "valeur": 97.44,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T01:45+00:00",
+ "mis_a_jour": "2026-12-01T01:50+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Euro / Franc suisse (risque fort)",
  "regle": "Euro / Franc suisse seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
