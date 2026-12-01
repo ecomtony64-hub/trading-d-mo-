@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 94.72,
- "positions": [],
+ "positions": [
+  {
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "sens": "ACHAT",
+   "entree": 209.394,
+   "stop": 208.962,
+   "objectif": 210.256,
+   "unites": 1000,
+   "risque": 2.47,
+   "marge": 59.91,
+   "reel": true,
+   "ouvert_le": "2026-12-01T19:00+00:00",
+   "t_entree": 1796151608,
+   "t_reel": 1796151625
+  }
+ ],
  "historique": [
   {
    "marche": "GBPJPY",
@@ -65,21 +81,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T14:05+00:00",
-   "marche": "GBPJPY",
-   "nom": "Livre / Yen",
-   "prix": 208.456,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T14:10+00:00",
    "marche": "GBPJPY",
@@ -963,6 +964,19 @@
    "raisons": [
     "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T19:00+00:00",
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "prix": 209.356,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4442,15 +4456,19 @@
   {
    "quand": "2026-12-01T18:55+00:00",
    "valeur": 94.72
+  },
+  {
+   "quand": "2026-12-01T19:00+00:00",
+   "valeur": 94.5
   }
  ],
- "valeur": 94.72,
+ "valeur": 94.5,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T18:55+00:00",
+ "mis_a_jour": "2026-12-01T19:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Livre / Yen",
  "regle": "Livre / Yen seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
