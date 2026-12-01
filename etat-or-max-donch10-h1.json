@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 178.09,
+ "capital": 167.8,
  "positions": [
   {
    "marche": "OR",
@@ -30,21 +30,6 @@
    "ouvert_le": "2026-11-27T15:30+00:00",
    "t_entree": 1795792799,
    "t_reel": 1795793401
-  },
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "ACHAT",
-   "entree": 3668.6,
-   "stop": 3628.1,
-   "objectif": 3749.6,
-   "unites": 0.27,
-   "risque": 10.0,
-   "marge": 45.27,
-   "reel": true,
-   "ouvert_le": "2026-11-27T18:30+00:00",
-   "t_entree": 1795802400,
-   "t_reel": 1795804201
   },
   {
    "marche": "OR",
@@ -196,24 +181,29 @@
    "ferme_le": "2026-11-30T14:55+00:00",
    "frais_nuit": 0.0,
    "resultat": -10.07
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3668.6,
+   "stop": 3628.1,
+   "objectif": 3749.6,
+   "unites": 0.27,
+   "risque": 10.0,
+   "marge": 45.27,
+   "reel": true,
+   "ouvert_le": "2026-11-27T18:30+00:00",
+   "t_entree": 1795802400,
+   "t_reel": 1795804201,
+   "sortie": 3627.9,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T01:25+00:00",
+   "frais_nuit": 0.2,
+   "resultat": -10.29
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T20:45+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3652.9,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T20:50+00:00",
    "marche": "OR",
@@ -1101,6 +1091,22 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu).",
     "Déjà 4 trade(s) ouvert(s) sur ce compte."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T01:40+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3618.4,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu).",
+    "Un trade a été ouvert sur ce marché il y a moins de 1 h."
    ],
    "alerte": null
   }
@@ -4897,16 +4903,20 @@
   {
    "quand": "2026-12-01T01:35+00:00",
    "valeur": 164.13
+  },
+  {
+   "quand": "2026-12-01T01:40+00:00",
+   "valeur": 162.6
   }
  ],
  "risque_trade": 10.0,
- "valeur": 164.13,
+ "valeur": 162.6,
  "news": "",
  "methode": "c:donch10-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T01:35+00:00",
+ "mis_a_jour": "2026-12-01T01:40+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Cassure 10 bougies 1 h (risque max)",
  "regle": "Or seulement. Le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
