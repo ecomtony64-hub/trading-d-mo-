@@ -31,6 +31,21 @@
    "ouvert_le": "2026-12-01T11:30+00:00",
    "t_entree": 1796123995,
    "t_reel": 1796124602
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3691.3,
+   "stop": 3663.4,
+   "objectif": 3747.1,
+   "unites": 0.08,
+   "risque": 2.04,
+   "marge": 13.52,
+   "reel": true,
+   "ouvert_le": "2026-12-01T12:35+00:00",
+   "t_entree": 1796127896,
+   "t_reel": 1796128502
   }
  ],
  "historique": [
@@ -388,21 +403,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T07:40+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3665.1,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T07:45+00:00",
    "marche": "OR",
@@ -1306,6 +1306,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 1 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T12:35+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3690.8,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5633,16 +5646,20 @@
   {
    "quand": "2026-12-01T12:30+00:00",
    "valeur": 102.36
+  },
+  {
+   "quand": "2026-12-01T12:35+00:00",
+   "valeur": 102.33
   }
  ],
  "risque_trade": 2.0,
- "valeur": 102.36,
+ "valeur": 102.33,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T12:30+00:00",
+ "mis_a_jour": "2026-12-01T12:35+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Élan 24 h (risque fort) (normal)",
  "regle": "Or seulement. Le prix a bougé de plus de 0,3 % en 24 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 2 % du compte par trade ; 4 trades ouverts au plus"
