@@ -82,21 +82,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T09:20+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.96569,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "RBA Bullock parle (08:15 UTC)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T09:25+00:00",
    "marche": "GBPAUD",
    "nom": "Livre / Dollar australien",
@@ -978,6 +963,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 59.83 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T14:15+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.9626,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 59.86 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -4222,15 +4222,19 @@
   {
    "quand": "2026-12-01T14:10+00:00",
    "valeur": 101.89
+  },
+  {
+   "quand": "2026-12-01T14:15+00:00",
+   "valeur": 101.42
   }
  ],
- "valeur": 101.89,
+ "valeur": 101.42,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T14:10+00:00",
+ "mis_a_jour": "2026-12-01T14:15+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Livre / Dollar australien",
  "regle": "Livre / Dollar australien seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
