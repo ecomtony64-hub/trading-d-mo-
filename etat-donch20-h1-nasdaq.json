@@ -5,22 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-01T14:50+00:00",
-   "marche": "NASDAQ",
-   "nom": "Nasdaq 100 (États-Unis)",
-   "prix": 27320.5,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T14:55+00:00",
    "marche": "NASDAQ",
    "nom": "Nasdaq 100 (États-Unis)",
@@ -909,6 +893,21 @@
    "sens": null,
    "raisons": [
     "Stop trop loin : ce trade risquerait 20.88 € (plus de 15 % du compte)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T19:45+00:00",
+   "marche": "NASDAQ",
+   "nom": "Nasdaq 100 (États-Unis)",
+   "prix": 27510.2,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Stop trop loin : ce trade risquerait 20.93 € (plus de 15 % du compte)."
    ],
    "alerte": null
   }
@@ -4425,6 +4424,10 @@
   {
    "quand": "2026-12-01T19:40+00:00",
    "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-01T19:45+00:00",
+   "valeur": 100.0
   }
  ],
  "valeur": 100.0,
@@ -4433,7 +4436,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T19:40+00:00",
+ "mis_a_jour": "2026-12-01T19:45+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Nasdaq 100 (États-Unis)",
  "regle": "Nasdaq 100 (États-Unis) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
