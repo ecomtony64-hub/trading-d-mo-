@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 99.35,
- "positions": [
-  {
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "sens": "ACHAT",
-   "entree": 0.66446,
-   "stop": 0.66312,
-   "objectif": 0.66715,
-   "unites": 1000,
-   "risque": 1.24,
-   "marge": 30.53,
-   "reel": true,
-   "ouvert_le": "2026-12-01T15:50+00:00",
-   "t_entree": 1796140201,
-   "t_reel": 1796140203
-  }
- ],
+ "capital": 97.98,
+ "positions": [],
  "historique": [
   {
    "marche": "AUDUSD",
@@ -177,24 +161,29 @@
    "ferme_le": "2026-12-01T15:10+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.25
+  },
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "ACHAT",
+   "entree": 0.66446,
+   "stop": 0.66312,
+   "objectif": 0.66715,
+   "unites": 1000,
+   "risque": 1.24,
+   "marge": 30.53,
+   "reel": true,
+   "ouvert_le": "2026-12-01T15:50+00:00",
+   "t_entree": 1796140201,
+   "t_reel": 1796140203,
+   "sortie": 0.6629670088768005,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T17:20+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.37
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T12:30+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66596,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T12:35+00:00",
    "marche": "AUDUSD",
@@ -1078,6 +1067,21 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T17:25+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.663,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
    "alerte": null
   }
@@ -4482,15 +4486,19 @@
   {
    "quand": "2026-12-01T17:20+00:00",
    "valeur": 98.13
+  },
+  {
+   "quand": "2026-12-01T17:25+00:00",
+   "valeur": 97.98
   }
  ],
- "valeur": 98.13,
+ "valeur": 97.98,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T17:20+00:00",
+ "mis_a_jour": "2026-12-01T17:25+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar australien / Dollar (risque fort)",
  "regle": "Dollar australien / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
