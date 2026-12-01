@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 89.47,
- "positions": [],
+ "positions": [
+  {
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "sens": "VENTE",
+   "entree": 1.30539,
+   "stop": 1.30694,
+   "objectif": 1.30231,
+   "unites": 1000,
+   "risque": 1.41,
+   "marge": 39.88,
+   "reel": true,
+   "ouvert_le": "2026-12-01T13:05+00:00",
+   "t_entree": 1796130302,
+   "t_reel": 1796130319
+  }
+ ],
  "historique": [
   {
    "marche": "GBPUSD",
@@ -262,21 +278,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T08:10+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.30757,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T08:15+00:00",
    "marche": "GBPUSD",
@@ -1160,6 +1161,19 @@
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T13:05+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.30543,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4351,15 +4365,19 @@
   {
    "quand": "2026-12-01T13:00+00:00",
    "valeur": 89.47
+  },
+  {
+   "quand": "2026-12-01T13:05+00:00",
+   "valeur": 89.29
   }
  ],
- "valeur": 89.47,
+ "valeur": 89.29,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T13:00+00:00",
+ "mis_a_jour": "2026-12-01T13:05+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Livre / Dollar",
  "regle": "Livre / Dollar seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
