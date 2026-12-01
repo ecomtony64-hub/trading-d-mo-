@@ -29,21 +29,6 @@
    "quand": "2026-12-01T05:25+00:00",
    "marche": "CHFJPY",
    "nom": "Franc suisse / Yen",
-   "prix": 189.904,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
-   "quand": "2026-12-01T05:25+00:00",
-   "marche": "CHFJPY",
-   "nom": "Franc suisse / Yen",
    "prix": 189.929,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
@@ -915,6 +900,21 @@
    "marche": "CHFJPY",
    "nom": "Franc suisse / Yen",
    "prix": 190.265,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T10:20+00:00",
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "prix": 190.267,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -3978,6 +3978,10 @@
   {
    "quand": "2026-12-01T10:15+00:00",
    "valeur": 97.86
+  },
+  {
+   "quand": "2026-12-01T10:20+00:00",
+   "valeur": 97.86
   }
  ],
  "valeur": 97.86,
@@ -3986,7 +3990,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T10:15+00:00",
+ "mis_a_jour": "2026-12-01T10:20+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Franc suisse / Yen",
  "regle": "Franc suisse / Yen seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
