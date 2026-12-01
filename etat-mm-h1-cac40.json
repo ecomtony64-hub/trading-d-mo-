@@ -34,21 +34,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-01T15:30+00:00",
-   "marche": "CAC40",
-   "nom": "CAC 40 (France)",
-   "prix": 8173.2,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T15:35+00:00",
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
@@ -920,6 +905,21 @@
   },
   {
    "quand": "2026-12-01T20:20+00:00",
+   "marche": "CAC40",
+   "nom": "CAC 40 (France)",
+   "prix": 8217.7,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 41.09 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T20:25+00:00",
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
    "prix": 8217.7,
@@ -4478,6 +4478,10 @@
   {
    "quand": "2026-12-01T20:20+00:00",
    "valeur": 115.9
+  },
+  {
+   "quand": "2026-12-01T20:25+00:00",
+   "valeur": 115.9
   }
  ],
  "valeur": 115.9,
@@ -4486,7 +4490,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T20:20+00:00",
+ "mis_a_jour": "2026-12-01T20:25+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · CAC 40 (France)",
  "regle": "CAC 40 (France) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
