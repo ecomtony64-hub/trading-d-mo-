@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 101.35,
- "positions": [
-  {
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "sens": "VENTE",
-   "entree": 1.30356,
-   "stop": 1.30524,
-   "objectif": 1.30018,
-   "unites": 1000,
-   "risque": 1.55,
-   "marge": 39.88,
-   "reel": true,
-   "ouvert_le": "2026-11-30T14:00+00:00",
-   "t_entree": 1796047201,
-   "t_reel": 1796047223
-  }
- ],
+ "capital": 99.63,
+ "positions": [],
  "historique": [
   {
    "marche": "GBPUSD",
@@ -118,24 +102,29 @@
    "ferme_le": "2026-11-30T11:20+00:00",
    "frais_nuit": 0.0,
    "resultat": 2.16
+  },
+  {
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "sens": "VENTE",
+   "entree": 1.30356,
+   "stop": 1.30524,
+   "objectif": 1.30018,
+   "unites": 1000,
+   "risque": 1.55,
+   "marge": 39.88,
+   "reel": true,
+   "ouvert_le": "2026-11-30T14:00+00:00",
+   "t_entree": 1796047201,
+   "t_reel": 1796047223,
+   "sortie": 1.3053672834396364,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T02:19+00:00",
+   "frais_nuit": 0.06,
+   "resultat": -1.72
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T21:25+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.30397,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T21:30+00:00",
    "marche": "GBPUSD",
@@ -1011,6 +1000,21 @@
    "marche": "GBPUSD",
    "nom": "Livre / Dollar",
    "prix": 1.30492,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T02:20+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.30514,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -3686,15 +3690,19 @@
   {
    "quand": "2026-12-01T02:15+00:00",
    "valeur": 99.9
+  },
+  {
+   "quand": "2026-12-01T02:20+00:00",
+   "valeur": 99.63
   }
  ],
- "valeur": 99.9,
+ "valeur": 99.63,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T02:15+00:00",
+ "mis_a_jour": "2026-12-01T02:20+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Livre / Dollar",
  "regle": "Livre / Dollar seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

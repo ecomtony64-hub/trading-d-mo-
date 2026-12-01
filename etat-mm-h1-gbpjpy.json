@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 101.66,
- "positions": [
-  {
-   "marche": "GBPJPY",
-   "nom": "Livre / Yen",
-   "sens": "VENTE",
-   "entree": 208.011,
-   "stop": 208.368,
-   "objectif": 207.298,
-   "unites": 1000,
-   "risque": 2.05,
-   "marge": 59.86,
-   "reel": true,
-   "ouvert_le": "2026-11-30T13:35+00:00",
-   "t_entree": 1796045706,
-   "t_reel": 1796045724
-  }
- ],
+ "capital": 99.46,
+ "positions": [],
  "historique": [
   {
    "marche": "GBPJPY",
@@ -116,24 +100,29 @@
    "ferme_le": "2026-11-30T13:30+00:00",
    "frais_nuit": 0.0,
    "resultat": 3.85
+  },
+  {
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "sens": "VENTE",
+   "entree": 208.011,
+   "stop": 208.368,
+   "objectif": 207.298,
+   "unites": 1000,
+   "risque": 2.05,
+   "marge": 59.86,
+   "reel": true,
+   "ouvert_le": "2026-11-30T13:35+00:00",
+   "t_entree": 1796045706,
+   "t_reel": 1796045724,
+   "sortie": 208.38299999999998,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T02:15+00:00",
+   "frais_nuit": 0.06,
+   "resultat": -2.2
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T21:25+00:00",
-   "marche": "GBPJPY",
-   "nom": "Livre / Yen",
-   "prix": 208.105,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 59.9 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T21:30+00:00",
    "marche": "GBPJPY",
@@ -1009,6 +998,21 @@
    "marche": "GBPJPY",
    "nom": "Livre / Yen",
    "prix": 208.278,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T02:20+00:00",
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "prix": 208.347,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -3684,15 +3688,19 @@
   {
    "quand": "2026-12-01T02:15+00:00",
    "valeur": 99.89
+  },
+  {
+   "quand": "2026-12-01T02:20+00:00",
+   "valeur": 99.46
   }
  ],
- "valeur": 99.89,
+ "valeur": 99.46,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T02:15+00:00",
+ "mis_a_jour": "2026-12-01T02:20+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Livre / Yen",
  "regle": "Livre / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

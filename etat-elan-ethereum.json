@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 92.97,
+ "capital": 91.92,
  "positions": [
   {
    "marche": "ETHEREUM",
@@ -20,17 +20,17 @@
   {
    "marche": "ETHEREUM",
    "nom": "Ethereum",
-   "sens": "VENTE",
-   "entree": 1661.9,
-   "stop": 1685.3,
-   "objectif": 1615.1,
+   "sens": "ACHAT",
+   "entree": 1689.6,
+   "stop": 1663.8,
+   "objectif": 1741.3,
    "unites": 0.04,
-   "risque": 0.86,
-   "marge": 30.53,
+   "risque": 0.95,
+   "marge": 30.95,
    "reel": true,
-   "ouvert_le": "2026-12-01T02:05+00:00",
-   "t_entree": 1796090704,
-   "t_reel": 1796090711
+   "ouvert_le": "2026-12-01T02:20+00:00",
+   "t_entree": 1796091608,
+   "t_reel": 1796091611
   }
  ],
  "historique": [
@@ -272,25 +272,29 @@
    "ferme_le": "2026-11-30T22:15+00:00",
    "frais_nuit": 0.04,
    "resultat": -0.99
+  },
+  {
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "sens": "VENTE",
+   "entree": 1661.9,
+   "stop": 1685.3,
+   "objectif": 1615.1,
+   "unites": 0.04,
+   "risque": 0.86,
+   "marge": 30.53,
+   "reel": true,
+   "ouvert_le": "2026-12-01T02:05+00:00",
+   "t_entree": 1796090704,
+   "t_reel": 1796090711,
+   "sortie": 1690.3900146484375,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T02:20+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.05
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T21:25+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1635.6,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T21:30+00:00",
    "marche": "ETHEREUM",
@@ -1209,6 +1213,19 @@
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T02:20+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1685.9,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3876,15 +3893,19 @@
   {
    "quand": "2026-12-01T02:15+00:00",
    "valeur": 93.33
+  },
+  {
+   "quand": "2026-12-01T02:20+00:00",
+   "valeur": 93.14
   }
  ],
- "valeur": 93.33,
+ "valeur": 93.14,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T02:15+00:00",
+ "mis_a_jour": "2026-12-01T02:20+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Ethereum (risque fort)",
  "regle": "Ethereum seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
