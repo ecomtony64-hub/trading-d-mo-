@@ -31,6 +31,21 @@
    "ouvert_le": "2026-12-01T15:50+00:00",
    "t_entree": 1796139601,
    "t_reel": 1796140202
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "VENTE",
+   "entree": 3633.5,
+   "stop": 3661.8,
+   "objectif": 3576.9,
+   "unites": 0.38,
+   "risque": 9.9,
+   "marge": 63.54,
+   "reel": true,
+   "ouvert_le": "2026-12-01T16:55+00:00",
+   "t_entree": 1796143493,
+   "t_reel": 1796144102
   }
  ],
  "historique": [
@@ -468,22 +483,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T12:00+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3688.5,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
-    "Un trade a été ouvert sur ce marché il y a moins de 1 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T12:05+00:00",
    "marche": "OR",
@@ -1376,6 +1375,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 1 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T16:55+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3633.6,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5915,16 +5927,20 @@
   {
    "quand": "2026-12-01T16:50+00:00",
    "valeur": 100.45
+  },
+  {
+   "quand": "2026-12-01T16:55+00:00",
+   "valeur": 99.67
   }
  ],
  "risque_trade": 10.0,
- "valeur": 100.45,
+ "valeur": 99.67,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T16:50+00:00",
+ "mis_a_jour": "2026-12-01T16:55+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Élan 24 h (risque fort) (risque max)",
  "regle": "Or seulement. Le prix a bougé de plus de 0,3 % en 24 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
