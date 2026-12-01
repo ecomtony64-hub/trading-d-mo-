@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 93.59,
- "positions": [],
+ "positions": [
+  {
+   "marche": "AUDJPY",
+   "nom": "Dollar australien / Yen",
+   "sens": "ACHAT",
+   "entree": 106.405,
+   "stop": 106.181,
+   "objectif": 106.854,
+   "unites": 1000,
+   "risque": 1.28,
+   "marge": 30.48,
+   "reel": true,
+   "ouvert_le": "2026-12-01T12:05+00:00",
+   "t_entree": 1796126705,
+   "t_reel": 1796126720
+  }
+ ],
  "historique": [
   {
    "marche": "AUDJPY",
@@ -242,21 +258,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T07:10+00:00",
-   "marche": "AUDJPY",
-   "nom": "Dollar australien / Yen",
-   "prix": 106.079,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T07:15+00:00",
    "marche": "AUDJPY",
@@ -1176,6 +1177,19 @@
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T12:05+00:00",
+   "marche": "AUDJPY",
+   "nom": "Dollar australien / Yen",
+   "prix": 106.38,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4319,15 +4333,19 @@
   {
    "quand": "2026-12-01T12:00+00:00",
    "valeur": 93.59
+  },
+  {
+   "quand": "2026-12-01T12:05+00:00",
+   "valeur": 93.45
   }
  ],
- "valeur": 93.59,
+ "valeur": 93.45,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T12:00+00:00",
+ "mis_a_jour": "2026-12-01T12:05+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar australien / Yen",
  "regle": "Dollar australien / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

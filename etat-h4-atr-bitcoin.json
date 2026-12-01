@@ -30,6 +30,21 @@
    "ouvert_le": "2026-12-01T08:05+00:00",
    "t_entree": 1796112306,
    "t_reel": 1796112316
+  },
+  {
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "sens": "VENTE",
+   "entree": 61168.0,
+   "stop": 62853.0,
+   "objectif": 57799.0,
+   "unites": 0.001,
+   "risque": 1.54,
+   "marge": 28.0,
+   "reel": true,
+   "ouvert_le": "2026-12-01T12:05+00:00",
+   "t_entree": 1796126706,
+   "t_reel": 1796126715
   }
  ],
  "historique": [
@@ -133,21 +148,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T07:10+00:00",
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "prix": 60459.0,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 27.75 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T07:15+00:00",
    "marche": "BITCOIN",
@@ -1029,6 +1029,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T12:05+00:00",
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "prix": 61181.0,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4172,15 +4185,19 @@
   {
    "quand": "2026-12-01T12:00+00:00",
    "valeur": 92.08
+  },
+  {
+   "quand": "2026-12-01T12:05+00:00",
+   "valeur": 92.01
   }
  ],
- "valeur": 92.08,
+ "valeur": 92.01,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T12:00+00:00",
+ "mis_a_jour": "2026-12-01T12:05+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Bitcoin",
  "regle": "Bitcoin seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
