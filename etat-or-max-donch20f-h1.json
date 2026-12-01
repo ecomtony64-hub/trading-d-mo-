@@ -161,22 +161,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T15:20+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3644.1,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu).",
-    "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T15:25+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1058,6 +1042,21 @@
    "prix": 3641.5,
    "jour": "RANGE",
    "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T20:15+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3643.2,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
    "h1": "RANGE",
    "verdict": "PAS DE TRADE",
    "sens": null,
@@ -5763,6 +5762,10 @@
   {
    "quand": "2026-12-01T20:10+00:00",
    "valeur": 138.9
+  },
+  {
+   "quand": "2026-12-01T20:15+00:00",
+   "valeur": 138.9
   }
  ],
  "risque_trade": 10.0,
@@ -5772,7 +5775,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T20:10+00:00",
+ "mis_a_jour": "2026-12-01T20:15+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Cassure 20 + moyenne 200 1 h (risque max)",
  "regle": "Or seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
