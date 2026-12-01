@@ -1,53 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 96.47,
- "positions": [
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "ACHAT",
-   "entree": 3667.1,
-   "stop": 3634.6,
-   "objectif": 3732.0,
-   "unites": 0.14,
-   "risque": 4.17,
-   "marge": 23.55,
-   "reel": true,
-   "ouvert_le": "2026-12-01T04:10+00:00",
-   "t_entree": 1796097596,
-   "t_reel": 1796098202
-  },
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "ACHAT",
-   "entree": 3671.1,
-   "stop": 3634.6,
-   "objectif": 3744.2,
-   "unites": 0.14,
-   "risque": 4.7,
-   "marge": 23.59,
-   "reel": true,
-   "ouvert_le": "2026-12-01T07:00+00:00",
-   "t_entree": 1796107796,
-   "t_reel": 1796108402
-  },
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "ACHAT",
-   "entree": 3675.1,
-   "stop": 3634.6,
-   "objectif": 3756.0,
-   "unites": 0.13,
-   "risque": 4.82,
-   "marge": 21.88,
-   "reel": true,
-   "ouvert_le": "2026-12-01T08:00+00:00",
-   "t_entree": 1796111398,
-   "t_reel": 1796112002
-  }
- ],
+ "capital": 82.67,
+ "positions": [],
  "historique": [
   {
    "marche": "OR",
@@ -300,24 +254,69 @@
    "ferme_le": "2026-12-01T06:45+00:00",
    "frais_nuit": 0.0,
    "resultat": 8.62
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3667.1,
+   "stop": 3634.6,
+   "objectif": 3732.0,
+   "unites": 0.14,
+   "risque": 4.17,
+   "marge": 23.55,
+   "reel": true,
+   "ouvert_le": "2026-12-01T04:10+00:00",
+   "t_entree": 1796097596,
+   "t_reel": 1796098202,
+   "sortie": 3634.4,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T15:20+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -4.21
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3671.1,
+   "stop": 3634.6,
+   "objectif": 3744.2,
+   "unites": 0.14,
+   "risque": 4.7,
+   "marge": 23.59,
+   "reel": true,
+   "ouvert_le": "2026-12-01T07:00+00:00",
+   "t_entree": 1796107796,
+   "t_reel": 1796108402,
+   "sortie": 3634.4,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T15:20+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -4.72
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3675.1,
+   "stop": 3634.6,
+   "objectif": 3756.0,
+   "unites": 0.13,
+   "risque": 4.82,
+   "marge": 21.88,
+   "reel": true,
+   "ouvert_le": "2026-12-01T08:00+00:00",
+   "t_entree": 1796111398,
+   "t_reel": 1796112002,
+   "sortie": 3634.4,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T15:20+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -4.87
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T10:40+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3681.1,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T10:45+00:00",
    "marche": "OR",
@@ -1201,6 +1200,22 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3641.1,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h.",
+    "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T15:35+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3635.4,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -5681,16 +5696,20 @@
   {
    "quand": "2026-12-01T15:30+00:00",
    "valeur": 85.19
+  },
+  {
+   "quand": "2026-12-01T15:35+00:00",
+   "valeur": 82.67
   }
  ],
  "risque_trade": 5.0,
- "valeur": 85.19,
+ "valeur": 82.67,
  "news": "",
  "methode": "h4",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T15:30+00:00",
+ "mis_a_jour": "2026-12-01T15:35+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Tendance 4 h (risque fort)",
  "regle": "Or seulement. Tendance du graphique de 4 h seul, objectif 2 fois le risque ; risque 5 % du compte par trade, pause sous 50 € ; 4 trades ouverts au plus"
