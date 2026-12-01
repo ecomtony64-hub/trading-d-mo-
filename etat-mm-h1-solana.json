@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 95.81,
+ "capital": 94.97,
  "positions": [
   {
    "marche": "SOLANA",
@@ -31,21 +31,6 @@
    "ouvert_le": "2026-12-01T14:35+00:00",
    "t_entree": 1796135710,
    "t_reel": 1796135722
-  },
-  {
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "sens": "ACHAT",
-   "entree": 74.0,
-   "stop": 73.14,
-   "objectif": 75.74,
-   "unites": 0.9,
-   "risque": 0.72,
-   "marge": 30.5,
-   "reel": true,
-   "ouvert_le": "2026-12-01T18:40+00:00",
-   "t_entree": 1796150414,
-   "t_reel": 1796150426
   }
  ],
  "historique": [
@@ -344,24 +329,29 @@
    "ferme_le": "2026-12-01T14:30+00:00",
    "frais_nuit": 0.0,
    "resultat": -0.82
+  },
+  {
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "sens": "ACHAT",
+   "entree": 74.0,
+   "stop": 73.14,
+   "objectif": 75.74,
+   "unites": 0.9,
+   "risque": 0.72,
+   "marge": 30.5,
+   "reel": true,
+   "ouvert_le": "2026-12-01T18:40+00:00",
+   "t_entree": 1796150414,
+   "t_reel": 1796150426,
+   "sortie": 72.99,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T21:30+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -0.84
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T16:40+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 73.21,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T16:45+00:00",
    "marche": "SOLANA",
@@ -1260,6 +1250,21 @@
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette.",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T21:35+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 73.2,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
    "alerte": null
   }
@@ -4864,15 +4869,19 @@
   {
    "quand": "2026-12-01T21:31+00:00",
    "valeur": 95.55
+  },
+  {
+   "quand": "2026-12-01T21:35+00:00",
+   "valeur": 95.3
   }
  ],
- "valeur": 95.55,
+ "valeur": 95.3,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T21:31+00:00",
+ "mis_a_jour": "2026-12-01T21:35+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Solana",
  "regle": "Solana seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
