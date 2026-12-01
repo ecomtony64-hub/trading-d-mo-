@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 94.8,
- "positions": [],
+ "positions": [
+  {
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "sens": "ACHAT",
+   "entree": 0.8359,
+   "stop": 0.8351,
+   "objectif": 0.83749,
+   "unites": 1000,
+   "risque": 0.95,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-01T14:00+00:00",
+   "t_entree": 1796133604,
+   "t_reel": 1796133616
+  }
+ ],
  "historique": [
   {
    "marche": "EURGBP",
@@ -105,21 +121,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T09:05+00:00",
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "prix": 0.83475,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T09:10+00:00",
    "marche": "EURGBP",
@@ -1003,6 +1004,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T14:00+00:00",
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "prix": 0.83571,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4238,15 +4252,19 @@
   {
    "quand": "2026-12-01T13:55+00:00",
    "valeur": 94.8
+  },
+  {
+   "quand": "2026-12-01T14:00+00:00",
+   "valeur": 94.57
   }
  ],
- "valeur": 94.8,
+ "valeur": 94.57,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T13:55+00:00",
+ "mis_a_jour": "2026-12-01T14:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Euro / Livre",
  "regle": "Euro / Livre seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
