@@ -102,21 +102,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T10:30+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 44.255,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T10:35+00:00",
    "marche": "ARGENT",
    "nom": "Argent (métal)",
@@ -993,6 +978,22 @@
    "marche": "ARGENT",
    "nom": "Argent (métal)",
    "prix": 43.37,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette.",
+    "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T15:25+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 43.405,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -4305,15 +4306,19 @@
   {
    "quand": "2026-12-01T15:20+00:00",
    "valeur": 76.86
+  },
+  {
+   "quand": "2026-12-01T15:25+00:00",
+   "valeur": 77.09
   }
  ],
- "valeur": 76.86,
+ "valeur": 77.09,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T15:20+00:00",
+ "mis_a_jour": "2026-12-01T15:25+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Argent (métal)",
  "regle": "Argent (métal) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
