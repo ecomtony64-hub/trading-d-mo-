@@ -94,21 +94,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T09:15+00:00",
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "prix": 0.83466,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T09:20+00:00",
    "marche": "EURGBP",
    "nom": "Euro / Livre",
@@ -983,6 +968,21 @@
    "marche": "EURGBP",
    "nom": "Euro / Livre",
    "prix": 0.83564,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T14:10+00:00",
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "prix": 0.83555,
    "jour": "RANGE",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -4234,15 +4234,19 @@
   {
    "quand": "2026-12-01T14:05+00:00",
    "valeur": 91.04
+  },
+  {
+   "quand": "2026-12-01T14:10+00:00",
+   "valeur": 91.25
   }
  ],
- "valeur": 91.04,
+ "valeur": 91.25,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T14:05+00:00",
+ "mis_a_jour": "2026-12-01T14:10+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Euro / Livre",
  "regle": "Euro / Livre seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
