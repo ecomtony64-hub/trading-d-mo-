@@ -65,21 +65,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T17:30+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.42662,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T17:35+00:00",
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
@@ -954,6 +939,21 @@
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
    "prix": 1.42666,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T22:25+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.4268,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -4604,6 +4604,10 @@
   },
   {
    "quand": "2026-12-01T22:20+00:00",
+   "valeur": 95.57
+  },
+  {
+   "quand": "2026-12-01T22:25+00:00",
    "valeur": 95.57
   },
   {

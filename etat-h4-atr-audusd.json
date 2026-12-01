@@ -129,21 +129,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T17:30+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66326,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 30.52 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T17:35+00:00",
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
@@ -1003,6 +988,21 @@
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
    "prix": 0.66291,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T22:25+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.66309,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -4669,6 +4669,10 @@
   {
    "quand": "2026-12-01T22:20+00:00",
    "valeur": 102.29
+  },
+  {
+   "quand": "2026-12-01T22:25+00:00",
+   "valeur": 102.45
   },
   {
    "quand": "2026-12-01T22:25+00:00",
