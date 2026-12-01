@@ -117,36 +117,6 @@
    "quand": "2026-12-01T16:45+00:00",
    "marche": "EURUSD",
    "nom": "Euro / Dollar",
-   "prix": 1.08648,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
-   "quand": "2026-12-01T16:45+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3629.1,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
-  {
-   "quand": "2026-12-01T16:45+00:00",
-   "marche": "EURUSD",
-   "nom": "Euro / Dollar",
    "prix": 1.08672,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
@@ -1003,6 +973,36 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3631.4,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T19:10+00:00",
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "prix": 1.0866,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T19:10+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3633.0,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -7626,6 +7626,10 @@
   {
    "quand": "2026-12-01T19:05+00:00",
    "valeur": 116.99
+  },
+  {
+   "quand": "2026-12-01T19:10+00:00",
+   "valeur": 116.99
   }
  ],
  "valeur": 116.99,
@@ -7634,7 +7638,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T19:05+00:00",
+ "mis_a_jour": "2026-12-01T19:10+00:00",
  "erreur_calendrier": null,
  "nom": "Élastique jour",
  "regle": "Contre-pied quand le prix est très loin de sa moyenne de 20 jours, objectif 2 fois le risque"
