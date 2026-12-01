@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 99.32,
- "positions": [],
+ "positions": [
+  {
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "sens": "ACHAT",
+   "entree": 0.9566,
+   "stop": 0.9436,
+   "objectif": 0.9827,
+   "unites": 70,
+   "risque": 0.84,
+   "marge": 30.61,
+   "reel": true,
+   "ouvert_le": "2026-12-01T03:00+00:00",
+   "t_entree": 1796094008,
+   "t_reel": 1796094021
+  }
+ ],
  "historique": [
   {
    "marche": "XRP",
@@ -25,21 +41,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-11-30T22:05+00:00",
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "prix": 0.9357,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-11-30T22:10+00:00",
    "marche": "XRP",
@@ -923,6 +924,19 @@
    "raisons": [
     "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T03:00+00:00",
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "prix": 0.9529,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -3622,15 +3636,19 @@
   {
    "quand": "2026-12-01T02:55+00:00",
    "valeur": 99.32
+  },
+  {
+   "quand": "2026-12-01T03:00+00:00",
+   "valeur": 99.08
   }
  ],
- "valeur": 99.32,
+ "valeur": 99.08,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T02:55+00:00",
+ "mis_a_jour": "2026-12-01T03:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · XRP (Ripple)",
  "regle": "XRP (Ripple) seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
