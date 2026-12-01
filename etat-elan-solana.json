@@ -396,21 +396,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T17:00+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 73.2,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 30.32 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T17:05+00:00",
    "marche": "SOLANA",
    "nom": "Solana",
@@ -1292,6 +1277,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 30.29 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T22:00+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 73.18,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 30.32 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -4916,15 +4916,19 @@
   {
    "quand": "2026-12-01T21:55+00:00",
    "valeur": 90.17
+  },
+  {
+   "quand": "2026-12-01T22:00+00:00",
+   "valeur": 90.23
   }
  ],
- "valeur": 90.17,
+ "valeur": 90.23,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T21:55+00:00",
+ "mis_a_jour": "2026-12-01T22:00+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Solana (risque fort)",
  "regle": "Solana seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
