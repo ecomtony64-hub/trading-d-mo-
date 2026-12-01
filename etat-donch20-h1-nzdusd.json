@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 92.83,
- "positions": [
-  {
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "sens": "ACHAT",
-   "entree": 0.54468,
-   "stop": 0.54398,
-   "objectif": 0.54607,
-   "unites": 1000,
-   "risque": 0.64,
-   "marge": 24.93,
-   "reel": true,
-   "ouvert_le": "2026-12-01T10:00+00:00",
-   "t_entree": 1796119203,
-   "t_reel": 1796119217
-  }
- ],
+ "capital": 92.07,
+ "positions": [],
  "historique": [
   {
    "marche": "NZDUSD",
@@ -237,24 +221,29 @@
    "ferme_le": "2026-12-01T02:38+00:00",
    "frais_nuit": 0.02,
    "resultat": -1.05
+  },
+  {
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "sens": "ACHAT",
+   "entree": 0.54468,
+   "stop": 0.54398,
+   "objectif": 0.54607,
+   "unites": 1000,
+   "risque": 0.64,
+   "marge": 24.93,
+   "reel": true,
+   "ouvert_le": "2026-12-01T10:00+00:00",
+   "t_entree": 1796119203,
+   "t_reel": 1796119217,
+   "sortie": 0.5438512729644776,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T14:15+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -0.76
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T09:25+00:00",
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "prix": 0.54428,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T09:30+00:00",
    "marche": "NZDUSD",
@@ -1165,6 +1154,21 @@
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
    "prix": 0.54407,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T14:20+00:00",
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "prix": 0.54392,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -4424,15 +4428,19 @@
   {
    "quand": "2026-12-01T14:15+00:00",
    "valeur": 92.27
+  },
+  {
+   "quand": "2026-12-01T14:20+00:00",
+   "valeur": 92.07
   }
  ],
- "valeur": 92.27,
+ "valeur": 92.07,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T14:15+00:00",
+ "mis_a_jour": "2026-12-01T14:20+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Dollar néo-zélandais / Dollar",
  "regle": "Dollar néo-zélandais / Dollar seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
