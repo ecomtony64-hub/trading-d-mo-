@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 89.47,
- "positions": [
-  {
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "sens": "VENTE",
-   "entree": 1.30539,
-   "stop": 1.30694,
-   "objectif": 1.30231,
-   "unites": 1000,
-   "risque": 1.41,
-   "marge": 39.88,
-   "reel": true,
-   "ouvert_le": "2026-12-01T13:05+00:00",
-   "t_entree": 1796130302,
-   "t_reel": 1796130319
-  }
- ],
+ "capital": 92.3,
+ "positions": [],
  "historique": [
   {
    "marche": "GBPUSD",
@@ -275,24 +259,29 @@
    "ferme_le": "2026-12-01T03:15+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.45
+  },
+  {
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "sens": "VENTE",
+   "entree": 1.30539,
+   "stop": 1.30694,
+   "objectif": 1.30231,
+   "unites": 1000,
+   "risque": 1.41,
+   "marge": 39.88,
+   "reel": true,
+   "ouvert_le": "2026-12-01T13:05+00:00",
+   "t_entree": 1796130302,
+   "t_reel": 1796130319,
+   "sortie": 1.30231,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-01T15:05+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 2.83
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T10:10+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.30916,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T10:15+00:00",
    "marche": "GBPUSD",
@@ -1177,6 +1166,21 @@
    "raisons": [
     "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T15:05+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.3021,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
    ],
    "alerte": null
   }
@@ -4465,15 +4469,19 @@
   {
    "quand": "2026-12-01T15:00+00:00",
    "valeur": 90.86
+  },
+  {
+   "quand": "2026-12-01T15:05+00:00",
+   "valeur": 92.3
   }
  ],
- "valeur": 90.86,
+ "valeur": 92.3,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T15:00+00:00",
+ "mis_a_jour": "2026-12-01T15:05+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Livre / Dollar",
  "regle": "Livre / Dollar seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
