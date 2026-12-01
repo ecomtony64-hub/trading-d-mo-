@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 90.25,
+ "capital": 94.69,
  "positions": [
   {
    "marche": "EURCHF",
@@ -21,16 +21,16 @@
    "marche": "EURCHF",
    "nom": "Euro / Franc suisse",
    "sens": "ACHAT",
-   "entree": 0.91613,
-   "stop": 0.91409,
-   "objectif": 0.92022,
+   "entree": 0.92066,
+   "stop": 0.91868,
+   "objectif": 0.92463,
    "unites": 1000,
-   "risque": 2.23,
+   "risque": 2.15,
    "marge": 33.33,
    "reel": true,
-   "ouvert_le": "2026-11-30T22:30+00:00",
-   "t_entree": 1796077803,
-   "t_reel": 1796077819
+   "ouvert_le": "2026-12-01T14:50+00:00",
+   "t_entree": 1796136604,
+   "t_reel": 1796136621
   }
  ],
  "historique": [
@@ -131,24 +131,29 @@
    "ferme_le": "2026-11-30T14:10+00:00",
    "frais_nuit": 0.0,
    "resultat": -2.02
+  },
+  {
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.91613,
+   "stop": 0.91409,
+   "objectif": 0.92022,
+   "unites": 1000,
+   "risque": 2.23,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-11-30T22:30+00:00",
+   "t_entree": 1796077803,
+   "t_reel": 1796077819,
+   "sortie": 0.92022,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-01T14:45+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 4.44
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T09:55+00:00",
-   "marche": "EURCHF",
-   "nom": "Euro / Franc suisse",
-   "prix": 0.91632,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T10:00+00:00",
    "marche": "EURCHF",
@@ -1032,6 +1037,19 @@
    "raisons": [
     "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T14:50+00:00",
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "prix": 0.92041,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4307,15 +4325,19 @@
   {
    "quand": "2026-12-01T14:45+00:00",
    "valeur": 98.25
+  },
+  {
+   "quand": "2026-12-01T14:50+00:00",
+   "valeur": 99.08
   }
  ],
- "valeur": 98.25,
+ "valeur": 99.08,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T14:45+00:00",
+ "mis_a_jour": "2026-12-01T14:50+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro / Franc suisse",
  "regle": "Euro / Franc suisse seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

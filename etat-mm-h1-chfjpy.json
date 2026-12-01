@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 104.25,
+ "capital": 108.11,
  "positions": [
   {
    "marche": "CHFJPY",
    "nom": "Franc suisse / Yen",
    "sens": "VENTE",
-   "entree": 189.869,
-   "stop": 190.206,
-   "objectif": 189.197,
+   "entree": 189.116,
+   "stop": 189.507,
+   "objectif": 188.335,
    "unites": 1000,
-   "risque": 1.93,
-   "marge": 54.44,
+   "risque": 2.24,
+   "marge": 54.32,
    "reel": true,
-   "ouvert_le": "2026-12-01T12:55+00:00",
-   "t_entree": 1796129707,
-   "t_reel": 1796129721
+   "ouvert_le": "2026-12-01T14:50+00:00",
+   "t_entree": 1796136607,
+   "t_reel": 1796136621
   }
  ],
  "historique": [
@@ -77,24 +77,29 @@
    "ferme_le": "2026-12-01T05:45+00:00",
    "frais_nuit": 0.05,
    "resultat": -2.09
+  },
+  {
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "sens": "VENTE",
+   "entree": 189.869,
+   "stop": 190.206,
+   "objectif": 189.197,
+   "unites": 1000,
+   "risque": 1.93,
+   "marge": 54.44,
+   "reel": true,
+   "ouvert_le": "2026-12-01T12:55+00:00",
+   "t_entree": 1796129707,
+   "t_reel": 1796129721,
+   "sortie": 189.197,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-01T14:45+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 3.86
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T09:55+00:00",
-   "marche": "CHFJPY",
-   "nom": "Franc suisse / Yen",
-   "prix": 190.353,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T10:00+00:00",
    "marche": "CHFJPY",
@@ -976,6 +981,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T14:50+00:00",
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "prix": 189.124,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4251,15 +4269,19 @@
   {
    "quand": "2026-12-01T14:45+00:00",
    "valeur": 107.69
+  },
+  {
+   "quand": "2026-12-01T14:50+00:00",
+   "valeur": 107.89
   }
  ],
- "valeur": 107.69,
+ "valeur": 107.89,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T14:45+00:00",
+ "mis_a_jour": "2026-12-01T14:50+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Franc suisse / Yen",
  "regle": "Franc suisse / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
