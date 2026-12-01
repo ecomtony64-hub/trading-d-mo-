@@ -116,21 +116,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-11-30T22:20+00:00",
-   "marche": "GAZ",
-   "nom": "Gaz naturel",
-   "prix": 3.408,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 31.31 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-11-30T22:25+00:00",
    "marche": "GAZ",
    "nom": "Gaz naturel",
@@ -1002,6 +987,21 @@
   },
   {
    "quand": "2026-12-01T03:10+00:00",
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "prix": 3.405,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 31.25 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T03:15+00:00",
    "marche": "GAZ",
    "nom": "Gaz naturel",
    "prix": 3.405,
@@ -3724,6 +3724,10 @@
   {
    "quand": "2026-12-01T03:10+00:00",
    "valeur": 89.28
+  },
+  {
+   "quand": "2026-12-01T03:15+00:00",
+   "valeur": 89.28
   }
  ],
  "valeur": 89.28,
@@ -3732,7 +3736,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T03:10+00:00",
+ "mis_a_jour": "2026-12-01T03:15+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Gaz naturel",
  "regle": "Gaz naturel seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
