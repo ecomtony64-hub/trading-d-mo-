@@ -81,21 +81,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T14:25+00:00",
-   "marche": "CHFJPY",
-   "nom": "Franc suisse / Yen",
-   "prix": 189.327,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 54.35 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T14:30+00:00",
    "marche": "CHFJPY",
    "nom": "Franc suisse / Yen",
@@ -966,6 +951,21 @@
    "marche": "CHFJPY",
    "nom": "Franc suisse / Yen",
    "prix": 189.925,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T19:20+00:00",
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "prix": 189.933,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -4469,15 +4469,19 @@
   {
    "quand": "2026-12-01T19:15+00:00",
    "valeur": 95.82
+  },
+  {
+   "quand": "2026-12-01T19:20+00:00",
+   "valeur": 95.77
   }
  ],
- "valeur": 95.82,
+ "valeur": 95.77,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T19:15+00:00",
+ "mis_a_jour": "2026-12-01T19:20+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Franc suisse / Yen",
  "regle": "Franc suisse / Yen seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
