@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 99.43,
- "positions": [
-  {
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "sens": "ACHAT",
-   "entree": 159.813,
-   "stop": 159.652,
-   "objectif": 160.135,
-   "unites": 1000,
-   "risque": 0.93,
-   "marge": 30.56,
-   "reel": true,
-   "ouvert_le": "2026-12-01T07:45+00:00",
-   "t_entree": 1796111103,
-   "t_reel": 1796111116
-  }
- ],
+ "capital": 101.28,
+ "positions": [],
  "historique": [
   {
    "marche": "USDJPY",
@@ -78,25 +62,29 @@
    "ferme_le": "2026-12-01T07:45+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.06
+  },
+  {
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "sens": "ACHAT",
+   "entree": 159.813,
+   "stop": 159.652,
+   "objectif": 160.135,
+   "unites": 1000,
+   "risque": 0.93,
+   "marge": 30.56,
+   "reel": true,
+   "ouvert_le": "2026-12-01T07:45+00:00",
+   "t_entree": 1796111103,
+   "t_reel": 1796111116,
+   "sortie": 160.135,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-01T15:05+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 1.85
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T10:15+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 159.723,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T10:20+00:00",
    "marche": "USDJPY",
@@ -994,6 +982,22 @@
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
    "prix": 160.02,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
+    "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T15:10+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 160.095,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -4294,15 +4298,19 @@
   {
    "quand": "2026-12-01T15:05+00:00",
    "valeur": 100.62
+  },
+  {
+   "quand": "2026-12-01T15:10+00:00",
+   "valeur": 101.28
   }
  ],
- "valeur": 100.62,
+ "valeur": 101.28,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T15:05+00:00",
+ "mis_a_jour": "2026-12-01T15:10+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Dollar / Yen",
  "regle": "Dollar / Yen seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

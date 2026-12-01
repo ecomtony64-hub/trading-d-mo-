@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 100.6,
- "positions": [
-  {
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "sens": "ACHAT",
-   "entree": 0.66446,
-   "stop": 0.66326,
-   "objectif": 0.66688,
-   "unites": 1000,
-   "risque": 1.11,
-   "marge": 30.49,
-   "reel": true,
-   "ouvert_le": "2026-12-01T14:35+00:00",
-   "t_entree": 1796135644,
-   "t_reel": 1796135703
-  }
- ],
+ "capital": 99.35,
+ "positions": [],
  "historique": [
   {
    "marche": "AUDUSD",
@@ -157,24 +141,29 @@
    "ferme_le": "2026-12-01T14:40+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.1
+  },
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "ACHAT",
+   "entree": 0.66446,
+   "stop": 0.66326,
+   "objectif": 0.66688,
+   "unites": 1000,
+   "risque": 1.11,
+   "marge": 30.49,
+   "reel": true,
+   "ouvert_le": "2026-12-01T14:35+00:00",
+   "t_entree": 1796135644,
+   "t_reel": 1796135703,
+   "sortie": 0.6630989735603332,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-01T15:10+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.25
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T10:15+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66481,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T10:20+00:00",
    "marche": "AUDUSD",
@@ -1057,6 +1046,21 @@
    "raisons": [
     "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-01T15:10+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.66317,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Annonce rouge USD ISM Manufacturing PMI 15h00 UTC (16h Paris)"
    ],
    "alerte": null
   }
@@ -4349,15 +4353,19 @@
   {
    "quand": "2026-12-01T15:05+00:00",
    "valeur": 100.19
+  },
+  {
+   "quand": "2026-12-01T15:10+00:00",
+   "valeur": 99.35
   }
  ],
- "valeur": 100.19,
+ "valeur": 99.35,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-01T15:05+00:00",
+ "mis_a_jour": "2026-12-01T15:10+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar australien / Dollar (risque fort)",
  "regle": "Dollar australien / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
