@@ -205,22 +205,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T20:55+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.663,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T21:00+00:00",
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
@@ -1161,6 +1145,21 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
     "Annonce rouge AUD GDP 00:30 UTC (2/12)"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T01:50+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.66203,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
    "alerte": null
   }
@@ -4973,6 +4972,10 @@
   {
    "quand": "2026-12-02T01:45+00:00",
    "valeur": 95.44
+  },
+  {
+   "quand": "2026-12-02T01:50+00:00",
+   "valeur": 95.44
   }
  ],
  "valeur": 95.44,
@@ -4981,7 +4984,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T01:45+00:00",
+ "mis_a_jour": "2026-12-02T01:50+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar australien / Dollar (risque fort)",
  "regle": "Dollar australien / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
