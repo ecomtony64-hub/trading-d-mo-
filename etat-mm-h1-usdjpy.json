@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 107.63,
+ "capital": 106.31,
  "positions": [
   {
    "marche": "USDJPY",
@@ -16,21 +16,6 @@
    "ouvert_le": "2026-12-01T18:15+00:00",
    "t_entree": 1796148903,
    "t_reel": 1796148926
-  },
-  {
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "sens": "ACHAT",
-   "entree": 160.883,
-   "stop": 160.66,
-   "objectif": 161.329,
-   "unites": 1000,
-   "risque": 1.28,
-   "marge": 30.71,
-   "reel": true,
-   "ouvert_le": "2026-12-01T22:20+00:00",
-   "t_entree": 1796163600,
-   "t_reel": 1796163625
   },
   {
    "marche": "USDJPY",
@@ -307,24 +292,29 @@
    "ferme_le": "2026-12-01T18:10+00:00",
    "frais_nuit": 0.0,
    "resultat": 2.59
+  },
+  {
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "sens": "ACHAT",
+   "entree": 160.883,
+   "stop": 160.66,
+   "objectif": 161.329,
+   "unites": 1000,
+   "risque": 1.28,
+   "marge": 30.71,
+   "reel": true,
+   "ouvert_le": "2026-12-01T22:20+00:00",
+   "t_entree": 1796163600,
+   "t_reel": 1796163625,
+   "sortie": 160.6525,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T03:35+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.32
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T22:40+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 160.775,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T22:45+00:00",
    "marche": "USDJPY",
@@ -1198,6 +1188,21 @@
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
    "prix": 160.702,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T03:40+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 160.669,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -5105,15 +5110,19 @@
   {
    "quand": "2026-12-02T03:35+00:00",
    "valeur": 106.39
+  },
+  {
+   "quand": "2026-12-02T03:40+00:00",
+   "valeur": 105.73
   }
  ],
- "valeur": 106.39,
+ "valeur": 105.73,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T03:35+00:00",
+ "mis_a_jour": "2026-12-02T03:40+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar / Yen",
  "regle": "Dollar / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
