@@ -439,21 +439,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T10:30+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3649.1,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 38.62 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T10:35+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1330,6 +1315,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3678.2,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T15:25+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3680.2,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -6968,6 +6968,10 @@
   },
   {
    "quand": "2026-12-02T15:20+00:00",
+   "valeur": 71.01
+  },
+  {
+   "quand": "2026-12-02T15:25+00:00",
    "valeur": 71.01
   },
   {
