@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 88.29,
- "positions": [],
+ "positions": [
+  {
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "sens": "ACHAT",
+   "entree": 3.622,
+   "stop": 3.553,
+   "objectif": 3.76,
+   "unites": 90,
+   "risque": 5.72,
+   "marge": 30.03,
+   "reel": true,
+   "ouvert_le": "2026-12-02T19:00+00:00",
+   "t_entree": 1796237414,
+   "t_reel": 1796238026
+  }
+ ],
  "historique": [
   {
    "marche": "GAZ",
@@ -125,22 +141,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T14:05+00:00",
-   "marche": "GAZ",
-   "nom": "Gaz naturel",
-   "prix": 3.507,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T14:10+00:00",
    "marche": "GAZ",
@@ -1033,6 +1033,19 @@
    "raisons": [
     "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T19:00+00:00",
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "prix": 3.616,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5680,15 +5693,19 @@
   {
    "quand": "2026-12-02T18:55+00:00",
    "valeur": 88.29
+  },
+  {
+   "quand": "2026-12-02T19:00+00:00",
+   "valeur": 87.79
   }
  ],
- "valeur": 88.29,
+ "valeur": 87.79,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T18:55+00:00",
+ "mis_a_jour": "2026-12-02T19:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Gaz naturel",
  "regle": "Gaz naturel seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
