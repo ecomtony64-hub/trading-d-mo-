@@ -31,6 +31,21 @@
    "ouvert_le": "2026-12-02T15:30+00:00",
    "t_entree": 1796224801,
    "t_reel": 1796225403
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "VENTE",
+   "entree": 3669.0,
+   "stop": 3704.2,
+   "objectif": 3598.6,
+   "unites": 0.3,
+   "risque": 9.73,
+   "marge": 50.73,
+   "reel": true,
+   "ouvert_le": "2026-12-02T16:35+00:00",
+   "t_entree": 1796228699,
+   "t_reel": 1796229302
   }
  ],
  "historique": [
@@ -628,21 +643,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T11:40+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3659.9,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Déjà 4 trade(s) ouvert(s) sur ce compte."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T11:45+00:00",
    "marche": "OR",
@@ -1520,6 +1520,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 1 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T16:35+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3669.1,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7211,16 +7224,20 @@
   {
    "quand": "2026-12-02T16:30+00:00",
    "valeur": 59.8
+  },
+  {
+   "quand": "2026-12-02T16:35+00:00",
+   "valeur": 61.77
   }
  ],
  "risque_trade": 10.0,
- "valeur": 59.8,
+ "valeur": 61.77,
  "news": "",
  "methode": "h4",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T16:30+00:00",
+ "mis_a_jour": "2026-12-02T16:35+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Tendance 4 h (risque max)",
  "regle": "Or seulement. Tendance du graphique de 4 h seul, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
