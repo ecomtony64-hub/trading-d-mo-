@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 83.43,
+ "capital": 79.43,
  "positions": [
   {
    "marche": "OR",
@@ -31,21 +31,6 @@
    "ouvert_le": "2026-12-01T16:55+00:00",
    "t_entree": 1796143493,
    "t_reel": 1796144102
-  },
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "VENTE",
-   "entree": 3627.9,
-   "stop": 3656.3,
-   "objectif": 3571.2,
-   "unites": 0.15,
-   "risque": 3.92,
-   "marge": 25.05,
-   "reel": true,
-   "ouvert_le": "2026-12-01T18:00+00:00",
-   "t_entree": 1796147397,
-   "t_reel": 1796148003
   }
  ],
  "historique": [
@@ -264,24 +249,29 @@
    "ferme_le": "2026-12-01T15:20+00:00",
    "frais_nuit": 0.0,
    "resultat": -4.85
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "VENTE",
+   "entree": 3627.9,
+   "stop": 3656.3,
+   "objectif": 3571.2,
+   "unites": 0.15,
+   "risque": 3.92,
+   "marge": 25.05,
+   "reel": true,
+   "ouvert_le": "2026-12-01T18:00+00:00",
+   "t_entree": 1796147397,
+   "t_reel": 1796148003,
+   "sortie": 3656.5,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T10:25+00:00",
+   "frais_nuit": 0.06,
+   "resultat": -4.0
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T05:45+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3630.2,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 25.06 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T05:50+00:00",
    "marche": "OR",
@@ -1160,6 +1150,21 @@
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T10:40+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3655.1,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -6568,16 +6573,20 @@
   {
    "quand": "2026-12-02T10:35+00:00",
    "valeur": 75.78
+  },
+  {
+   "quand": "2026-12-02T10:40+00:00",
+   "valeur": 73.61
   }
  ],
  "risque_trade": 5.0,
- "valeur": 75.78,
+ "valeur": 73.61,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T10:35+00:00",
+ "mis_a_jour": "2026-12-02T10:40+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Moyennes 1 h (risque fort) (risque fort)",
  "regle": "Or seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 5 % du compte par trade, pause sous 50 € ; 4 trades ouverts au plus"
