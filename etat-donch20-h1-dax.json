@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-02T09:46+00:00",
-   "marche": "DAX",
-   "nom": "DAX (Allemagne)",
-   "prix": 25592.5,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T09:50+00:00",
    "marche": "DAX",
    "nom": "DAX (Allemagne)",
@@ -901,6 +886,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 128.65 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T14:45+00:00",
+   "marche": "DAX",
+   "nom": "DAX (Allemagne)",
+   "prix": 25727.3,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 128.64 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -5341,6 +5341,10 @@
   {
    "quand": "2026-12-02T14:40+00:00",
    "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-02T14:45+00:00",
+   "valeur": 100.0
   }
  ],
  "valeur": 100.0,
@@ -5349,7 +5353,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T14:40+00:00",
+ "mis_a_jour": "2026-12-02T14:45+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · DAX (Allemagne)",
  "regle": "DAX (Allemagne) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
