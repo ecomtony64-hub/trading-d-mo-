@@ -1,36 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 85.55,
+ "capital": 102.92,
  "positions": [
   {
    "marche": "NIKKEI",
    "nom": "Nikkei 225 (Japon)",
    "sens": "ACHAT",
-   "entree": 60083.0,
-   "stop": 59627.0,
-   "objectif": 60996.0,
+   "entree": 61085.0,
+   "stop": 60636.0,
+   "objectif": 61984.0,
    "unites": 1.7,
-   "risque": 4.45,
-   "marge": 29.3,
+   "risque": 4.38,
+   "marge": 29.74,
    "reel": true,
-   "ouvert_le": "2026-11-30T06:45+00:00",
-   "t_entree": 1796020200,
-   "t_reel": 1796021158
-  },
-  {
-   "marche": "NIKKEI",
-   "nom": "Nikkei 225 (Japon)",
-   "sens": "ACHAT",
-   "entree": 60058.0,
-   "stop": 59605.0,
-   "objectif": 60966.0,
-   "unites": 1.7,
-   "risque": 4.44,
-   "marge": 29.39,
-   "reel": true,
-   "ouvert_le": "2026-12-01T00:15+00:00",
-   "t_entree": 1796083205,
-   "t_reel": 1796084122
+   "ouvert_le": "2026-12-02T00:20+00:00",
+   "t_entree": 1796169905,
+   "t_reel": 1796170820
   }
  ],
  "historique": [
@@ -72,24 +57,49 @@
    "ferme_le": "2026-11-27T03:30+00:00",
    "frais_nuit": 0.0,
    "resultat": -8.57
+  },
+  {
+   "marche": "NIKKEI",
+   "nom": "Nikkei 225 (Japon)",
+   "sens": "ACHAT",
+   "entree": 60083.0,
+   "stop": 59627.0,
+   "objectif": 60996.0,
+   "unites": 1.7,
+   "risque": 4.45,
+   "marge": 29.3,
+   "reel": true,
+   "ouvert_le": "2026-11-30T06:45+00:00",
+   "t_entree": 1796020200,
+   "t_reel": 1796021158,
+   "sortie": 60996.0,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-02T00:00+00:00",
+   "frais_nuit": 0.24,
+   "resultat": 8.65
+  },
+  {
+   "marche": "NIKKEI",
+   "nom": "Nikkei 225 (Japon)",
+   "sens": "ACHAT",
+   "entree": 60058.0,
+   "stop": 59605.0,
+   "objectif": 60966.0,
+   "unites": 1.7,
+   "risque": 4.44,
+   "marge": 29.39,
+   "reel": true,
+   "ouvert_le": "2026-12-01T00:15+00:00",
+   "t_entree": 1796083205,
+   "t_reel": 1796084122,
+   "sortie": 60966.0,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-02T00:00+00:00",
+   "frais_nuit": 0.12,
+   "resultat": 8.72
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T19:25+00:00",
-   "marche": "NIKKEI",
-   "nom": "Nikkei 225 (Japon)",
-   "prix": 60356.0,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 29.37 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T19:30+00:00",
    "marche": "NIKKEI",
@@ -973,6 +983,19 @@
    "raisons": [
     "Compte trop petit : le courtier demanderait 29.54 € de garantie pour cette position."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T00:20+00:00",
+   "marche": "NIKKEI",
+   "nom": "Nikkei 225 (Japon)",
+   "prix": 61073.0,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4712,15 +4735,19 @@
   {
    "quand": "2026-12-02T00:15+00:00",
    "valeur": 96.42
+  },
+  {
+   "quand": "2026-12-02T00:20+00:00",
+   "valeur": 102.8
   }
  ],
- "valeur": 96.42,
+ "valeur": 102.8,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T00:15+00:00",
+ "mis_a_jour": "2026-12-02T00:20+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Nikkei 225 (Japon)",
  "regle": "Nikkei 225 (Japon) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
