@@ -62,21 +62,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T19:20+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.96379,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T19:25+00:00",
    "marche": "GBPAUD",
    "nom": "Livre / Dollar australien",
@@ -969,6 +954,23 @@
    "marche": "GBPAUD",
    "nom": "Livre / Dollar australien",
    "prix": 1.96469,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu).",
+    "Annonce importante trop proche : GDP q/q (AUD).",
+    "Annonce rouge AUD GDP 00:30 UTC (2/12)"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T00:15+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.9641,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -4714,15 +4716,19 @@
   {
    "quand": "2026-12-02T00:10+00:00",
    "valeur": 96.78
+  },
+  {
+   "quand": "2026-12-02T00:15+00:00",
+   "valeur": 97.14
   }
  ],
- "valeur": 96.78,
+ "valeur": 97.14,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T00:10+00:00",
+ "mis_a_jour": "2026-12-02T00:15+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Livre / Dollar australien",
  "regle": "Livre / Dollar australien seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
