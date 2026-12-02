@@ -383,21 +383,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T13:40+00:00",
-   "marche": "AUDJPY",
-   "nom": "Dollar australien / Yen",
-   "prix": 106.811,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Avertissement Japon (intervention possible) contre la hausse"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T13:45+00:00",
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
@@ -1272,6 +1257,21 @@
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
    "prix": 106.817,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Avertissement Japon (intervention possible) contre la hausse"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T18:35+00:00",
+   "marche": "AUDJPY",
+   "nom": "Dollar australien / Yen",
+   "prix": 106.805,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -5907,6 +5907,10 @@
   {
    "quand": "2026-12-02T18:30+00:00",
    "valeur": 96.01
+  },
+  {
+   "quand": "2026-12-02T18:35+00:00",
+   "valeur": 96.01
   }
  ],
  "valeur": 96.01,
@@ -5915,7 +5919,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T18:30+00:00",
+ "mis_a_jour": "2026-12-02T18:35+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar australien / Yen",
  "regle": "Dollar australien / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
