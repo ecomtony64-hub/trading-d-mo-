@@ -599,21 +599,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T07:25+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3634.1,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Déjà 4 trade(s) ouvert(s) sur ce compte."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T07:30+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1485,6 +1470,21 @@
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Déjà 4 trade(s) ouvert(s) sur ce compte."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T12:20+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3660.5,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -6973,16 +6973,20 @@
   {
    "quand": "2026-12-02T12:15+00:00",
    "valeur": 51.97
+  },
+  {
+   "quand": "2026-12-02T12:20+00:00",
+   "valeur": 51.13
   }
  ],
  "risque_trade": 10.0,
- "valeur": 51.97,
+ "valeur": 51.13,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T12:15+00:00",
+ "mis_a_jour": "2026-12-02T12:20+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Élan 24 h (risque fort) (risque max)",
  "regle": "Or seulement. Le prix a bougé de plus de 0,3 % en 24 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
