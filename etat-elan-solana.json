@@ -456,21 +456,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T16:10+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 72.31,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T16:15+00:00",
    "marche": "SOLANA",
    "nom": "Solana",
@@ -1335,6 +1320,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 30.05 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T21:05+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 72.25,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
    "alerte": null
   },
@@ -6097,6 +6097,10 @@
   },
   {
    "quand": "2026-12-02T21:00+00:00",
+   "valeur": 86.75
+  },
+  {
+   "quand": "2026-12-02T21:05+00:00",
    "valeur": 86.75
   },
   {

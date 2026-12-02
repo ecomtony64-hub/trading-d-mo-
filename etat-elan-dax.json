@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-02T16:10+00:00",
-   "marche": "DAX",
-   "nom": "DAX (Allemagne)",
-   "prix": 25799.1,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 129.0 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T16:15+00:00",
    "marche": "DAX",
    "nom": "DAX (Allemagne)",
@@ -876,6 +861,21 @@
   },
   {
    "quand": "2026-12-02T21:00+00:00",
+   "marche": "DAX",
+   "nom": "DAX (Allemagne)",
+   "prix": 25801.2,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 129.01 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T21:05+00:00",
    "marche": "DAX",
    "nom": "DAX (Allemagne)",
    "prix": 25801.2,
@@ -5648,6 +5648,10 @@
   },
   {
    "quand": "2026-12-02T21:00+00:00",
+   "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-02T21:05+00:00",
    "valeur": 100.0
   },
   {
