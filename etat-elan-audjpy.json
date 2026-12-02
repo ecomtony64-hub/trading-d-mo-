@@ -296,21 +296,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T04:50+00:00",
-   "marche": "AUDJPY",
-   "nom": "Dollar australien / Yen",
-   "prix": 106.569,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T04:55+00:00",
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
@@ -1192,6 +1177,21 @@
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
    "prix": 106.937,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "marche": "AUDJPY",
+   "nom": "Dollar australien / Yen",
+   "prix": 106.946,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -5399,9 +5399,13 @@
   {
    "quand": "2026-12-02T09:45+00:00",
    "valeur": 108.0
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "valeur": 108.11
   }
  ],
- "valeur": 108.0,
+ "valeur": 108.11,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

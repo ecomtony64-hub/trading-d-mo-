@@ -316,21 +316,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T04:50+00:00",
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "prix": 86.72,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 31.93 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T04:55+00:00",
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
@@ -1212,6 +1197,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 32.12 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "prix": 87.36,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 32.15 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -5412,9 +5412,13 @@
   {
    "quand": "2026-12-02T09:45+00:00",
    "valeur": 83.67
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "valeur": 84.33
   }
  ],
- "valeur": 83.67,
+ "valeur": 84.33,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

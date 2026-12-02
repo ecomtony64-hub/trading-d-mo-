@@ -60,21 +60,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T04:50+00:00",
-   "marche": "EURAUD",
-   "nom": "Euro / Dollar australien",
-   "prix": 1.6374,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 50.0 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T04:55+00:00",
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
@@ -949,6 +934,21 @@
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
    "prix": 1.63764,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 50.0 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "prix": 1.63769,
    "jour": "HAUSSIER",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -5156,9 +5156,13 @@
   {
    "quand": "2026-12-02T09:45+00:00",
    "valeur": 84.1
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "valeur": 84.13
   }
  ],
- "valeur": 84.1,
+ "valeur": 84.13,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

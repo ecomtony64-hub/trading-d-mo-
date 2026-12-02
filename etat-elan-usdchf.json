@@ -237,21 +237,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T04:50+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.84675,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 30.69 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T04:55+00:00",
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
@@ -1126,6 +1111,21 @@
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
    "prix": 0.84868,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.8487,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -5333,9 +5333,13 @@
   {
    "quand": "2026-12-02T09:45+00:00",
    "valeur": 98.41
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "valeur": 98.45
   }
  ],
- "valeur": 98.41,
+ "valeur": 98.45,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

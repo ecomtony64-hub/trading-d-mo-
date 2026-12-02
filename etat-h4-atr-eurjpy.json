@@ -119,21 +119,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T04:50+00:00",
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "prix": 174.516,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T04:55+00:00",
    "marche": "EURJPY",
    "nom": "Euro / Yen",
@@ -1008,6 +993,21 @@
    "marche": "EURJPY",
    "nom": "Euro / Yen",
    "prix": 175.129,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "prix": 175.141,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -5215,9 +5215,13 @@
   {
    "quand": "2026-12-02T09:45+00:00",
    "valeur": 84.11
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "valeur": 84.18
   }
  ],
- "valeur": 84.11,
+ "valeur": 84.18,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

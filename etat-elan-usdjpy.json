@@ -122,21 +122,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T04:50+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 160.679,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T04:55+00:00",
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
@@ -1007,6 +992,21 @@
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
    "prix": 161.177,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 161.182,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -5214,9 +5214,13 @@
   {
    "quand": "2026-12-02T09:45+00:00",
    "valeur": 102.08
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "valeur": 102.11
   }
  ],
- "valeur": 102.08,
+ "valeur": 102.11,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

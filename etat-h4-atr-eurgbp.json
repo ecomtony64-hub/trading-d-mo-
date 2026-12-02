@@ -94,21 +94,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T04:50+00:00",
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "prix": 0.83418,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T04:55+00:00",
    "marche": "EURGBP",
    "nom": "Euro / Livre",
@@ -983,6 +968,21 @@
    "marche": "EURGBP",
    "nom": "Euro / Livre",
    "prix": 0.83453,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "prix": 0.83456,
    "jour": "RANGE",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -5190,9 +5190,13 @@
   {
    "quand": "2026-12-02T09:45+00:00",
    "valeur": 93.59
+  },
+  {
+   "quand": "2026-12-02T09:45+00:00",
+   "valeur": 93.52
   }
  ],
- "valeur": 93.59,
+ "valeur": 93.52,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
