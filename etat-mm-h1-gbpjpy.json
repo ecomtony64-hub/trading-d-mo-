@@ -160,21 +160,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T20:50+00:00",
-   "marche": "GBPJPY",
-   "nom": "Livre / Yen",
-   "prix": 209.404,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 59.93 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T20:55+00:00",
    "marche": "GBPJPY",
    "nom": "Livre / Yen",
@@ -1049,6 +1034,21 @@
    "marche": "GBPJPY",
    "nom": "Livre / Yen",
    "prix": 209.241,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 59.94 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T01:45+00:00",
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "prix": 209.258,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -4864,15 +4864,19 @@
   {
    "quand": "2026-12-02T01:40+00:00",
    "valeur": 100.01
+  },
+  {
+   "quand": "2026-12-02T01:45+00:00",
+   "valeur": 100.11
   }
  ],
- "valeur": 100.01,
+ "valeur": 100.11,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T01:40+00:00",
+ "mis_a_jour": "2026-12-02T01:45+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Livre / Yen",
  "regle": "Livre / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
