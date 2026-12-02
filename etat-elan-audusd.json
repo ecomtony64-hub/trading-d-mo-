@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 89.83,
- "positions": [],
+ "positions": [
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "ACHAT",
+   "entree": 0.66486,
+   "stop": 0.66364,
+   "objectif": 0.6673,
+   "unites": 1000,
+   "risque": 1.12,
+   "marge": 30.65,
+   "reel": true,
+   "ouvert_le": "2026-12-02T20:15+00:00",
+   "t_entree": 1796242412,
+   "t_reel": 1796242504
+  }
+ ],
  "historique": [
   {
    "marche": "AUDUSD",
@@ -304,21 +320,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T15:20+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66397,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T15:25+00:00",
    "marche": "AUDUSD",
@@ -1202,6 +1203,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T20:15+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.66467,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5909,15 +5923,19 @@
   {
    "quand": "2026-12-02T20:10+00:00",
    "valeur": 89.83
+  },
+  {
+   "quand": "2026-12-02T20:15+00:00",
+   "valeur": 89.66
   }
  ],
- "valeur": 89.83,
+ "valeur": 89.66,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T20:10+00:00",
+ "mis_a_jour": "2026-12-02T20:15+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar australien / Dollar (risque fort)",
  "regle": "Dollar australien / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
