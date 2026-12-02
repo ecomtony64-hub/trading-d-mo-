@@ -1,38 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 93.79,
- "positions": [
-  {
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "sens": "ACHAT",
-   "entree": 91.76,
-   "stop": 90.82,
-   "objectif": 93.62,
-   "unites": 4,
-   "risque": 3.43,
-   "marge": 33.69,
-   "reel": true,
-   "ouvert_le": "2026-12-01T14:20+00:00",
-   "t_entree": 1796134204,
-   "t_reel": 1796134819
-  },
-  {
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "sens": "ACHAT",
-   "entree": 93.02,
-   "stop": 92.29,
-   "objectif": 94.47,
-   "unites": 4,
-   "risque": 2.67,
-   "marge": 34.24,
-   "reel": true,
-   "ouvert_le": "2026-12-02T06:00+00:00",
-   "t_entree": 1796190411,
-   "t_reel": 1796191234
-  }
- ],
+ "capital": 105.9,
+ "positions": [],
  "historique": [
   {
    "marche": "BRENT",
@@ -133,24 +102,49 @@
    "ferme_le": "2026-12-01T14:10+00:00",
    "frais_nuit": 0.0,
    "resultat": 5.69
+  },
+  {
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "sens": "ACHAT",
+   "entree": 91.76,
+   "stop": 90.82,
+   "objectif": 93.62,
+   "unites": 4,
+   "risque": 3.43,
+   "marge": 33.69,
+   "reel": true,
+   "ouvert_le": "2026-12-01T14:20+00:00",
+   "t_entree": 1796134204,
+   "t_reel": 1796134819,
+   "sortie": 93.62,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-02T08:30+00:00",
+   "frais_nuit": 0.07,
+   "resultat": 6.77
+  },
+  {
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "sens": "ACHAT",
+   "entree": 93.02,
+   "stop": 92.29,
+   "objectif": 94.47,
+   "unites": 4,
+   "risque": 2.67,
+   "marge": 34.24,
+   "reel": true,
+   "ouvert_le": "2026-12-02T06:00+00:00",
+   "t_entree": 1796190411,
+   "t_reel": 1796191234,
+   "sortie": 94.47,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-02T08:30+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 5.34
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T03:50+00:00",
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "prix": 92.39,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T03:55+00:00",
    "marche": "BRENT",
@@ -1041,6 +1035,21 @@
    "raisons": [
     "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T08:45+00:00",
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "prix": 96.03,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
    ],
    "alerte": null
   }
@@ -5189,15 +5198,19 @@
   {
    "quand": "2026-12-02T08:40+00:00",
    "valeur": 99.76
+  },
+  {
+   "quand": "2026-12-02T08:45+00:00",
+   "valeur": 105.9
   }
  ],
- "valeur": 99.76,
+ "valeur": 105.9,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T08:40+00:00",
+ "mis_a_jour": "2026-12-02T08:45+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Pétrole Brent",
  "regle": "Pétrole Brent seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

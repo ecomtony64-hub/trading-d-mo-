@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-02T04:45+00:00",
    "t_entree": 1796186613,
    "t_reel": 1796186735
+  },
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "ACHAT",
+   "entree": 0.66349,
+   "stop": 0.66237,
+   "objectif": 0.66573,
+   "unites": 1000,
+   "risque": 1.03,
+   "marge": 30.52,
+   "reel": true,
+   "ouvert_le": "2026-12-02T08:45+00:00",
+   "t_entree": 1796201013,
+   "t_reel": 1796201134
   }
  ],
  "historique": [
@@ -379,21 +394,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T03:50+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66243,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T03:55+00:00",
    "marche": "AUDUSD",
@@ -1286,6 +1286,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T08:45+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.66331,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5433,15 +5446,19 @@
   {
    "quand": "2026-12-02T08:40+00:00",
    "valeur": 94.71
+  },
+  {
+   "quand": "2026-12-02T08:45+00:00",
+   "valeur": 94.3
   }
  ],
- "valeur": 94.71,
+ "valeur": 94.3,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T08:40+00:00",
+ "mis_a_jour": "2026-12-02T08:45+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar australien / Dollar",
  "regle": "Dollar australien / Dollar seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

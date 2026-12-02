@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-02T03:50+00:00",
-   "marche": "DAX",
-   "nom": "DAX (Allemagne)",
-   "prix": 25558.8,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 127.79 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T03:55+00:00",
    "marche": "DAX",
    "nom": "DAX (Allemagne)",
@@ -901,6 +886,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 127.96 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T08:45+00:00",
+   "marche": "DAX",
+   "nom": "DAX (Allemagne)",
+   "prix": 25623.2,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 128.12 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -5049,6 +5049,10 @@
   {
    "quand": "2026-12-02T08:40+00:00",
    "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-02T08:45+00:00",
+   "valeur": 100.0
   }
  ],
  "valeur": 100.0,
@@ -5057,7 +5061,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T08:40+00:00",
+ "mis_a_jour": "2026-12-02T08:45+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · DAX (Allemagne)",
  "regle": "DAX (Allemagne) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
