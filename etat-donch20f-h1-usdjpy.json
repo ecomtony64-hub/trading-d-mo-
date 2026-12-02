@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 102.34,
- "positions": [],
+ "positions": [
+  {
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "sens": "ACHAT",
+   "entree": 161.068,
+   "stop": 160.84,
+   "objectif": 161.523,
+   "unites": 1000,
+   "risque": 1.3,
+   "marge": 30.7,
+   "reel": true,
+   "ouvert_le": "2026-12-02T09:00+00:00",
+   "t_entree": 1796202002,
+   "t_reel": 1796202023
+  }
+ ],
  "historique": [
   {
    "marche": "USDJPY",
@@ -125,21 +141,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T04:05+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 160.733,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T04:05+00:00",
    "marche": "USDJPY",
@@ -1023,6 +1024,19 @@
    "raisons": [
     "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:00+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 161.049,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5182,15 +5196,19 @@
   {
    "quand": "2026-12-02T08:55+00:00",
    "valeur": 102.34
+  },
+  {
+   "quand": "2026-12-02T09:00+00:00",
+   "valeur": 102.23
   }
  ],
- "valeur": 102.34,
+ "valeur": 102.23,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T08:55+00:00",
+ "mis_a_jour": "2026-12-02T09:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Dollar / Yen",
  "regle": "Dollar / Yen seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

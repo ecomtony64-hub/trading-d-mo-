@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 94.3,
- "positions": [],
+ "positions": [
+  {
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "sens": "ACHAT",
+   "entree": 174.905,
+   "stop": 174.668,
+   "objectif": 175.379,
+   "unites": 1000,
+   "risque": 1.36,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-02T09:00+00:00",
+   "t_entree": 1796202003,
+   "t_reel": 1796202021
+  }
+ ],
  "historique": [
   {
    "marche": "EURJPY",
@@ -84,21 +100,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T04:05+00:00",
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "prix": 174.473,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T04:05+00:00",
    "marche": "EURJPY",
@@ -982,6 +983,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:00+00:00",
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "prix": 174.88,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5141,15 +5155,19 @@
   {
    "quand": "2026-12-02T08:55+00:00",
    "valeur": 94.3
+  },
+  {
+   "quand": "2026-12-02T09:00+00:00",
+   "valeur": 94.16
   }
  ],
- "valeur": 94.3,
+ "valeur": 94.16,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T08:55+00:00",
+ "mis_a_jour": "2026-12-02T09:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Euro / Yen",
  "regle": "Euro / Yen seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
