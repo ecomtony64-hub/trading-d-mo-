@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-02T07:05+00:00",
    "t_entree": 1796195011,
    "t_reel": 1796195105
+  },
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "VENTE",
+   "entree": 0.663,
+   "stop": 0.66411,
+   "objectif": 0.66079,
+   "unites": 1000,
+   "risque": 1.02,
+   "marge": 30.52,
+   "reel": true,
+   "ouvert_le": "2026-12-02T11:10+00:00",
+   "t_entree": 1796209770,
+   "t_reel": 1796209803
   }
  ],
  "historique": [
@@ -260,21 +275,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T06:15+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66344,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T06:20+00:00",
    "marche": "AUDUSD",
@@ -1179,6 +1179,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T11:10+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.66304,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5446,15 +5459,19 @@
   {
    "quand": "2026-12-02T11:05+00:00",
    "valeur": 93.45
+  },
+  {
+   "quand": "2026-12-02T11:10+00:00",
+   "valeur": 93.15
   }
  ],
- "valeur": 93.45,
+ "valeur": 93.15,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T11:05+00:00",
+ "mis_a_jour": "2026-12-02T11:10+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar australien / Dollar (risque fort)",
  "regle": "Dollar australien / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
