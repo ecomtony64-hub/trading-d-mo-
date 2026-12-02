@@ -21,19 +21,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-02T01:00+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3608.8,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "TRADE",
-   "sens": "VENTE",
-   "raisons": [],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T01:05+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -945,6 +932,22 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3628.5,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Dernière bougie trop ancienne (marché fermé ?).",
+    "Déjà 1 trade(s) ouvert(s) sur ce compte."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T05:55+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3626.0,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -3253,16 +3256,20 @@
   {
    "quand": "2026-12-02T05:50+00:00",
    "valeur": 98.89
+  },
+  {
+   "quand": "2026-12-02T05:55+00:00",
+   "valeur": 99.03
   }
  ],
  "mois": "2026-12",
- "valeur": 98.89,
+ "valeur": 99.03,
  "news": "",
  "methode": "b:cassure48:6",
  "ratio": 0.3333,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T05:50+00:00",
+ "mis_a_jour": "2026-12-02T05:55+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Bot Cassure 48 h 6/2 (podium équilibre)",
  "regle": "Or seulement. Suit le prix s'il dépasse le plus haut ou le plus bas des 48 dernières heures ; stop 6 fois l'agitation, objectif 2 fois ; risque 7 € max par trade, perte max 90 € par mois (on garde toujours 10 €), 100 € remis chaque mois ; 1 trade à la fois",
