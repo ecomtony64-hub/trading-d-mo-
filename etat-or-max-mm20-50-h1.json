@@ -100,21 +100,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T16:20+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3676.1,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : la moyenne de 20 bougies croise celle de 50 sur le graphique 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T16:25+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -990,6 +975,21 @@
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 1 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T21:15+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3688.0,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -6914,6 +6914,10 @@
   {
    "quand": "2026-12-02T21:10+00:00",
    "valeur": 146.48
+  },
+  {
+   "quand": "2026-12-02T21:15+00:00",
+   "valeur": 146.48
   }
  ],
  "risque_trade": 10.0,
@@ -6923,7 +6927,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T21:10+00:00",
+ "mis_a_jour": "2026-12-02T21:15+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Moyennes 20/50 1 h (risque max)",
  "regle": "Or seulement. La moyenne de 20 bougies croise celle de 50 sur le graphique 1 h, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
