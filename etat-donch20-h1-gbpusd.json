@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 98.58,
- "positions": [],
+ "positions": [
+  {
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "sens": "VENTE",
+   "entree": 1.30057,
+   "stop": 1.30221,
+   "objectif": 1.29729,
+   "unites": 1000,
+   "risque": 1.51,
+   "marge": 40.0,
+   "reel": true,
+   "ouvert_le": "2026-12-02T17:00+00:00",
+   "t_entree": 1796230773,
+   "t_reel": 1796230822
+  }
+ ],
  "historique": [
   {
    "marche": "GBPUSD",
@@ -145,21 +161,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T12:05+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.30325,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T12:10+00:00",
    "marche": "GBPUSD",
@@ -1043,6 +1044,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T17:00+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.30061,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5594,15 +5608,19 @@
   {
    "quand": "2026-12-02T16:55+00:00",
    "valeur": 98.58
+  },
+  {
+   "quand": "2026-12-02T17:00+00:00",
+   "valeur": 98.4
   }
  ],
- "valeur": 98.58,
+ "valeur": 98.4,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T16:55+00:00",
+ "mis_a_jour": "2026-12-02T17:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Livre / Dollar",
  "regle": "Livre / Dollar seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

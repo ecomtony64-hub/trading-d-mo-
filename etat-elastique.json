@@ -1,37 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 115.8,
+ "capital": 109.44,
  "positions": [
-  {
-   "marche": "EURUSD",
-   "nom": "Euro / Dollar",
-   "sens": "ACHAT",
-   "entree": 1.08708,
-   "stop": 1.08361,
-   "objectif": 1.09402,
-   "unites": 1000,
-   "risque": 3.19,
-   "marge": 33.33,
-   "reel": true,
-   "ouvert_le": "2026-12-01T16:10+00:00",
-   "t_entree": 1796141342,
-   "t_reel": 1796141400
-  },
-  {
-   "marche": "EURUSD",
-   "nom": "Euro / Dollar",
-   "sens": "ACHAT",
-   "entree": 1.08685,
-   "stop": 1.08362,
-   "objectif": 1.09329,
-   "unites": 1000,
-   "risque": 2.96,
-   "marge": 33.33,
-   "reel": true,
-   "ouvert_le": "2026-12-01T20:10+00:00",
-   "t_entree": 1796155742,
-   "t_reel": 1796155800
-  },
   {
    "marche": "EURUSD",
    "nom": "Euro / Dollar",
@@ -145,39 +115,49 @@
    "ferme_le": "2026-12-02T14:00+00:00",
    "frais_nuit": 0.09,
    "resultat": -2.66
+  },
+  {
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "sens": "ACHAT",
+   "entree": 1.08708,
+   "stop": 1.08361,
+   "objectif": 1.09402,
+   "unites": 1000,
+   "risque": 3.19,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-01T16:10+00:00",
+   "t_entree": 1796141342,
+   "t_reel": 1796141400,
+   "sortie": 1.0835599999999999,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T16:55+00:00",
+   "frais_nuit": 0.05,
+   "resultat": -3.29
+  },
+  {
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "sens": "ACHAT",
+   "entree": 1.08685,
+   "stop": 1.08362,
+   "objectif": 1.09329,
+   "unites": 1000,
+   "risque": 2.96,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-01T20:10+00:00",
+   "t_entree": 1796155742,
+   "t_reel": 1796155800,
+   "sortie": 1.08357,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T16:55+00:00",
+   "frais_nuit": 0.05,
+   "resultat": -3.07
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T14:35+00:00",
-   "marche": "EURUSD",
-   "nom": "Euro / Dollar",
-   "prix": 1.08589,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
-   "quand": "2026-12-02T14:35+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3672.5,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T14:40+00:00",
    "marche": "EURUSD",
@@ -1038,6 +1018,36 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3668.2,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T17:00+00:00",
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "prix": 1.08389,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T17:00+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3670.0,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -8725,15 +8735,19 @@
   {
    "quand": "2026-12-02T16:55+00:00",
    "valeur": 108.95
+  },
+  {
+   "quand": "2026-12-02T17:00+00:00",
+   "valeur": 108.35
   }
  ],
- "valeur": 108.95,
+ "valeur": 108.35,
  "news": "",
  "methode": "elastique",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T16:55+00:00",
+ "mis_a_jour": "2026-12-02T17:00+00:00",
  "erreur_calendrier": null,
  "nom": "Élastique jour",
  "regle": "Contre-pied quand le prix est très loin de sa moyenne de 20 jours, objectif 2 fois le risque"
