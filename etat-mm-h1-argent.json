@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 62.56,
- "positions": [],
+ "positions": [
+  {
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "sens": "ACHAT",
+   "entree": 44.738,
+   "stop": 44.092,
+   "objectif": 46.029,
+   "unites": 7,
+   "risque": 4.16,
+   "marge": 28.84,
+   "reel": true,
+   "ouvert_le": "2026-12-02T14:10+00:00",
+   "t_entree": 1796220009,
+   "t_reel": 1796220628
+  }
+ ],
  "historique": [
   {
    "marche": "ARGENT",
@@ -165,22 +181,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T09:15+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 43.975,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette.",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T09:20+00:00",
    "marche": "ARGENT",
@@ -1069,6 +1069,19 @@
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T14:10+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 44.7,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5480,15 +5493,19 @@
   {
    "quand": "2026-12-02T14:05+00:00",
    "valeur": 62.56
+  },
+  {
+   "quand": "2026-12-02T14:10+00:00",
+   "valeur": 62.31
   }
  ],
- "valeur": 62.56,
+ "valeur": 62.31,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T14:05+00:00",
+ "mis_a_jour": "2026-12-02T14:10+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Argent (métal)",
  "regle": "Argent (métal) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
