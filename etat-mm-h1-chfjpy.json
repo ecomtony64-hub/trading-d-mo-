@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 100.17,
- "positions": [],
+ "positions": [
+  {
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "sens": "ACHAT",
+   "entree": 190.058,
+   "stop": 189.721,
+   "objectif": 190.73,
+   "unites": 1000,
+   "risque": 1.92,
+   "marge": 54.21,
+   "reel": true,
+   "ouvert_le": "2026-12-02T11:05+00:00",
+   "t_entree": 1796209508,
+   "t_reel": 1796209525
+  }
+ ],
  "historique": [
   {
    "marche": "CHFJPY",
@@ -144,21 +160,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T06:10+00:00",
-   "marche": "CHFJPY",
-   "nom": "Franc suisse / Yen",
-   "prix": 189.885,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T06:15+00:00",
    "marche": "CHFJPY",
@@ -1066,6 +1067,19 @@
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T11:05+00:00",
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "prix": 190.02,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5329,15 +5343,19 @@
   {
    "quand": "2026-12-02T11:00+00:00",
    "valeur": 100.17
+  },
+  {
+   "quand": "2026-12-02T11:05+00:00",
+   "valeur": 99.95
   }
  ],
- "valeur": 100.17,
+ "valeur": 99.95,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T11:00+00:00",
+ "mis_a_jour": "2026-12-02T11:05+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Franc suisse / Yen",
  "regle": "Franc suisse / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
