@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 99.91,
- "positions": [],
+ "positions": [
+  {
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "sens": "VENTE",
+   "entree": 189.321,
+   "stop": 189.736,
+   "objectif": 188.49,
+   "unites": 1000,
+   "risque": 2.38,
+   "marge": 54.28,
+   "reel": true,
+   "ouvert_le": "2026-12-02T17:05+00:00",
+   "t_entree": 1796231108,
+   "t_reel": 1796231109
+  }
+ ],
  "historique": [
   {
    "marche": "CHFJPY",
@@ -104,21 +120,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T12:10+00:00",
-   "marche": "CHFJPY",
-   "nom": "Franc suisse / Yen",
-   "prix": 190.16,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T12:15+00:00",
    "marche": "CHFJPY",
@@ -1039,6 +1040,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T17:05+00:00",
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "prix": 189.328,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5594,15 +5608,19 @@
   {
    "quand": "2026-12-02T17:00+00:00",
    "valeur": 99.91
+  },
+  {
+   "quand": "2026-12-02T17:05+00:00",
+   "valeur": 99.7
   }
  ],
- "valeur": 99.91,
+ "valeur": 99.7,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T17:00+00:00",
+ "mis_a_jour": "2026-12-02T17:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Franc suisse / Yen (risque fort)",
  "regle": "Franc suisse / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
