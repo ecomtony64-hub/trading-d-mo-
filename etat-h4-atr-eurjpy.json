@@ -114,21 +114,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T01:30+00:00",
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "prix": 174.554,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T01:35+00:00",
    "marche": "EURJPY",
    "nom": "Euro / Yen",
@@ -1003,6 +988,21 @@
    "marche": "EURJPY",
    "nom": "Euro / Yen",
    "prix": 174.657,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T06:25+00:00",
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "prix": 174.677,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -5046,6 +5046,10 @@
   {
    "quand": "2026-12-02T06:20+00:00",
    "valeur": 82.36
+  },
+  {
+   "quand": "2026-12-02T06:25+00:00",
+   "valeur": 82.36
   }
  ],
  "valeur": 82.36,
@@ -5054,7 +5058,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T06:20+00:00",
+ "mis_a_jour": "2026-12-02T06:25+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Euro / Yen",
  "regle": "Euro / Yen seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
