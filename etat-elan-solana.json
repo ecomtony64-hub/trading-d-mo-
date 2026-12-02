@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 87.94,
+ "capital": 87.17,
  "positions": [
   {
    "marche": "SOLANA",
@@ -21,16 +21,16 @@
    "marche": "SOLANA",
    "nom": "Solana",
    "sens": "VENTE",
-   "entree": 72.09,
-   "stop": 72.87,
-   "objectif": 70.53,
+   "entree": 72.38,
+   "stop": 73.19,
+   "objectif": 70.77,
    "unites": 0.9,
-   "risque": 0.65,
-   "marge": 29.91,
+   "risque": 0.67,
+   "marge": 30.08,
    "reel": true,
-   "ouvert_le": "2026-12-02T16:00+00:00",
-   "t_entree": 1796227211,
-   "t_reel": 1796227215
+   "ouvert_le": "2026-12-02T16:55+00:00",
+   "t_entree": 1796230508,
+   "t_reel": 1796230515
   }
  ],
  "historique": [
@@ -432,24 +432,29 @@
    "ferme_le": "2026-12-02T01:35+00:00",
    "frais_nuit": 0.0,
    "resultat": -0.9
+  },
+  {
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "sens": "VENTE",
+   "entree": 72.09,
+   "stop": 72.87,
+   "objectif": 70.53,
+   "unites": 0.9,
+   "risque": 0.65,
+   "marge": 29.91,
+   "reel": true,
+   "ouvert_le": "2026-12-02T16:00+00:00",
+   "t_entree": 1796227211,
+   "t_reel": 1796227215,
+   "sortie": 73.02000000000001,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T16:50+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -0.77
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T12:00+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 72.44,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T12:05+00:00",
    "marche": "SOLANA",
@@ -1331,6 +1336,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T16:55+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 72.46,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5878,15 +5896,19 @@
   {
    "quand": "2026-12-02T16:50+00:00",
    "valeur": 87.28
+  },
+  {
+   "quand": "2026-12-02T16:55+00:00",
+   "valeur": 86.75
   }
  ],
- "valeur": 87.28,
+ "valeur": 86.75,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T16:50+00:00",
+ "mis_a_jour": "2026-12-02T16:55+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Solana (risque fort)",
  "regle": "Solana seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
