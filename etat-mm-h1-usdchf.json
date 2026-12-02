@@ -31,6 +31,21 @@
    "ouvert_le": "2026-12-02T08:50+00:00",
    "t_entree": 1796201405,
    "t_reel": 1796201426
+  },
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.84951,
+   "stop": 0.84808,
+   "objectif": 0.85237,
+   "unites": 1000,
+   "risque": 1.55,
+   "marge": 30.69,
+   "reel": true,
+   "ouvert_le": "2026-12-02T12:55+00:00",
+   "t_entree": 1796216105,
+   "t_reel": 1796216125
   }
  ],
  "historique": [
@@ -415,21 +430,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T08:00+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.8472,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Annonce rouge CHF CPI 07:30 UTC"
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T08:05+00:00",
    "marche": "USDCHF",
@@ -1311,6 +1311,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T12:55+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.84926,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5662,15 +5675,19 @@
   {
    "quand": "2026-12-02T12:50+00:00",
    "valeur": 108.8
+  },
+  {
+   "quand": "2026-12-02T12:55+00:00",
+   "valeur": 109.1
   }
  ],
- "valeur": 108.8,
+ "valeur": 109.1,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T12:50+00:00",
+ "mis_a_jour": "2026-12-02T12:55+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar / Franc suisse",
  "regle": "Dollar / Franc suisse seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
