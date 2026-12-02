@@ -146,22 +146,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T00:00+00:00",
-   "marche": "EURAUD",
-   "nom": "Euro / Dollar australien",
-   "prix": 1.63928,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Annonce importante trop proche : GDP q/q (AUD).",
-    "Annonce rouge AUD GDP 00:30 UTC (2/12)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T00:05+00:00",
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
@@ -1062,6 +1046,21 @@
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
    "prix": 1.6374,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:55+00:00",
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "prix": 1.6375,
    "jour": "HAUSSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -5033,6 +5032,10 @@
   {
    "quand": "2026-12-02T04:50+00:00",
    "valeur": 90.54
+  },
+  {
+   "quand": "2026-12-02T04:55+00:00",
+   "valeur": 90.54
   }
  ],
  "valeur": 90.54,
@@ -5041,7 +5044,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T04:50+00:00",
+ "mis_a_jour": "2026-12-02T04:55+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Euro / Dollar australien (risque fort)",
  "regle": "Euro / Dollar australien seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
