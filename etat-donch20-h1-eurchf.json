@@ -81,23 +81,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T07:55+00:00",
-   "marche": "EURCHF",
-   "nom": "Euro / Franc suisse",
-   "prix": 0.91991,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "Annonce importante trop proche : CPI m/m (CHF).",
-    "Annonce rouge CHF CPI 07:30 UTC"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T08:00+00:00",
    "marche": "EURCHF",
    "nom": "Euro / Franc suisse",
@@ -1001,6 +984,22 @@
    "marche": "EURCHF",
    "nom": "Euro / Franc suisse",
    "prix": 0.9227,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T12:50+00:00",
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "prix": 0.92227,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -5357,15 +5356,19 @@
   {
    "quand": "2026-12-02T12:45+00:00",
    "valeur": 101.69
+  },
+  {
+   "quand": "2026-12-02T12:50+00:00",
+   "valeur": 101.22
   }
  ],
- "valeur": 101.69,
+ "valeur": 101.22,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T12:45+00:00",
+ "mis_a_jour": "2026-12-02T12:50+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Euro / Franc suisse",
  "regle": "Euro / Franc suisse seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
