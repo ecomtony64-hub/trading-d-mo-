@@ -221,21 +221,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T10:55+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3654.9,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T11:00+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1109,6 +1094,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3669.1,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T15:50+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3669.5,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -6772,6 +6772,10 @@
   {
    "quand": "2026-12-02T15:45+00:00",
    "valeur": 109.11
+  },
+  {
+   "quand": "2026-12-02T15:50+00:00",
+   "valeur": 109.11
   }
  ],
  "risque_trade": 10.0,
@@ -6781,7 +6785,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T15:45+00:00",
+ "mis_a_jour": "2026-12-02T15:50+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Cassure 20 + moyenne 200 1 h (risque max)",
  "regle": "Or seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
