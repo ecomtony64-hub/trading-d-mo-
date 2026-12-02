@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 102.38,
- "positions": [
-  {
-   "marche": "CHFJPY",
-   "nom": "Franc suisse / Yen",
-   "sens": "VENTE",
-   "entree": 189.75,
-   "stop": 190.124,
-   "objectif": 189.0,
-   "unites": 1000,
-   "risque": 2.14,
-   "marge": 54.27,
-   "reel": true,
-   "ouvert_le": "2026-12-02T08:55+00:00",
-   "t_entree": 1796201708,
-   "t_reel": 1796201709
-  }
- ],
+ "capital": 99.91,
+ "positions": [],
  "historique": [
   {
    "marche": "CHFJPY",
@@ -97,24 +81,29 @@
    "ferme_le": "2026-12-01T15:40+00:00",
    "frais_nuit": 0.0,
    "resultat": -2.41
+  },
+  {
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "sens": "VENTE",
+   "entree": 189.75,
+   "stop": 190.124,
+   "objectif": 189.0,
+   "unites": 1000,
+   "risque": 2.14,
+   "marge": 54.27,
+   "reel": true,
+   "ouvert_le": "2026-12-02T08:55+00:00",
+   "t_entree": 1796201708,
+   "t_reel": 1796201709,
+   "sortie": 190.18300048828124,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T10:05+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.47
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T05:10+00:00",
-   "marche": "CHFJPY",
-   "nom": "Franc suisse / Yen",
-   "prix": 189.666,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T05:15+00:00",
    "marche": "CHFJPY",
@@ -1028,6 +1017,21 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T10:05+00:00",
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "prix": 190.138,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
    "alerte": null
   }
@@ -5244,15 +5248,19 @@
   {
    "quand": "2026-12-02T10:00+00:00",
    "valeur": 101.1
+  },
+  {
+   "quand": "2026-12-02T10:05+00:00",
+   "valeur": 99.91
   }
  ],
- "valeur": 101.1,
+ "valeur": 99.91,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T10:00+00:00",
+ "mis_a_jour": "2026-12-02T10:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Franc suisse / Yen (risque fort)",
  "regle": "Franc suisse / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
