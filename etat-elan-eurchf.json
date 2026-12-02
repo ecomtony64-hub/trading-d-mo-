@@ -77,21 +77,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "EURCHF",
-   "nom": "Euro / Franc suisse",
-   "prix": 0.9197,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "EURCHF",
    "nom": "Euro / Franc suisse",
@@ -966,6 +951,21 @@
    "marche": "EURCHF",
    "nom": "Euro / Franc suisse",
    "prix": 0.91947,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "prix": 0.91945,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -4897,9 +4897,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 96.48
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 96.43
   }
  ],
- "valeur": 96.48,
+ "valeur": 96.43,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

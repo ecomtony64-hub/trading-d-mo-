@@ -146,21 +146,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.30174,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "GBPUSD",
    "nom": "Livre / Dollar",
@@ -1035,6 +1020,21 @@
    "marche": "GBPUSD",
    "nom": "Livre / Dollar",
    "prix": 1.30147,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.30151,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -4961,6 +4961,10 @@
   },
   {
    "quand": "2026-12-02T04:00+00:00",
+   "valeur": 98.58
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
    "valeur": 98.58
   },
   {

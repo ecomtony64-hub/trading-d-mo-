@@ -234,21 +234,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "prix": 174.627,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "EURJPY",
    "nom": "Euro / Yen",
@@ -1123,6 +1108,21 @@
    "marche": "EURJPY",
    "nom": "Euro / Yen",
    "prix": 174.473,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "prix": 174.469,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -5054,9 +5054,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 89.8
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 89.75
   }
  ],
- "valeur": 89.8,
+ "valeur": 89.75,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,

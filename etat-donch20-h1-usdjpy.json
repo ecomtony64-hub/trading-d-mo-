@@ -122,21 +122,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 160.801,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
@@ -1011,6 +996,21 @@
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
    "prix": 160.733,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 160.716,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -4942,9 +4942,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 103.74
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 103.64
   }
  ],
- "valeur": 103.74,
+ "valeur": 103.64,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,

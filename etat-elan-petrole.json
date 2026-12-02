@@ -316,21 +316,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "prix": 86.27,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
@@ -1212,6 +1197,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 31.95 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "prix": 86.72,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 31.94 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -5132,6 +5132,10 @@
   {
    "quand": "2026-12-02T04:00+00:00",
    "valeur": 78.96
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 79.62
   },
   {
    "quand": "2026-12-02T04:05+00:00",

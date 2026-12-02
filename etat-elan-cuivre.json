@@ -262,21 +262,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.5915,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "CUIVRE",
    "nom": "Cuivre",
@@ -1145,6 +1130,22 @@
    "marche": "CUIVRE",
    "nom": "Cuivre",
    "prix": 5.5865,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.5975,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -5089,6 +5090,10 @@
   {
    "quand": "2026-12-02T04:00+00:00",
    "valeur": 79.66
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 80.27
   },
   {
    "quand": "2026-12-02T04:05+00:00",

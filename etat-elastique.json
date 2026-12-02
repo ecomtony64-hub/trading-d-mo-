@@ -129,36 +129,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T01:40+00:00",
-   "marche": "EURUSD",
-   "nom": "Euro / Dollar",
-   "prix": 1.08578,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
-   "quand": "2026-12-02T01:40+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3611.4,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T01:45+00:00",
    "marche": "EURUSD",
    "nom": "Euro / Dollar",
@@ -1018,6 +988,36 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3611.4,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "prix": 1.08589,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3612.3,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -8077,9 +8077,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 114.34
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 114.67
   }
  ],
- "valeur": 114.34,
+ "valeur": 114.67,
  "news": "",
  "methode": "elastique",
  "ratio": 2.0,

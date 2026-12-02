@@ -122,21 +122,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "GBPJPY",
-   "nom": "Livre / Yen",
-   "prix": 209.303,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "GBPJPY",
    "nom": "Livre / Yen",
@@ -1011,6 +996,21 @@
    "marche": "GBPJPY",
    "nom": "Livre / Yen",
    "prix": 209.172,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "prix": 209.169,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -4942,9 +4942,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 94.01
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 93.99
   }
  ],
- "valeur": 94.01,
+ "valeur": 93.99,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,

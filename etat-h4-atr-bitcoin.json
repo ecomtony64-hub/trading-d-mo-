@@ -149,21 +149,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "prix": 59715.0,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "BITCOIN",
    "nom": "Bitcoin",
@@ -1038,6 +1023,21 @@
    "marche": "BITCOIN",
    "nom": "Bitcoin",
    "prix": 59860.0,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "prix": 59863.0,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -4969,9 +4969,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 95.56
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 95.55
   }
  ],
- "valeur": 95.56,
+ "valeur": 95.55,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

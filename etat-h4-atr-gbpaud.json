@@ -41,22 +41,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.96526,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h.",
-    "Annonce rouge PIB Australie 00:30 UTC (2/12)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "GBPAUD",
    "nom": "Livre / Dollar australien",
@@ -974,6 +958,21 @@
    "marche": "GBPAUD",
    "nom": "Livre / Dollar australien",
    "prix": 1.96404,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.9642,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -4905,9 +4904,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 91.0
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 91.1
   }
  ],
- "valeur": 91.0,
+ "valeur": 91.1,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

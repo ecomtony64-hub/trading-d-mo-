@@ -376,22 +376,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1662.1,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "ETHEREUM",
    "nom": "Ethereum",
@@ -1285,6 +1269,22 @@
    "marche": "ETHEREUM",
    "nom": "Ethereum",
    "prix": 1665.8,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1666.4,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -5217,9 +5217,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 90.12
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 90.08
   }
  ],
- "valeur": 90.12,
+ "valeur": 90.08,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

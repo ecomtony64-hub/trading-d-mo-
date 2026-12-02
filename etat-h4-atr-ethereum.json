@@ -174,21 +174,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1662.1,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "ETHEREUM",
    "nom": "Ethereum",
@@ -1070,6 +1055,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 30.68 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1666.4,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 30.69 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -4994,9 +4994,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 90.63
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 90.59
   }
  ],
- "valeur": 90.63,
+ "valeur": 90.59,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

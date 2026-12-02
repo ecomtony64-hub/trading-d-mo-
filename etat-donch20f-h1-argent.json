@@ -102,21 +102,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 43.39,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "ARGENT",
    "nom": "Argent (métal)",
@@ -1002,6 +987,22 @@
    "marche": "ARGENT",
    "nom": "Argent (métal)",
    "prix": 42.875,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu).",
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 42.88,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -4934,9 +4935,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 83.39
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 83.35
   }
  ],
- "valeur": 83.39,
+ "valeur": 83.35,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,

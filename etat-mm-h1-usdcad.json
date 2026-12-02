@@ -16,6 +16,21 @@
    "ouvert_le": "2026-11-27T17:25+00:00",
    "t_entree": 1795800303,
    "t_reel": 1795800321
+  },
+  {
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "sens": "VENTE",
+   "entree": 1.42625,
+   "stop": 1.42807,
+   "objectif": 1.42261,
+   "unites": 1000,
+   "risque": 1.18,
+   "marge": 30.7,
+   "reel": true,
+   "ouvert_le": "2026-12-02T04:05+00:00",
+   "t_entree": 1796184334,
+   "t_reel": 1796184359
   }
  ],
  "historique": [
@@ -180,21 +195,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.42726,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "USDCAD",
@@ -1078,6 +1078,19 @@
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.4263,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5001,9 +5014,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 97.7
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 97.27
   }
  ],
- "valeur": 97.7,
+ "valeur": 97.27,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,

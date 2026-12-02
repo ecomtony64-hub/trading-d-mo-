@@ -81,21 +81,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "CHFJPY",
-   "nom": "Franc suisse / Yen",
-   "prix": 189.814,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 54.35 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "CHFJPY",
    "nom": "Franc suisse / Yen",
@@ -970,6 +955,21 @@
    "marche": "CHFJPY",
    "nom": "Franc suisse / Yen",
    "prix": 189.735,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 54.37 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "prix": 189.725,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "HAUSSIER",
@@ -4901,9 +4901,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 96.85
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 96.91
   }
  ],
- "valeur": 96.85,
+ "valeur": 96.91,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

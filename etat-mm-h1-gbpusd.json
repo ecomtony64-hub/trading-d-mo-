@@ -314,21 +314,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:10+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.30174,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:15+00:00",
    "marche": "GBPUSD",
    "nom": "Livre / Dollar",
@@ -1210,6 +1195,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 39.96 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.30151,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 39.95 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -5134,9 +5134,13 @@
   {
    "quand": "2026-12-02T04:05+00:00",
    "valeur": 93.2
+  },
+  {
+   "quand": "2026-12-02T04:05+00:00",
+   "valeur": 93.13
   }
  ],
- "valeur": 93.2,
+ "valeur": 93.13,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
