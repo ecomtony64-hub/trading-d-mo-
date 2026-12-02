@@ -149,21 +149,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T15:25+00:00",
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "prix": 59384.0,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 27.33 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T15:26+00:00",
    "marche": "BITCOIN",
    "nom": "Bitcoin",
@@ -1038,6 +1023,21 @@
    "marche": "BITCOIN",
    "nom": "Bitcoin",
    "prix": 59683.0,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 27.52 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T20:20+00:00",
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "prix": 59679.0,
    "jour": "RANGE",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -5757,15 +5757,19 @@
   {
    "quand": "2026-12-02T20:15+00:00",
    "valeur": 96.05
+  },
+  {
+   "quand": "2026-12-02T20:20+00:00",
+   "valeur": 96.06
   }
  ],
- "valeur": 96.05,
+ "valeur": 96.06,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T20:15+00:00",
+ "mis_a_jour": "2026-12-02T20:20+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Bitcoin",
  "regle": "Bitcoin seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
