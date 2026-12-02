@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 98.32,
+ "capital": 100.96,
  "positions": [
   {
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
    "sens": "ACHAT",
-   "entree": 160.585,
-   "stop": 160.354,
-   "objectif": 161.046,
+   "entree": 160.981,
+   "stop": 160.754,
+   "objectif": 161.435,
    "unites": 1000,
-   "risque": 1.32,
+   "risque": 1.3,
    "marge": 30.69,
    "reel": true,
-   "ouvert_le": "2026-12-02T04:55+00:00",
-   "t_entree": 1796187304,
-   "t_reel": 1796187305
+   "ouvert_le": "2026-12-02T08:55+00:00",
+   "t_entree": 1796201702,
+   "t_reel": 1796201703
   }
  ],
  "historique": [
@@ -98,24 +98,29 @@
    "ferme_le": "2026-12-02T04:50+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.41
+  },
+  {
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "sens": "ACHAT",
+   "entree": 160.585,
+   "stop": 160.354,
+   "objectif": 161.046,
+   "unites": 1000,
+   "risque": 1.32,
+   "marge": 30.69,
+   "reel": true,
+   "ouvert_le": "2026-12-02T04:55+00:00",
+   "t_entree": 1796187304,
+   "t_reel": 1796187305,
+   "sortie": 161.046,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-02T08:50+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 2.64
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T04:00+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 160.747,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T04:05+00:00",
    "marche": "USDJPY",
@@ -997,6 +1002,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T08:55+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 160.962,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5152,15 +5170,19 @@
   {
    "quand": "2026-12-02T08:50+00:00",
    "valeur": 100.8
+  },
+  {
+   "quand": "2026-12-02T08:55+00:00",
+   "valeur": 100.85
   }
  ],
- "valeur": 100.8,
+ "valeur": 100.85,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T08:50+00:00",
+ "mis_a_jour": "2026-12-02T08:55+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar / Yen (risque fort)",
  "regle": "Dollar / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
