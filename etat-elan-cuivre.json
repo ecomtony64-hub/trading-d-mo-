@@ -1,36 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 88.82,
+ "capital": 84.17,
  "positions": [
   {
    "marche": "CUIVRE",
    "nom": "Cuivre",
    "sens": "ACHAT",
-   "entree": 5.6033,
-   "stop": 5.5619,
-   "objectif": 5.686,
+   "entree": 5.5738,
+   "stop": 5.5405,
+   "objectif": 5.6403,
    "unites": 60,
-   "risque": 2.28,
-   "marge": 30.92,
+   "risque": 1.84,
+   "marge": 30.77,
    "reel": true,
-   "ouvert_le": "2026-12-01T15:20+00:00",
-   "t_entree": 1796137810,
-   "t_reel": 1796138411
-  },
-  {
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "sens": "ACHAT",
-   "entree": 5.5977,
-   "stop": 5.5623,
-   "objectif": 5.6686,
-   "unites": 60,
-   "risque": 1.96,
-   "marge": 30.88,
-   "reel": true,
-   "ouvert_le": "2026-12-01T19:25+00:00",
-   "t_entree": 1796152499,
-   "t_reel": 1796153114
+   "ouvert_le": "2026-12-02T01:05+00:00",
+   "t_entree": 1796172905,
+   "t_reel": 1796173511
   }
  ],
  "historique": [
@@ -193,24 +178,49 @@
    "ferme_le": "2026-12-01T15:10+00:00",
    "frais_nuit": 0.0,
    "resultat": -2.55
+  },
+  {
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "sens": "ACHAT",
+   "entree": 5.6033,
+   "stop": 5.5619,
+   "objectif": 5.686,
+   "unites": 60,
+   "risque": 2.28,
+   "marge": 30.92,
+   "reel": true,
+   "ouvert_le": "2026-12-01T15:20+00:00",
+   "t_entree": 1796137810,
+   "t_reel": 1796138411,
+   "sortie": 5.559399999999999,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T00:50+00:00",
+   "frais_nuit": 0.06,
+   "resultat": -2.49
+  },
+  {
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "sens": "ACHAT",
+   "entree": 5.5977,
+   "stop": 5.5623,
+   "objectif": 5.6686,
+   "unites": 60,
+   "risque": 1.96,
+   "marge": 30.88,
+   "reel": true,
+   "ouvert_le": "2026-12-01T19:25+00:00",
+   "t_entree": 1796152499,
+   "t_reel": 1796153114,
+   "sortie": 5.559799999999999,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T00:50+00:00",
+   "frais_nuit": 0.06,
+   "resultat": -2.16
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-01T20:10+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.599,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-01T20:15+00:00",
    "marche": "CUIVRE",
@@ -1094,6 +1104,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T01:05+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.5675,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -4869,15 +4892,19 @@
   {
    "quand": "2026-12-02T01:00+00:00",
    "valeur": 84.83
+  },
+  {
+   "quand": "2026-12-02T01:05+00:00",
+   "valeur": 83.82
   }
  ],
- "valeur": 84.83,
+ "valeur": 83.82,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T01:00+00:00",
+ "mis_a_jour": "2026-12-02T01:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Cuivre (risque fort)",
  "regle": "Cuivre seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
