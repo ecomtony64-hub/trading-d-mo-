@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 66.37,
- "positions": [
-  {
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "sens": "VENTE",
-   "entree": 43.632,
-   "stop": 44.208,
-   "objectif": 42.481,
-   "unites": 7,
-   "risque": 3.71,
-   "marge": 28.12,
-   "reel": true,
-   "ouvert_le": "2026-12-02T05:40+00:00",
-   "t_entree": 1796189418,
-   "t_reel": 1796190036
-  }
- ],
+ "capital": 62.56,
+ "positions": [],
  "historique": [
   {
    "marche": "ARGENT",
@@ -158,25 +142,29 @@
    "ferme_le": "2026-12-02T08:25+00:00",
    "frais_nuit": 0.06,
    "resultat": -4.53
+  },
+  {
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "sens": "VENTE",
+   "entree": 43.632,
+   "stop": 44.208,
+   "objectif": 42.481,
+   "unites": 7,
+   "risque": 3.71,
+   "marge": 28.12,
+   "reel": true,
+   "ouvert_le": "2026-12-02T05:40+00:00",
+   "t_entree": 1796189418,
+   "t_reel": 1796190036,
+   "sortie": 44.223,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T13:25+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -3.81
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T08:45+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 43.945,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette.",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T08:50+00:00",
    "marche": "ARGENT",
@@ -1063,6 +1051,21 @@
    "marche": "ARGENT",
    "nom": "Argent (métal)",
    "prix": 44.015,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T13:40+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 44.205,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -5458,15 +5461,19 @@
   {
    "quand": "2026-12-02T13:35+00:00",
    "valeur": 63.71
+  },
+  {
+   "quand": "2026-12-02T13:40+00:00",
+   "valeur": 62.56
   }
  ],
- "valeur": 63.71,
+ "valeur": 62.56,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T13:35+00:00",
+ "mis_a_jour": "2026-12-02T13:40+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Argent (métal)",
  "regle": "Argent (métal) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
