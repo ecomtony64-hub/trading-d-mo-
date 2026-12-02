@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 99.44,
+ "capital": 97.23,
  "positions": [
   {
    "marche": "EURCHF",
@@ -21,16 +21,16 @@
    "marche": "EURCHF",
    "nom": "Euro / Franc suisse",
    "sens": "ACHAT",
-   "entree": 0.92323,
-   "stop": 0.92129,
-   "objectif": 0.92711,
+   "entree": 0.92193,
+   "stop": 0.91993,
+   "objectif": 0.92594,
    "unites": 1000,
-   "risque": 2.1,
+   "risque": 2.17,
    "marge": 33.33,
    "reel": true,
-   "ouvert_le": "2026-12-02T14:15+00:00",
-   "t_entree": 1796220905,
-   "t_reel": 1796220927
+   "ouvert_le": "2026-12-02T15:10+00:00",
+   "t_entree": 1796224205,
+   "t_reel": 1796224228
   }
  ],
  "historique": [
@@ -231,24 +231,29 @@
    "ferme_le": "2026-12-02T14:10+00:00",
    "frais_nuit": 0.05,
    "resultat": 4.63
+  },
+  {
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.92323,
+   "stop": 0.92129,
+   "objectif": 0.92711,
+   "unites": 1000,
+   "risque": 2.1,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-02T14:15+00:00",
+   "t_entree": 1796220905,
+   "t_reel": 1796220927,
+   "sortie": 0.9211900000000001,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T15:05+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.21
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T10:10+00:00",
-   "marche": "EURCHF",
-   "nom": "Euro / Franc suisse",
-   "prix": 0.9223,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T10:15+00:00",
    "marche": "EURCHF",
@@ -1130,6 +1135,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T15:10+00:00",
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "prix": 0.92168,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5589,15 +5607,19 @@
   {
    "quand": "2026-12-02T15:05+00:00",
    "valeur": 98.52
+  },
+  {
+   "quand": "2026-12-02T15:10+00:00",
+   "valeur": 96.83
   }
  ],
- "valeur": 98.52,
+ "valeur": 96.83,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T15:05+00:00",
+ "mis_a_jour": "2026-12-02T15:10+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro / Franc suisse",
  "regle": "Euro / Franc suisse seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

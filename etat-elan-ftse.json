@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 112.45,
+ "capital": 122.12,
  "positions": [
   {
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
    "sens": "ACHAT",
-   "entree": 10833.1,
-   "stop": 10792.8,
-   "objectif": 10913.7,
+   "entree": 10918.6,
+   "stop": 10882.3,
+   "objectif": 10991.2,
    "unites": 0.1,
-   "risque": 4.83,
-   "marge": 64.89,
+   "risque": 4.36,
+   "marge": 65.5,
    "reel": true,
-   "ouvert_le": "2026-12-02T10:30+00:00",
-   "t_entree": 1796206509,
-   "t_reel": 1796207410
+   "ouvert_le": "2026-12-02T15:10+00:00",
+   "t_entree": 1796223310,
+   "t_reel": 1796224212
   }
  ],
  "historique": [
@@ -78,24 +78,29 @@
    "ferme_le": "2026-12-02T10:10+00:00",
    "frais_nuit": 0.26,
    "resultat": 9.37
+  },
+  {
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "sens": "ACHAT",
+   "entree": 10833.1,
+   "stop": 10792.8,
+   "objectif": 10913.7,
+   "unites": 0.1,
+   "risque": 4.83,
+   "marge": 64.89,
+   "reel": true,
+   "ouvert_le": "2026-12-02T10:30+00:00",
+   "t_entree": 1796206509,
+   "t_reel": 1796207410,
+   "sortie": 10913.7,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-02T14:50+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 9.67
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T10:10+00:00",
-   "marche": "FTSE",
-   "nom": "FTSE 100 (Londres)",
-   "prix": 10817.7,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 64.81 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T10:15+00:00",
    "marche": "FTSE",
@@ -977,6 +982,19 @@
    "raisons": [
     "Compte trop petit : le courtier demanderait 65.41 € de garantie pour cette position."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T15:10+00:00",
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "prix": 10916.7,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5436,15 +5454,19 @@
   {
    "quand": "2026-12-02T15:05+00:00",
    "valeur": 120.89
+  },
+  {
+   "quand": "2026-12-02T15:10+00:00",
+   "valeur": 121.89
   }
  ],
- "valeur": 120.89,
+ "valeur": 121.89,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T15:05+00:00",
+ "mis_a_jour": "2026-12-02T15:10+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · FTSE 100 (Londres) (risque fort)",
  "regle": "FTSE 100 (Londres) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
