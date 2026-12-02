@@ -92,21 +92,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T13:00+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 72.25,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 29.92 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T13:05+00:00",
    "marche": "SOLANA",
    "nom": "Solana",
@@ -1001,6 +986,22 @@
    "marche": "SOLANA",
    "nom": "Solana",
    "prix": 72.13,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h.",
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T17:55+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 72.09,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -5605,15 +5606,19 @@
   {
    "quand": "2026-12-02T17:50+00:00",
    "valeur": 94.29
+  },
+  {
+   "quand": "2026-12-02T17:55+00:00",
+   "valeur": 94.19
   }
  ],
- "valeur": 94.29,
+ "valeur": 94.19,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T17:50+00:00",
+ "mis_a_jour": "2026-12-02T17:55+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Solana",
  "regle": "Solana seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
