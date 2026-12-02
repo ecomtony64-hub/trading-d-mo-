@@ -162,21 +162,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T11:20+00:00",
-   "marche": "AUDJPY",
-   "nom": "Dollar australien / Yen",
-   "prix": 107.022,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T11:25+00:00",
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
@@ -1092,6 +1077,22 @@
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
    "prix": 106.824,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
+    "Avertissement Japon (intervention possible) contre la hausse"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T16:15+00:00",
+   "marche": "AUDJPY",
+   "nom": "Dollar australien / Yen",
+   "prix": 106.794,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -5616,15 +5617,19 @@
   {
    "quand": "2026-12-02T16:10+00:00",
    "valeur": 97.73
+  },
+  {
+   "quand": "2026-12-02T16:15+00:00",
+   "valeur": 97.56
   }
  ],
- "valeur": 97.73,
+ "valeur": 97.56,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T16:10+00:00",
+ "mis_a_jour": "2026-12-02T16:15+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Dollar australien / Yen",
  "regle": "Dollar australien / Yen seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
