@@ -252,21 +252,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T08:30+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.84815,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Annonce rouge CHF CPI 07:30 UTC"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T08:35+00:00",
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
@@ -1137,6 +1122,21 @@
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
    "prix": 0.849,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T13:25+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.84939,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -5520,15 +5520,19 @@
   {
    "quand": "2026-12-02T13:20+00:00",
    "valeur": 98.55
+  },
+  {
+   "quand": "2026-12-02T13:25+00:00",
+   "valeur": 99.82
   }
  ],
- "valeur": 98.55,
+ "valeur": 99.82,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T13:20+00:00",
+ "mis_a_jour": "2026-12-02T13:25+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar / Franc suisse (risque fort)",
  "regle": "Dollar / Franc suisse seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
