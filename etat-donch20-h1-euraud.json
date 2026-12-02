@@ -82,22 +82,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T23:40+00:00",
-   "marche": "EURAUD",
-   "nom": "Euro / Dollar australien",
-   "prix": 1.63943,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "Annonce rouge PIB Australie 00:30 UTC (2/12)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T23:45+00:00",
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
@@ -1009,6 +993,21 @@
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
    "prix": 1.63797,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T04:35+00:00",
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "prix": 1.63763,
    "jour": "HAUSSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -4964,15 +4963,19 @@
   {
    "quand": "2026-12-02T04:30+00:00",
    "valeur": 101.68
+  },
+  {
+   "quand": "2026-12-02T04:35+00:00",
+   "valeur": 101.89
   }
  ],
- "valeur": 101.68,
+ "valeur": 101.89,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T04:30+00:00",
+ "mis_a_jour": "2026-12-02T04:35+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Euro / Dollar australien",
  "regle": "Euro / Dollar australien seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
