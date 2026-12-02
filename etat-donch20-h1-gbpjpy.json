@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 92.72,
+ "capital": 95.9,
  "positions": [
   {
    "marche": "GBPJPY",
    "nom": "Livre / Yen",
    "sens": "ACHAT",
-   "entree": 209.664,
-   "stop": 209.386,
-   "objectif": 210.222,
+   "entree": 210.286,
+   "stop": 209.973,
+   "objectif": 210.91,
    "unites": 1000,
-   "risque": 1.59,
-   "marge": 59.93,
+   "risque": 1.78,
+   "marge": 59.95,
    "reel": true,
-   "ouvert_le": "2026-12-02T09:00+00:00",
-   "t_entree": 1796202007,
-   "t_reel": 1796202021
+   "ouvert_le": "2026-12-02T11:15+00:00",
+   "t_entree": 1796210106,
+   "t_reel": 1796210119
   }
  ],
  "historique": [
@@ -138,24 +138,29 @@
    "ferme_le": "2026-12-02T04:50+00:00",
    "frais_nuit": 0.06,
    "resultat": -2.62
+  },
+  {
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "sens": "ACHAT",
+   "entree": 209.664,
+   "stop": 209.386,
+   "objectif": 210.222,
+   "unites": 1000,
+   "risque": 1.59,
+   "marge": 59.93,
+   "reel": true,
+   "ouvert_le": "2026-12-02T09:00+00:00",
+   "t_entree": 1796202007,
+   "t_reel": 1796202021,
+   "sortie": 210.222,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-02T11:10+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 3.18
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T06:20+00:00",
-   "marche": "GBPJPY",
-   "nom": "Livre / Yen",
-   "prix": 209.292,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T06:25+00:00",
    "marche": "GBPJPY",
@@ -1037,6 +1042,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T11:15+00:00",
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "prix": 210.248,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5308,15 +5326,19 @@
   {
    "quand": "2026-12-02T11:10+00:00",
    "valeur": 95.39
+  },
+  {
+   "quand": "2026-12-02T11:15+00:00",
+   "valeur": 95.68
   }
  ],
- "valeur": 95.39,
+ "valeur": 95.68,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T11:10+00:00",
+ "mis_a_jour": "2026-12-02T11:15+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Livre / Yen",
  "regle": "Livre / Yen seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
