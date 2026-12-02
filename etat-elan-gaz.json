@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 98.65,
+ "capital": 92.88,
  "positions": [
   {
    "marche": "GAZ",
    "nom": "Gaz naturel",
    "sens": "ACHAT",
-   "entree": 3.611,
-   "stop": 3.544,
-   "objectif": 3.745,
+   "entree": 3.547,
+   "stop": 3.476,
+   "objectif": 3.689,
    "unites": 90,
-   "risque": 5.55,
-   "marge": 29.93,
+   "risque": 5.89,
+   "marge": 29.4,
    "reel": true,
-   "ouvert_le": "2026-12-02T18:55+00:00",
-   "t_entree": 1796237111,
-   "t_reel": 1796237712
+   "ouvert_le": "2026-12-02T19:45+00:00",
+   "t_entree": 1796240111,
+   "t_reel": 1796240713
   }
  ],
  "historique": [
@@ -318,24 +318,29 @@
    "ferme_le": "2026-12-02T18:40+00:00",
    "frais_nuit": 0.0,
    "resultat": -4.53
+  },
+  {
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "sens": "ACHAT",
+   "entree": 3.611,
+   "stop": 3.544,
+   "objectif": 3.745,
+   "unites": 90,
+   "risque": 5.55,
+   "marge": 29.93,
+   "reel": true,
+   "ouvert_le": "2026-12-02T18:55+00:00",
+   "t_entree": 1796237111,
+   "t_reel": 1796237712,
+   "sortie": 3.5415,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T19:30+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -5.77
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T14:50+00:00",
-   "marche": "GAZ",
-   "nom": "Gaz naturel",
-   "prix": 3.514,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T14:55+00:00",
    "marche": "GAZ",
@@ -1219,6 +1224,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T19:45+00:00",
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "prix": 3.541,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5902,15 +5920,19 @@
   {
    "quand": "2026-12-02T19:40+00:00",
    "valeur": 93.25
+  },
+  {
+   "quand": "2026-12-02T19:45+00:00",
+   "valeur": 92.38
   }
  ],
- "valeur": 93.25,
+ "valeur": 92.38,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T19:40+00:00",
+ "mis_a_jour": "2026-12-02T19:45+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Gaz naturel (risque fort)",
  "regle": "Gaz naturel seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
