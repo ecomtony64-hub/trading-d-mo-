@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 118.98,
- "positions": [
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "ACHAT",
-   "entree": 3694.8,
-   "stop": 3669.5,
-   "objectif": 3745.3,
-   "unites": 0.42,
-   "risque": 9.77,
-   "marge": 71.47,
-   "reel": true,
-   "ouvert_le": "2026-12-02T14:00+00:00",
-   "t_entree": 1796219401,
-   "t_reel": 1796220002
-  }
- ],
+ "capital": 109.11,
+ "positions": [],
  "historique": [
   {
    "marche": "OR",
@@ -213,24 +197,29 @@
    "ferme_le": "2026-12-02T05:25+00:00",
    "frais_nuit": 0.0,
    "resultat": -9.98
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3694.8,
+   "stop": 3669.5,
+   "objectif": 3745.3,
+   "unites": 0.42,
+   "risque": 9.77,
+   "marge": 71.47,
+   "reel": true,
+   "ouvert_le": "2026-12-02T14:00+00:00",
+   "t_entree": 1796219401,
+   "t_reel": 1796220002,
+   "sortie": 3669.3,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T15:25+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -9.87
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T10:45+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3659.9,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T10:50+00:00",
    "marche": "OR",
@@ -1105,6 +1094,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3672.7,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T15:40+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3665.6,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -6760,16 +6764,20 @@
   {
    "quand": "2026-12-02T15:35+00:00",
    "valeur": 110.43
+  },
+  {
+   "quand": "2026-12-02T15:40+00:00",
+   "valeur": 109.11
   }
  ],
  "risque_trade": 10.0,
- "valeur": 110.43,
+ "valeur": 109.11,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T15:35+00:00",
+ "mis_a_jour": "2026-12-02T15:40+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Cassure 20 + moyenne 200 1 h (risque max)",
  "regle": "Or seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"

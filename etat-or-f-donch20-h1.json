@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 99.64,
+ "capital": 94.71,
  "positions": [
   {
    "marche": "OR",
@@ -15,21 +15,6 @@
    "reel": true,
    "ouvert_le": "2026-11-26T03:00+00:00",
    "t_entree": 1795661015
-  },
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "ACHAT",
-   "entree": 3694.8,
-   "stop": 3669.5,
-   "objectif": 3745.3,
-   "unites": 0.21,
-   "risque": 4.89,
-   "marge": 35.73,
-   "reel": true,
-   "ouvert_le": "2026-12-02T14:00+00:00",
-   "t_entree": 1796219401,
-   "t_reel": 1796220002
   }
  ],
  "historique": [
@@ -247,24 +232,29 @@
    "ferme_le": "2026-12-02T05:25+00:00",
    "frais_nuit": 0.0,
    "resultat": -5.37
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3694.8,
+   "stop": 3669.5,
+   "objectif": 3745.3,
+   "unites": 0.21,
+   "risque": 4.89,
+   "marge": 35.73,
+   "reel": true,
+   "ouvert_le": "2026-12-02T14:00+00:00",
+   "t_entree": 1796219401,
+   "t_reel": 1796220002,
+   "sortie": 3669.3,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-02T15:25+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -4.93
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T10:45+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3659.9,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T10:50+00:00",
    "marche": "OR",
@@ -1139,6 +1129,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3672.7,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T15:40+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3665.6,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -6794,16 +6799,20 @@
   {
    "quand": "2026-12-02T15:35+00:00",
    "valeur": 100.08
+  },
+  {
+   "quand": "2026-12-02T15:40+00:00",
+   "valeur": 98.58
   }
  ],
  "risque_trade": 5.0,
- "valeur": 100.08,
+ "valeur": 98.58,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T15:35+00:00",
+ "mis_a_jour": "2026-12-02T15:40+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Cassure 20 bougies 1 h (risque fort)",
  "regle": "Or seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; risque 5 % du compte par trade, pause sous 50 € ; 4 trades ouverts au plus"
