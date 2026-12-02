@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-02T18:45+00:00",
-   "marche": "NASDAQ",
-   "nom": "Nasdaq 100 (États-Unis)",
-   "prix": 27445.1,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Stop trop loin : ce trade risquerait 19.16 € (plus de 15 % du compte)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T18:50+00:00",
    "marche": "NASDAQ",
    "nom": "Nasdaq 100 (États-Unis)",
@@ -901,6 +886,21 @@
    "sens": null,
    "raisons": [
     "Stop trop loin : ce trade risquerait 16.4 € (plus de 15 % du compte)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T23:40+00:00",
+   "marche": "NASDAQ",
+   "nom": "Nasdaq 100 (États-Unis)",
+   "prix": 27367.6,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Stop trop loin : ce trade risquerait 16.39 € (plus de 15 % du compte)."
    ],
    "alerte": null
   }
@@ -5777,6 +5777,10 @@
   {
    "quand": "2026-12-02T23:35+00:00",
    "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-02T23:40+00:00",
+   "valeur": 100.0
   }
  ],
  "valeur": 100.0,
@@ -5785,7 +5789,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T23:35+00:00",
+ "mis_a_jour": "2026-12-02T23:40+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Nasdaq 100 (États-Unis)",
  "regle": "Nasdaq 100 (États-Unis) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
