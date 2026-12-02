@@ -15,6 +15,21 @@
    "reel": true,
    "ouvert_le": "2026-11-26T03:00+00:00",
    "t_entree": 1795661015
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3694.8,
+   "stop": 3669.5,
+   "objectif": 3745.3,
+   "unites": 0.21,
+   "risque": 4.89,
+   "marge": 35.73,
+   "reel": true,
+   "ouvert_le": "2026-12-02T14:00+00:00",
+   "t_entree": 1796219401,
+   "t_reel": 1796220002
   }
  ],
  "historique": [
@@ -235,21 +250,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T09:05+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3645.9,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T09:10+00:00",
    "marche": "OR",
@@ -1133,6 +1133,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T14:00+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3694.3,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -6696,16 +6709,20 @@
   {
    "quand": "2026-12-02T13:55+00:00",
    "valeur": 108.2
+  },
+  {
+   "quand": "2026-12-02T14:00+00:00",
+   "valeur": 106.85
   }
  ],
  "risque_trade": 5.0,
- "valeur": 108.2,
+ "valeur": 106.85,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T13:55+00:00",
+ "mis_a_jour": "2026-12-02T14:00+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Cassure 20 bougies 1 h (risque fort)",
  "regle": "Or seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; risque 5 % du compte par trade, pause sous 50 € ; 4 trades ouverts au plus"
