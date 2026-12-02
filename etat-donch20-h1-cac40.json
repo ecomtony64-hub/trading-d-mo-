@@ -102,21 +102,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T11:15+00:00",
-   "marche": "CAC40",
-   "nom": "CAC 40 (France)",
-   "prix": 8298.8,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T11:20+00:00",
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
@@ -990,6 +975,21 @@
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
    "prix": 8366.5,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T16:10+00:00",
+   "marche": "CAC40",
+   "nom": "CAC 40 (France)",
+   "prix": 8367.5,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -5509,15 +5509,19 @@
   {
    "quand": "2026-12-02T16:05+00:00",
    "valeur": 118.54
+  },
+  {
+   "quand": "2026-12-02T16:10+00:00",
+   "valeur": 118.64
   }
  ],
- "valeur": 118.54,
+ "valeur": 118.64,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T16:05+00:00",
+ "mis_a_jour": "2026-12-02T16:10+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · CAC 40 (France)",
  "regle": "CAC 40 (France) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
