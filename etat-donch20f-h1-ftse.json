@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 111.84,
+ "capital": 121.89,
  "positions": [
   {
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
    "sens": "ACHAT",
-   "entree": 10815.5,
-   "stop": 10773.7,
-   "objectif": 10899.3,
+   "entree": 10905.4,
+   "stop": 10870.1,
+   "objectif": 10975.9,
    "unites": 0.1,
-   "risque": 5.02,
-   "marge": 64.82,
+   "risque": 4.23,
+   "marge": 65.41,
    "reel": true,
-   "ouvert_le": "2026-12-02T09:00+00:00",
-   "t_entree": 1796201111,
-   "t_reel": 1796202024
+   "ouvert_le": "2026-12-02T15:05+00:00",
+   "t_entree": 1796223010,
+   "t_reel": 1796223925
   }
  ],
  "historique": [
@@ -38,25 +38,29 @@
    "ferme_le": "2026-12-02T08:30+00:00",
    "frais_nuit": 1.3,
    "resultat": 11.84
+  },
+  {
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "sens": "ACHAT",
+   "entree": 10815.5,
+   "stop": 10773.7,
+   "objectif": 10899.3,
+   "unites": 0.1,
+   "risque": 5.02,
+   "marge": 64.82,
+   "reel": true,
+   "ouvert_le": "2026-12-02T09:00+00:00",
+   "t_entree": 1796201111,
+   "t_reel": 1796202024,
+   "sortie": 10899.3,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-02T14:45+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 10.05
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T10:05+00:00",
-   "marche": "FTSE",
-   "nom": "FTSE 100 (Londres)",
-   "prix": 10814.2,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T10:10+00:00",
    "marche": "FTSE",
@@ -950,6 +954,19 @@
    "raisons": [
     "Compte trop petit : le courtier demanderait 65.37 € de garantie pour cette position."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T15:05+00:00",
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "prix": 10903.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5405,15 +5422,19 @@
   {
    "quand": "2026-12-02T15:00+00:00",
    "valeur": 121.47
+  },
+  {
+   "quand": "2026-12-02T15:05+00:00",
+   "valeur": 121.66
   }
  ],
- "valeur": 121.47,
+ "valeur": 121.66,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T15:00+00:00",
+ "mis_a_jour": "2026-12-02T15:05+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · FTSE 100 (Londres)",
  "regle": "FTSE 100 (Londres) seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

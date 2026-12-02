@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 106.82,
+ "capital": 113.64,
  "positions": [
-  {
-   "marche": "CAC40",
-   "nom": "CAC 40 (France)",
-   "sens": "ACHAT",
-   "entree": 8279.1,
-   "stop": 8244.9,
-   "objectif": 8347.3,
-   "unites": 0.1,
-   "risque": 3.41,
-   "marge": 41.39,
-   "reel": true,
-   "ouvert_le": "2026-12-02T09:00+00:00",
-   "t_entree": 1796201100,
-   "t_reel": 1796202024
-  },
   {
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
@@ -93,25 +78,29 @@
    "ferme_le": "2026-12-02T08:25+00:00",
    "frais_nuit": 0.17,
    "resultat": 5.57
+  },
+  {
+   "marche": "CAC40",
+   "nom": "CAC 40 (France)",
+   "sens": "ACHAT",
+   "entree": 8279.1,
+   "stop": 8244.9,
+   "objectif": 8347.3,
+   "unites": 0.1,
+   "risque": 3.41,
+   "marge": 41.39,
+   "reel": true,
+   "ouvert_le": "2026-12-02T09:00+00:00",
+   "t_entree": 1796201100,
+   "t_reel": 1796202024,
+   "sortie": 8347.3,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-02T14:45+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 6.82
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T10:05+00:00",
-   "marche": "CAC40",
-   "nom": "CAC 40 (France)",
-   "prix": 8277.1,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T10:10+00:00",
    "marche": "CAC40",
@@ -995,6 +984,21 @@
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
    "prix": 8344.7,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T15:05+00:00",
+   "marche": "CAC40",
+   "nom": "CAC 40 (France)",
+   "prix": 8354.4,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -5458,15 +5462,19 @@
   {
    "quand": "2026-12-02T15:00+00:00",
    "valeur": 116.09
+  },
+  {
+   "quand": "2026-12-02T15:05+00:00",
+   "valeur": 117.33
   }
  ],
- "valeur": 116.09,
+ "valeur": 117.33,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T15:00+00:00",
+ "mis_a_jour": "2026-12-02T15:05+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · CAC 40 (France)",
  "regle": "CAC 40 (France) seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
