@@ -129,36 +129,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T06:35+00:00",
-   "marche": "EURUSD",
-   "nom": "Euro / Dollar",
-   "prix": 1.08637,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
-   "quand": "2026-12-02T06:35+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3623.6,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T06:40+00:00",
    "marche": "EURUSD",
    "nom": "Euro / Dollar",
@@ -1018,6 +988,36 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3646.8,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:05+00:00",
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "prix": 1.08625,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:05+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3645.9,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -8317,15 +8317,19 @@
   {
    "quand": "2026-12-02T09:00+00:00",
    "valeur": 116.3
+  },
+  {
+   "quand": "2026-12-02T09:05+00:00",
+   "valeur": 115.65
   }
  ],
- "valeur": 116.3,
+ "valeur": 115.65,
  "news": "",
  "methode": "elastique",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T09:00+00:00",
+ "mis_a_jour": "2026-12-02T09:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élastique jour",
  "regle": "Contre-pied quand le prix est très loin de sa moyenne de 20 jours, objectif 2 fois le risque"
