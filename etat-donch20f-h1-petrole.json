@@ -46,21 +46,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-01T19:35+00:00",
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "prix": 86.3,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-01T19:40+00:00",
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
@@ -935,6 +920,21 @@
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
    "prix": 86.15,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T00:30+00:00",
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "prix": 86.18,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -4690,6 +4690,10 @@
   {
    "quand": "2026-12-02T00:25+00:00",
    "valeur": 102.95
+  },
+  {
+   "quand": "2026-12-02T00:30+00:00",
+   "valeur": 102.95
   }
  ],
  "valeur": 102.95,
@@ -4698,7 +4702,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T00:25+00:00",
+ "mis_a_jour": "2026-12-02T00:30+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Pétrole WTI",
  "regle": "Pétrole WTI seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
