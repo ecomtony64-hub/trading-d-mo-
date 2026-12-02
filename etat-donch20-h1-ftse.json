@@ -61,21 +61,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T04:25+00:00",
-   "marche": "FTSE",
-   "nom": "FTSE 100 (Londres)",
-   "prix": 10785.4,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T04:30+00:00",
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
@@ -948,6 +933,21 @@
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
    "prix": 10803.8,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T09:25+00:00",
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "prix": 10804.2,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -5135,15 +5135,19 @@
   {
    "quand": "2026-12-02T09:20+00:00",
    "valeur": 120.26
+  },
+  {
+   "quand": "2026-12-02T09:25+00:00",
+   "valeur": 120.32
   }
  ],
- "valeur": 120.26,
+ "valeur": 120.32,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T09:20+00:00",
+ "mis_a_jour": "2026-12-02T09:25+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · FTSE 100 (Londres)",
  "regle": "FTSE 100 (Londres) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
