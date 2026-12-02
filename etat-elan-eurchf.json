@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 96.61,
- "positions": [],
+ "positions": [
+  {
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.9218,
+   "stop": 0.92028,
+   "objectif": 0.92483,
+   "unites": 1000,
+   "risque": 1.65,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-02T08:50+00:00",
+   "t_entree": 1796201406,
+   "t_reel": 1796201407
+  }
+ ],
  "historique": [
   {
    "marche": "EURCHF",
@@ -85,21 +101,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T03:55+00:00",
-   "marche": "EURCHF",
-   "nom": "Euro / Franc suisse",
-   "prix": 0.91937,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T04:00+00:00",
    "marche": "EURCHF",
@@ -987,6 +988,19 @@
    "raisons": [
     "Annonce rouge CHF CPI 07:30 UTC"
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T08:50+00:00",
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "prix": 0.92155,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -5138,15 +5152,19 @@
   {
    "quand": "2026-12-02T08:45+00:00",
    "valeur": 96.61
+  },
+  {
+   "quand": "2026-12-02T08:50+00:00",
+   "valeur": 96.34
   }
  ],
- "valeur": 96.61,
+ "valeur": 96.34,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T08:45+00:00",
+ "mis_a_jour": "2026-12-02T08:50+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Euro / Franc suisse (risque fort)",
  "regle": "Euro / Franc suisse seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
