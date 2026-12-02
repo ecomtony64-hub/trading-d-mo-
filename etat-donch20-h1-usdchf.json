@@ -121,21 +121,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T03:40+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.84681,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T03:45+00:00",
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
@@ -1030,6 +1015,22 @@
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
    "prix": 0.84815,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
+    "Annonce rouge CHF CPI 07:30 UTC"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-02T08:35+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.84802,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -5178,15 +5179,19 @@
   {
    "quand": "2026-12-02T08:30+00:00",
    "valeur": 104.43
+  },
+  {
+   "quand": "2026-12-02T08:35+00:00",
+   "valeur": 104.29
   }
  ],
- "valeur": 104.43,
+ "valeur": 104.29,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-02T08:30+00:00",
+ "mis_a_jour": "2026-12-02T08:35+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Dollar / Franc suisse",
  "regle": "Dollar / Franc suisse seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
