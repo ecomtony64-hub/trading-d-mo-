@@ -222,21 +222,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T03:15+00:00",
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "prix": 59336.0,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T03:20+00:00",
    "marche": "BITCOIN",
    "nom": "Bitcoin",
@@ -1117,6 +1102,22 @@
    "marche": "BITCOIN",
    "nom": "Bitcoin",
    "prix": 56036.0,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu).",
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T08:15+00:00",
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "prix": 56049.0,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -6417,15 +6418,19 @@
   {
    "quand": "2026-12-03T08:10+00:00",
    "valeur": 99.23
+  },
+  {
+   "quand": "2026-12-03T08:15+00:00",
+   "valeur": 99.21
   }
  ],
- "valeur": 99.23,
+ "valeur": 99.21,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T08:10+00:00",
+ "mis_a_jour": "2026-12-03T08:15+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Bitcoin",
  "regle": "Bitcoin seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
