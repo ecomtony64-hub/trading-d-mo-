@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 91.2,
+ "capital": 90.33,
  "positions": [
   {
    "marche": "SOLANA",
    "nom": "Solana",
    "sens": "VENTE",
-   "entree": 70.58,
-   "stop": 71.48,
-   "objectif": 68.76,
+   "entree": 71.05,
+   "stop": 71.97,
+   "objectif": 69.23,
    "unites": 0.9,
-   "risque": 0.75,
-   "marge": 29.32,
+   "risque": 0.76,
+   "marge": 29.55,
    "reel": true,
-   "ouvert_le": "2026-12-02T23:25+00:00",
-   "t_entree": 1796253910,
-   "t_reel": 1796253927
+   "ouvert_le": "2026-12-03T01:35+00:00",
+   "t_entree": 1796261711,
+   "t_reel": 1796261727
   }
  ],
  "historique": [
@@ -474,24 +474,29 @@
    "ferme_le": "2026-12-02T23:20+00:00",
    "frais_nuit": 0.04,
    "resultat": 1.19
+  },
+  {
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "sens": "VENTE",
+   "entree": 70.58,
+   "stop": 71.48,
+   "objectif": 68.76,
+   "unites": 0.9,
+   "risque": 0.75,
+   "marge": 29.32,
+   "reel": true,
+   "ouvert_le": "2026-12-02T23:25+00:00",
+   "t_entree": 1796253910,
+   "t_reel": 1796253927,
+   "sortie": 71.63000000000001,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T01:30+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -0.87
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T20:40+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 72.63,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T20:45+00:00",
    "marche": "SOLANA",
@@ -1371,6 +1376,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T01:35+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 71.13,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -6338,15 +6356,19 @@
   {
    "quand": "2026-12-03T01:30+00:00",
    "valeur": 90.56
+  },
+  {
+   "quand": "2026-12-03T01:35+00:00",
+   "valeur": 90.01
   }
  ],
- "valeur": 90.56,
+ "valeur": 90.01,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T01:30+00:00",
+ "mis_a_jour": "2026-12-03T01:35+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Solana",
  "regle": "Solana seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
