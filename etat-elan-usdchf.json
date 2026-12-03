@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 93.31,
- "positions": [],
+ "positions": [
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.85218,
+   "stop": 0.84981,
+   "objectif": 0.85693,
+   "unites": 1000,
+   "risque": 2.58,
+   "marge": 30.82,
+   "reel": true,
+   "ouvert_le": "2026-12-03T16:30+00:00",
+   "t_entree": 1796315406,
+   "t_reel": 1796315407
+  }
+ ],
  "historique": [
   {
    "marche": "USDCHF",
@@ -345,21 +361,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T11:35+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.84768,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T11:40+00:00",
    "marche": "USDCHF",
@@ -1243,6 +1244,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T16:30+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.85193,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -6938,15 +6952,19 @@
   {
    "quand": "2026-12-03T16:25+00:00",
    "valeur": 93.31
+  },
+  {
+   "quand": "2026-12-03T16:30+00:00",
+   "valeur": 93.04
   }
  ],
- "valeur": 93.31,
+ "valeur": 93.04,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T16:25+00:00",
+ "mis_a_jour": "2026-12-03T16:30+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar / Franc suisse (risque fort)",
  "regle": "Dollar / Franc suisse seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
