@@ -337,21 +337,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T06:35+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.6885,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 31.54 € de garantie pour cette position."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T06:40+00:00",
    "marche": "CUIVRE",
    "nom": "Cuivre",
@@ -1226,6 +1211,21 @@
    "marche": "CUIVRE",
    "nom": "Cuivre",
    "prix": 5.6555,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T11:30+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.662,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -6685,15 +6685,19 @@
   {
    "quand": "2026-12-03T11:25+00:00",
    "valeur": 78.55
+  },
+  {
+   "quand": "2026-12-03T11:30+00:00",
+   "valeur": 79.27
   }
  ],
- "valeur": 78.55,
+ "valeur": 79.27,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T11:25+00:00",
+ "mis_a_jour": "2026-12-03T11:30+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Cuivre (risque fort)",
  "regle": "Cuivre seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
