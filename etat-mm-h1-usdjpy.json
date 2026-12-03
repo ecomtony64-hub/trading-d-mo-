@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 106.07,
+ "capital": 104.33,
  "positions": [
   {
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
    "sens": "VENTE",
-   "entree": 160.407,
-   "stop": 160.702,
-   "objectif": 159.819,
+   "entree": 160.682,
+   "stop": 161.011,
+   "objectif": 160.025,
    "unites": 1000,
-   "risque": 1.69,
-   "marge": 30.76,
+   "risque": 1.89,
+   "marge": 30.83,
    "reel": true,
-   "ouvert_le": "2026-12-03T11:05+00:00",
-   "t_entree": 1796295903,
-   "t_reel": 1796295924
+   "ouvert_le": "2026-12-03T14:40+00:00",
+   "t_entree": 1796308803,
+   "t_reel": 1796308832
   }
  ],
  "historique": [
@@ -417,24 +417,29 @@
    "ferme_le": "2026-12-03T08:35+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.11
+  },
+  {
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "sens": "VENTE",
+   "entree": 160.407,
+   "stop": 160.702,
+   "objectif": 159.819,
+   "unites": 1000,
+   "risque": 1.69,
+   "marge": 30.76,
+   "reel": true,
+   "ouvert_le": "2026-12-03T11:05+00:00",
+   "t_entree": 1796295903,
+   "t_reel": 1796295924,
+   "sortie": 160.7095,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T14:35+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.74
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T09:45+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 160.51,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T09:50+00:00",
    "marche": "USDJPY",
@@ -1316,6 +1321,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T14:40+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 160.686,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -6923,15 +6941,19 @@
   {
    "quand": "2026-12-03T14:35+00:00",
    "valeur": 105.55
+  },
+  {
+   "quand": "2026-12-03T14:40+00:00",
+   "valeur": 104.22
   }
  ],
- "valeur": 105.55,
+ "valeur": 104.22,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T14:35+00:00",
+ "mis_a_jour": "2026-12-03T14:40+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar / Yen",
  "regle": "Dollar / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
