@@ -142,21 +142,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T07:40+00:00",
-   "marche": "EURCHF",
-   "nom": "Euro / Franc suisse",
-   "prix": 0.92072,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-03T07:45+00:00",
    "marche": "EURCHF",
    "nom": "Euro / Franc suisse",
@@ -1029,6 +1014,21 @@
    "marche": "EURCHF",
    "nom": "Euro / Franc suisse",
    "prix": 0.91865,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T12:35+00:00",
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "prix": 0.91864,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -6540,15 +6540,19 @@
   {
    "quand": "2026-12-03T12:30+00:00",
    "valeur": 92.47
+  },
+  {
+   "quand": "2026-12-03T12:35+00:00",
+   "valeur": 92.48
   }
  ],
- "valeur": 92.47,
+ "valeur": 92.48,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T12:30+00:00",
+ "mis_a_jour": "2026-12-03T12:35+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Euro / Franc suisse (risque fort)",
  "regle": "Euro / Franc suisse seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
