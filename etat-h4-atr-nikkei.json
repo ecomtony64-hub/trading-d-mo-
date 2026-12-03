@@ -21,21 +21,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-03T12:20+00:00",
-   "marche": "NIKKEI",
-   "nom": "Nikkei 225 (Japon)",
-   "prix": 61610.0,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Trop de risque en jeu : 24.1 € avec ce trade (maximum 20 % du compte au total)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-03T12:25+00:00",
    "marche": "NIKKEI",
    "nom": "Nikkei 225 (Japon)",
@@ -907,6 +892,21 @@
   },
   {
    "quand": "2026-12-03T17:10+00:00",
+   "marche": "NIKKEI",
+   "nom": "Nikkei 225 (Japon)",
+   "prix": 61610.0,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Trop de risque en jeu : 24.08 € avec ce trade (maximum 20 % du compte au total)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T17:15+00:00",
    "marche": "NIKKEI",
    "nom": "Nikkei 225 (Japon)",
    "prix": 61610.0,
@@ -6649,15 +6649,19 @@
   {
    "quand": "2026-12-03T17:10+00:00",
    "valeur": 107.47
+  },
+  {
+   "quand": "2026-12-03T17:15+00:00",
+   "valeur": 107.48
   }
  ],
- "valeur": 107.47,
+ "valeur": 107.48,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T17:10+00:00",
+ "mis_a_jour": "2026-12-03T17:15+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Nikkei 225 (Japon)",
  "regle": "Nikkei 225 (Japon) seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
