@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 98.63,
- "positions": [
-  {
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "sens": "VENTE",
-   "entree": 71.42,
-   "stop": 72.28,
-   "objectif": 69.71,
-   "unites": 0.9,
-   "risque": 0.71,
-   "marge": 29.68,
-   "reel": true,
-   "ouvert_le": "2026-12-02T22:00+00:00",
-   "t_entree": 1796248810,
-   "t_reel": 1796248826
-  }
- ],
+ "capital": 100.05,
+ "positions": [],
  "historique": [
   {
    "marche": "SOLANA",
@@ -98,25 +82,29 @@
    "ferme_le": "2026-12-01T06:40+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.07
+  },
+  {
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "sens": "VENTE",
+   "entree": 71.42,
+   "stop": 72.28,
+   "objectif": 69.71,
+   "unites": 0.9,
+   "risque": 0.71,
+   "marge": 29.68,
+   "reel": true,
+   "ouvert_le": "2026-12-02T22:00+00:00",
+   "t_entree": 1796248810,
+   "t_reel": 1796248826,
+   "sortie": 69.71,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-03T05:20+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 1.42
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T00:30+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 70.8,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T00:35+00:00",
    "marche": "SOLANA",
@@ -998,6 +986,21 @@
    "marche": "SOLANA",
    "nom": "Solana",
    "prix": 69.92,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T05:25+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 69.27,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -6161,15 +6164,19 @@
   {
    "quand": "2026-12-03T05:20+00:00",
    "valeur": 99.63
+  },
+  {
+   "quand": "2026-12-03T05:25+00:00",
+   "valeur": 100.05
   }
  ],
- "valeur": 99.63,
+ "valeur": 100.05,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T05:20+00:00",
+ "mis_a_jour": "2026-12-03T05:25+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Solana",
  "regle": "Solana seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
