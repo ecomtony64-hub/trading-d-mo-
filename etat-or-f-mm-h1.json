@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 67.36,
+ "capital": 73.71,
  "positions": [
   {
    "marche": "OR",
@@ -21,16 +21,16 @@
    "marche": "OR",
    "nom": "Or",
    "sens": "ACHAT",
-   "entree": 3668.8,
-   "stop": 3645.8,
-   "objectif": 3714.6,
+   "entree": 3704.8,
+   "stop": 3679.7,
+   "objectif": 3755.2,
    "unites": 0.15,
-   "risque": 3.17,
-   "marge": 25.37,
+   "risque": 3.49,
+   "marge": 25.66,
    "reel": true,
-   "ouvert_le": "2026-12-03T00:05+00:00",
-   "t_entree": 1796255697,
-   "t_reel": 1796256302
+   "ouvert_le": "2026-12-03T07:00+00:00",
+   "t_entree": 1796280599,
+   "t_reel": 1796281203
   }
  ],
  "historique": [
@@ -329,24 +329,29 @@
    "ferme_le": "2026-12-02T23:50+00:00",
    "frais_nuit": 0.19,
    "resultat": -3.64
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3668.8,
+   "stop": 3645.8,
+   "objectif": 3714.6,
+   "unites": 0.15,
+   "risque": 3.17,
+   "marge": 25.37,
+   "reel": true,
+   "ouvert_le": "2026-12-03T00:05+00:00",
+   "t_entree": 1796255697,
+   "t_reel": 1796256302,
+   "sortie": 3714.6,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-03T06:45+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 6.35
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T02:05+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3684.7,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 23.81 € de garantie pour cette position."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T02:10+00:00",
    "marche": "OR",
@@ -1230,6 +1235,19 @@
    "raisons": [
     "Compte trop petit : le courtier demanderait 23.97 € de garantie pour cette position."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T07:00+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3704.4,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7621,16 +7639,20 @@
   {
    "quand": "2026-12-03T06:55+00:00",
    "valeur": 76.27
+  },
+  {
+   "quand": "2026-12-03T07:00+00:00",
+   "valeur": 76.69
   }
  ],
  "risque_trade": 5.0,
- "valeur": 76.27,
+ "valeur": 76.69,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T06:55+00:00",
+ "mis_a_jour": "2026-12-03T07:00+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Moyennes 1 h (risque fort) (risque fort)",
  "regle": "Or seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 5 % du compte par trade, pause sous 50 € ; 4 trades ouverts au plus"
