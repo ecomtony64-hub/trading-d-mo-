@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 88.54,
- "positions": [
-  {
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "sens": "VENTE",
-   "entree": 0.66182,
-   "stop": 0.66293,
-   "objectif": 0.65961,
-   "unites": 1000,
-   "risque": 1.02,
-   "marge": 30.55,
-   "reel": true,
-   "ouvert_le": "2026-12-03T13:05+00:00",
-   "t_entree": 1796303013,
-   "t_reel": 1796303104
-  }
- ],
+ "capital": 87.44,
+ "positions": [],
  "historique": [
   {
    "marche": "AUDUSD",
@@ -337,24 +321,29 @@
    "ferme_le": "2026-12-03T00:15+00:00",
    "frais_nuit": 0.09,
    "resultat": -1.29
+  },
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "VENTE",
+   "entree": 0.66182,
+   "stop": 0.66293,
+   "objectif": 0.65961,
+   "unites": 1000,
+   "risque": 1.02,
+   "marge": 30.55,
+   "reel": true,
+   "ouvert_le": "2026-12-03T13:05+00:00",
+   "t_entree": 1796303013,
+   "t_reel": 1796303104,
+   "sortie": 0.6630050000000001,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T15:25+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.1
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T10:35+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66366,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T10:40+00:00",
    "marche": "AUDUSD",
@@ -1240,6 +1229,21 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T15:30+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.66282,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
@@ -6888,15 +6892,19 @@
   {
    "quand": "2026-12-03T15:25+00:00",
    "valeur": 87.6
+  },
+  {
+   "quand": "2026-12-03T15:30+00:00",
+   "valeur": 87.44
   }
  ],
- "valeur": 87.6,
+ "valeur": 87.44,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T15:25+00:00",
+ "mis_a_jour": "2026-12-03T15:30+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar australien / Dollar (risque fort)",
  "regle": "Dollar australien / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
