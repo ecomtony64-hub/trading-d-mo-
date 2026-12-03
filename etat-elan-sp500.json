@@ -1,7 +1,24 @@
 {
  "capital_depart": 100.0,
- "capital": 100.0,
+ "capital": 93.58,
  "positions": [
+  {
+   "marche": "SP500",
+   "nom": "S&P 500 (États-Unis)",
+   "sens": "ACHAT",
+   "entree": 7351.1,
+   "stop": 7316.3,
+   "objectif": 7420.6,
+   "unites": 0.1,
+   "risque": 3.22,
+   "marge": 33.98,
+   "reel": true,
+   "ouvert_le": "2026-12-03T14:30+00:00",
+   "t_entree": 1796308209,
+   "t_reel": 1796308211
+  }
+ ],
+ "historique": [
   {
    "marche": "SP500",
    "nom": "S&P 500 (États-Unis)",
@@ -15,26 +32,15 @@
    "reel": true,
    "ouvert_le": "2026-12-02T20:00+00:00",
    "t_entree": 1796241608,
-   "t_reel": 1796241610
+   "t_reel": 1796241610,
+   "sortie": 7350.2001953125,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T14:30+00:00",
+   "frais_nuit": 0.14,
+   "resultat": -6.42
   }
  ],
- "historique": [],
  "analyses": [
-  {
-   "quand": "2026-12-03T09:35+00:00",
-   "marche": "SP500",
-   "nom": "S&P 500 (États-Unis)",
-   "prix": 7401.3,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T09:40+00:00",
    "marche": "SP500",
@@ -918,6 +924,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T14:30+00:00",
+   "marche": "SP500",
+   "nom": "S&P 500 (États-Unis)",
+   "prix": 7350.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -6517,15 +6536,19 @@
   {
    "quand": "2026-12-03T14:25+00:00",
    "valeur": 98.3
+  },
+  {
+   "quand": "2026-12-03T14:30+00:00",
+   "valeur": 93.52
   }
  ],
- "valeur": 98.3,
+ "valeur": 93.52,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T14:25+00:00",
+ "mis_a_jour": "2026-12-03T14:30+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · S&P 500 (États-Unis) (risque fort)",
  "regle": "S&P 500 (États-Unis) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
