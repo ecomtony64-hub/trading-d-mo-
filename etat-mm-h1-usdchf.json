@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 99.44,
- "positions": [],
+ "positions": [
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.8503,
+   "stop": 0.84814,
+   "objectif": 0.85462,
+   "unites": 1000,
+   "risque": 2.35,
+   "marge": 30.83,
+   "reel": true,
+   "ouvert_le": "2026-12-03T14:10+00:00",
+   "t_entree": 1796307006,
+   "t_reel": 1796307031
+  }
+ ],
  "historique": [
   {
    "marche": "USDCHF",
@@ -564,21 +580,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T09:15+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.85094,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T09:20+00:00",
    "marche": "USDCHF",
@@ -1464,6 +1465,19 @@
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T14:10+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.85005,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7047,15 +7061,19 @@
   {
    "quand": "2026-12-03T14:06+00:00",
    "valeur": 99.44
+  },
+  {
+   "quand": "2026-12-03T14:10+00:00",
+   "valeur": 99.17
   }
  ],
- "valeur": 99.44,
+ "valeur": 99.17,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T14:06+00:00",
+ "mis_a_jour": "2026-12-03T14:10+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar / Franc suisse",
  "regle": "Dollar / Franc suisse seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
