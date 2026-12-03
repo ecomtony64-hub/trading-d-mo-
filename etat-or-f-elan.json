@@ -645,21 +645,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T09:10+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3677.1,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 1 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T09:15+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1526,6 +1511,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3781.9,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 1 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T14:05+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3781.4,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -8273,10 +8273,14 @@
   {
    "quand": "2026-12-03T14:05+00:00",
    "valeur": 97.6
+  },
+  {
+   "quand": "2026-12-03T14:05+00:00",
+   "valeur": 97.43
   }
  ],
  "risque_trade": 5.0,
- "valeur": 97.6,
+ "valeur": 97.43,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

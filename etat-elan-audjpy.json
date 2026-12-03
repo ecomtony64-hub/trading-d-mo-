@@ -345,21 +345,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T09:10+00:00",
-   "marche": "AUDJPY",
-   "nom": "Dollar australien / Yen",
-   "prix": 106.438,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-03T09:15+00:00",
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
@@ -1234,6 +1219,21 @@
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
    "prix": 106.093,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T14:05+00:00",
+   "marche": "AUDJPY",
+   "nom": "Dollar australien / Yen",
+   "prix": 106.073,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -6816,6 +6816,10 @@
   },
   {
    "quand": "2026-12-03T14:00+00:00",
+   "valeur": 102.26
+  },
+  {
+   "quand": "2026-12-03T14:05+00:00",
    "valeur": 102.26
   },
   {

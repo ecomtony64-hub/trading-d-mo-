@@ -31,6 +31,21 @@
    "ouvert_le": "2026-12-03T10:05+00:00",
    "t_entree": 1796292214,
    "t_reel": 1796292303
+  },
+  {
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "sens": "VENTE",
+   "entree": 0.53976,
+   "stop": 0.54079,
+   "objectif": 0.53771,
+   "unites": 1000,
+   "risque": 0.95,
+   "marge": 24.95,
+   "reel": true,
+   "ouvert_le": "2026-12-03T14:05+00:00",
+   "t_entree": 1796306729,
+   "t_reel": 1796306748
   }
  ],
  "historique": [
@@ -254,21 +269,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T09:10+00:00",
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "prix": 0.53949,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T09:15+00:00",
    "marche": "NZDUSD",
@@ -1160,6 +1160,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T14:05+00:00",
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "prix": 0.53981,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -6739,9 +6752,13 @@
   {
    "quand": "2026-12-03T14:05+00:00",
    "valeur": 91.19
+  },
+  {
+   "quand": "2026-12-03T14:05+00:00",
+   "valeur": 91.06
   }
  ],
- "valeur": 91.19,
+ "valeur": 91.06,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

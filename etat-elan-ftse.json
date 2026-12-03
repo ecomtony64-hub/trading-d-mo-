@@ -102,21 +102,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T09:10+00:00",
-   "marche": "FTSE",
-   "nom": "FTSE 100 (Londres)",
-   "prix": 10953.6,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 65.62 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-03T09:15+00:00",
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
@@ -991,6 +976,21 @@
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
    "prix": 10933.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 65.58 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T14:05+00:00",
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "prix": 10933.3,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -6578,9 +6578,13 @@
   {
    "quand": "2026-12-03T14:05+00:00",
    "valeur": 123.65
+  },
+  {
+   "quand": "2026-12-03T14:05+00:00",
+   "valeur": 123.62
   }
  ],
- "valeur": 123.65,
+ "valeur": 123.62,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
