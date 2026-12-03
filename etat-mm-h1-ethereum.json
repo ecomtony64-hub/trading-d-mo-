@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 89.18,
- "positions": [
-  {
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "sens": "VENTE",
-   "entree": 1583.4,
-   "stop": 1628.8,
-   "objectif": 1492.5,
-   "unites": 0.04,
-   "risque": 1.68,
-   "marge": 29.29,
-   "reel": true,
-   "ouvert_le": "2026-12-03T18:15+00:00",
-   "t_entree": 1796321715,
-   "t_reel": 1796321733
-  }
- ],
+ "capital": 87.45,
+ "positions": [],
  "historique": [
   {
    "marche": "ETHEREUM",
@@ -575,24 +559,29 @@
    "ferme_le": "2026-12-03T15:55+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.7
+  },
+  {
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "sens": "VENTE",
+   "entree": 1583.4,
+   "stop": 1628.8,
+   "objectif": 1492.5,
+   "unites": 0.04,
+   "risque": 1.68,
+   "marge": 29.29,
+   "reel": true,
+   "ouvert_le": "2026-12-03T18:15+00:00",
+   "t_entree": 1796321715,
+   "t_reel": 1796321733,
+   "sortie": 1630.3,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T21:15+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.73
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T16:25+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1615.7,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T16:30+00:00",
    "marche": "ETHEREUM",
@@ -1486,6 +1475,21 @@
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette.",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T21:20+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1636.7,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
@@ -7418,15 +7422,19 @@
   {
    "quand": "2026-12-03T21:15+00:00",
    "valeur": 88.37
+  },
+  {
+   "quand": "2026-12-03T21:20+00:00",
+   "valeur": 87.45
   }
  ],
- "valeur": 88.37,
+ "valeur": 87.45,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T21:15+00:00",
+ "mis_a_jour": "2026-12-03T21:20+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Ethereum",
  "regle": "Ethereum seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
