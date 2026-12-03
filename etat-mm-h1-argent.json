@@ -257,21 +257,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T12:15+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 46.215,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T12:20+00:00",
    "marche": "ARGENT",
    "nom": "Argent (métal)",
@@ -1153,6 +1138,21 @@
    "sens": null,
    "raisons": [
     "Trop de risque en jeu : 15.4 € avec ce trade (maximum 20 % du compte au total)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T17:10+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 46.33,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Trop de risque en jeu : 15.3 € avec ce trade (maximum 20 % du compte au total)."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
@@ -6881,15 +6881,19 @@
   {
    "quand": "2026-12-03T17:05+00:00",
    "valeur": 81.55
+  },
+  {
+   "quand": "2026-12-03T17:10+00:00",
+   "valeur": 80.58
   }
  ],
- "valeur": 81.55,
+ "valeur": 80.58,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T17:05+00:00",
+ "mis_a_jour": "2026-12-03T17:10+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Argent (métal)",
  "regle": "Argent (métal) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
