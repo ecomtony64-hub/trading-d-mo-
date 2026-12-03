@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 95.59,
- "positions": [],
+ "positions": [
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3780.6,
+   "stop": 3612.8,
+   "objectif": 3836.4,
+   "unites": 0.04,
+   "risque": 6.19,
+   "marge": 6.98,
+   "reel": true,
+   "ouvert_le": "2026-12-03T13:00+00:00",
+   "t_entree": 1796302199,
+   "t_reel": 1796302833
+  }
+ ],
  "historique": [
   {
    "marche": "OR",
@@ -45,22 +61,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T08:05+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3686.4,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure du plus haut ou du plus bas des 48 dernières heures (attendu).",
-    "Déjà 1 trade(s) ouvert(s) sur ce compte."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T08:10+00:00",
    "marche": "OR",
@@ -974,6 +974,19 @@
    "raisons": [
     "Pas de signal : cassure du plus haut ou du plus bas des 48 dernières heures (attendu)."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T13:00+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3780.1,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -4785,16 +4798,20 @@
   {
    "quand": "2026-12-03T12:55+00:00",
    "valeur": 95.59
+  },
+  {
+   "quand": "2026-12-03T13:00+00:00",
+   "valeur": 95.57
   }
  ],
  "mois": "2026-12",
- "valeur": 95.59,
+ "valeur": 95.57,
  "news": "",
  "methode": "b:cassure48:6",
  "ratio": 0.3333,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T12:55+00:00",
+ "mis_a_jour": "2026-12-03T13:00+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Bot Cassure 48 h 6/2 (podium équilibre)",
  "regle": "Or seulement. Suit le prix s'il dépasse le plus haut ou le plus bas des 48 dernières heures ; stop 6 fois l'agitation, objectif 2 fois ; risque 7 € max par trade, perte max 90 € par mois (on garde toujours 10 €), 100 € remis chaque mois ; 1 trade à la fois",
