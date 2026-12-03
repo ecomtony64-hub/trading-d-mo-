@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 103.95,
+ "capital": 101.25,
  "positions": [
   {
    "marche": "EUROSTOXX",
@@ -36,16 +36,16 @@
    "marche": "EUROSTOXX",
    "nom": "Euro Stoxx 50 (Europe)",
    "sens": "ACHAT",
-   "entree": 6228.6,
-   "stop": 6202.6,
-   "objectif": 6280.7,
+   "entree": 6200.3,
+   "stop": 6172.6,
+   "objectif": 6255.7,
    "unites": 0.1,
-   "risque": 2.6,
-   "marge": 31.13,
+   "risque": 2.77,
+   "marge": 30.99,
    "reel": true,
-   "ouvert_le": "2026-12-03T08:20+00:00",
-   "t_entree": 1796285100,
-   "t_reel": 1796286009
+   "ouvert_le": "2026-12-03T10:15+00:00",
+   "t_entree": 1796292000,
+   "t_reel": 1796292909
   }
  ],
  "historique": [
@@ -166,24 +166,29 @@
    "ferme_le": "2026-12-02T14:45+00:00",
    "frais_nuit": 0.0,
    "resultat": 5.26
+  },
+  {
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "sens": "ACHAT",
+   "entree": 6228.6,
+   "stop": 6202.6,
+   "objectif": 6280.7,
+   "unites": 0.1,
+   "risque": 2.6,
+   "marge": 31.13,
+   "reel": true,
+   "ouvert_le": "2026-12-03T08:20+00:00",
+   "t_entree": 1796285100,
+   "t_reel": 1796286009,
+   "sortie": 6201.6,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T09:55+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.7
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T05:20+00:00",
-   "marche": "EUROSTOXX",
-   "nom": "Euro Stoxx 50 (Europe)",
-   "prix": 6210.6,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T05:25+00:00",
    "marche": "EUROSTOXX",
@@ -1065,6 +1070,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T10:15+00:00",
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "prix": 6197.8,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -6452,15 +6470,19 @@
   {
    "quand": "2026-12-03T10:10+00:00",
    "valeur": 102.37
+  },
+  {
+   "quand": "2026-12-03T10:15+00:00",
+   "valeur": 99.93
   }
  ],
- "valeur": 102.37,
+ "valeur": 99.93,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T10:10+00:00",
+ "mis_a_jour": "2026-12-03T10:15+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Euro Stoxx 50 (Europe) (risque fort)",
  "regle": "Euro Stoxx 50 (Europe) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
