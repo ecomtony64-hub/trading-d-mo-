@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 92.68,
- "positions": [],
+ "positions": [
+  {
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "sens": "VENTE",
+   "entree": 0.91866,
+   "stop": 0.92056,
+   "objectif": 0.91486,
+   "unites": 1000,
+   "risque": 2.07,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-03T12:00+00:00",
+   "t_entree": 1796299205,
+   "t_reel": 1796299206
+  }
+ ],
  "historique": [
   {
    "marche": "EURCHF",
@@ -125,21 +141,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T07:05+00:00",
-   "marche": "EURCHF",
-   "nom": "Euro / Franc suisse",
-   "prix": 0.92144,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T07:10+00:00",
    "marche": "EURCHF",
@@ -1023,6 +1024,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T12:00+00:00",
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "prix": 0.91871,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -6498,15 +6512,19 @@
   {
    "quand": "2026-12-03T11:55+00:00",
    "valeur": 92.68
+  },
+  {
+   "quand": "2026-12-03T12:00+00:00",
+   "valeur": 92.41
   }
  ],
- "valeur": 92.68,
+ "valeur": 92.41,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T11:55+00:00",
+ "mis_a_jour": "2026-12-03T12:00+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Euro / Franc suisse (risque fort)",
  "regle": "Euro / Franc suisse seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
