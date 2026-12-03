@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 67.72,
+ "capital": 61.95,
  "positions": [
-  {
-   "marche": "GAZ",
-   "nom": "Gaz naturel",
-   "sens": "ACHAT",
-   "entree": 3.522,
-   "stop": 3.455,
-   "objectif": 3.656,
-   "unites": 90,
-   "risque": 5.56,
-   "marge": 29.19,
-   "reel": true,
-   "ouvert_le": "2026-12-03T00:20+00:00",
-   "t_entree": 1796256610,
-   "t_reel": 1796257226
-  },
   {
    "marche": "GAZ",
    "nom": "Gaz naturel",
@@ -292,24 +277,29 @@
    "ferme_le": "2026-12-03T11:45+00:00",
    "frais_nuit": 0.17,
    "resultat": -6.28
+  },
+  {
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "sens": "ACHAT",
+   "entree": 3.522,
+   "stop": 3.455,
+   "objectif": 3.656,
+   "unites": 90,
+   "risque": 5.56,
+   "marge": 29.19,
+   "reel": true,
+   "ouvert_le": "2026-12-03T00:20+00:00",
+   "t_entree": 1796256610,
+   "t_reel": 1796257226,
+   "sortie": 3.4525,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T12:00+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -5.77
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T07:20+00:00",
-   "marche": "GAZ",
-   "nom": "Gaz naturel",
-   "prix": 3.49,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T07:25+00:00",
    "marche": "GAZ",
@@ -1183,6 +1173,21 @@
    "marche": "GAZ",
    "nom": "Gaz naturel",
    "prix": 3.469,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T12:15+00:00",
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "prix": 3.456,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -6678,15 +6683,19 @@
   {
    "quand": "2026-12-03T12:10+00:00",
    "valeur": 63.32
+  },
+  {
+   "quand": "2026-12-03T12:15+00:00",
+   "valeur": 63.03
   }
  ],
- "valeur": 63.32,
+ "valeur": 63.03,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T12:10+00:00",
+ "mis_a_jour": "2026-12-03T12:15+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Gaz naturel",
  "regle": "Gaz naturel seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

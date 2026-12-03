@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 85.5,
- "positions": [
-  {
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "sens": "VENTE",
-   "entree": 1.96053,
-   "stop": 1.96383,
-   "objectif": 1.95394,
-   "unites": 1000,
-   "risque": 2.02,
-   "marge": 60.0,
-   "reel": true,
-   "ouvert_le": "2026-12-03T02:05+00:00",
-   "t_entree": 1796263507,
-   "t_reel": 1796263507
-  }
- ],
+ "capital": 83.36,
+ "positions": [],
  "historique": [
   {
    "marche": "GBPAUD",
@@ -138,24 +122,29 @@
    "ferme_le": "2026-12-03T00:10+00:00",
    "frais_nuit": 0.0,
    "resultat": -2.4
+  },
+  {
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "sens": "VENTE",
+   "entree": 1.96053,
+   "stop": 1.96383,
+   "objectif": 1.95394,
+   "unites": 1000,
+   "risque": 2.02,
+   "marge": 60.0,
+   "reel": true,
+   "ouvert_le": "2026-12-03T02:05+00:00",
+   "t_entree": 1796263507,
+   "t_reel": 1796263507,
+   "sortie": 1.96403,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T12:10+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.14
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T07:20+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.9574,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T07:25+00:00",
    "marche": "GBPAUD",
@@ -1034,6 +1023,21 @@
    "jour": "HAUSSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T12:15+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.96347,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -6526,15 +6530,19 @@
   {
    "quand": "2026-12-03T12:10+00:00",
    "valeur": 84.32
+  },
+  {
+   "quand": "2026-12-03T12:15+00:00",
+   "valeur": 83.36
   }
  ],
- "valeur": 84.32,
+ "valeur": 83.36,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T12:10+00:00",
+ "mis_a_jour": "2026-12-03T12:15+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Livre / Dollar australien (risque fort)",
  "regle": "Livre / Dollar australien seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
