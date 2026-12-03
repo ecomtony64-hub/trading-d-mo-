@@ -274,21 +274,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T20:15+00:00",
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "prix": 0.8327,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T20:20+00:00",
    "marche": "EURGBP",
    "nom": "Euro / Livre",
@@ -1163,6 +1148,21 @@
    "marche": "EURGBP",
    "nom": "Euro / Livre",
    "prix": 0.833,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T01:10+00:00",
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "prix": 0.83298,
    "jour": "RANGE",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -6118,15 +6118,19 @@
   {
    "quand": "2026-12-03T01:05+00:00",
    "valeur": 92.42
+  },
+  {
+   "quand": "2026-12-03T01:10+00:00",
+   "valeur": 92.46
   }
  ],
- "valeur": 92.42,
+ "valeur": 92.46,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T01:05+00:00",
+ "mis_a_jour": "2026-12-03T01:10+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro / Livre",
  "regle": "Euro / Livre seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

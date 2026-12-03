@@ -342,21 +342,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T20:15+00:00",
-   "marche": "GAZ",
-   "nom": "Gaz naturel",
-   "prix": 3.529,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T20:20+00:00",
    "marche": "GAZ",
    "nom": "Gaz naturel",
@@ -1270,6 +1255,21 @@
    "marche": "GAZ",
    "nom": "Gaz naturel",
    "prix": 3.527,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T01:10+00:00",
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "prix": 3.525,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -6225,15 +6225,19 @@
   {
    "quand": "2026-12-03T01:05+00:00",
    "valeur": 91.04
+  },
+  {
+   "quand": "2026-12-03T01:10+00:00",
+   "valeur": 90.88
   }
  ],
- "valeur": 91.04,
+ "valeur": 90.88,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T01:05+00:00",
+ "mis_a_jour": "2026-12-03T01:10+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Gaz naturel (risque fort)",
  "regle": "Gaz naturel seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"

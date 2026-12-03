@@ -200,22 +200,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T20:15+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3690.1,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h.",
-    "Déjà 4 trade(s) ouvert(s) sur ce compte."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T20:20+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1151,6 +1135,22 @@
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h.",
+    "Déjà 4 trade(s) ouvert(s) sur ce compte."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T01:10+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3667.9,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -7264,16 +7264,20 @@
   {
    "quand": "2026-12-03T01:05+00:00",
    "valeur": 145.94
+  },
+  {
+   "quand": "2026-12-03T01:10+00:00",
+   "valeur": 146.58
   }
  ],
  "risque_trade": 10.0,
- "valeur": 145.94,
+ "valeur": 146.58,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T01:05+00:00",
+ "mis_a_jour": "2026-12-03T01:10+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Tendance 4 h, stop serré (risque max)",
  "regle": "Or seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
