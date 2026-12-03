@@ -30,6 +30,21 @@
    "ouvert_le": "2026-12-02T13:00+00:00",
    "t_entree": 1796215798,
    "t_reel": 1796216402
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3699.1,
+   "stop": 3673.1,
+   "objectif": 3751.0,
+   "unites": 0.41,
+   "risque": 9.83,
+   "marge": 70.01,
+   "reel": true,
+   "ouvert_le": "2026-12-03T03:00+00:00",
+   "t_entree": 1796266199,
+   "t_reel": 1796266802
   }
  ],
  "historique": [
@@ -409,21 +424,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T22:05+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3686.7,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T22:10+00:00",
    "marche": "OR",
@@ -1307,6 +1307,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T03:00+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3698.6,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7506,16 +7519,20 @@
   {
    "quand": "2026-12-03T02:55+00:00",
    "valeur": 139.18
+  },
+  {
+   "quand": "2026-12-03T03:00+00:00",
+   "valeur": 143.52
   }
  ],
  "risque_trade": 10.0,
- "valeur": 139.18,
+ "valeur": 143.52,
  "news": "",
  "methode": "c:donch10-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T02:55+00:00",
+ "mis_a_jour": "2026-12-03T03:00+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Cassure 10 bougies 1 h (risque max)",
  "regle": "Or seulement. Le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
