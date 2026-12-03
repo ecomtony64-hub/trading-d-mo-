@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 85.99,
- "positions": [
-  {
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "sens": "ACHAT",
-   "entree": 92.45,
-   "stop": 90.96,
-   "objectif": 95.43,
-   "unites": 4,
-   "risque": 5.51,
-   "marge": 34.09,
-   "reel": true,
-   "ouvert_le": "2026-12-02T17:55+00:00",
-   "t_entree": 1796233384,
-   "t_reel": 1796234112
-  }
- ],
+ "capital": 80.23,
+ "positions": [],
  "historique": [
   {
    "marche": "BRENT",
@@ -397,24 +381,29 @@
    "ferme_le": "2026-12-03T09:55+00:00",
    "frais_nuit": 0.2,
    "resultat": -5.79
+  },
+  {
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "sens": "ACHAT",
+   "entree": 92.45,
+   "stop": 90.96,
+   "objectif": 95.43,
+   "unites": 4,
+   "risque": 5.51,
+   "marge": 34.09,
+   "reel": true,
+   "ouvert_le": "2026-12-02T17:55+00:00",
+   "t_entree": 1796233384,
+   "t_reel": 1796234112,
+   "sortie": 90.945,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T10:40+00:00",
+   "frais_nuit": 0.2,
+   "resultat": -5.76
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T06:00+00:00",
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "prix": 91.85,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T06:05+00:00",
    "marche": "BRENT",
@@ -1290,6 +1279,21 @@
    "marche": "BRENT",
    "nom": "Pétrole Brent",
    "prix": 90.98,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T10:55+00:00",
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "prix": 91.06,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -6721,15 +6725,19 @@
   {
    "quand": "2026-12-03T10:50+00:00",
    "valeur": 80.36
+  },
+  {
+   "quand": "2026-12-03T10:55+00:00",
+   "valeur": 80.23
   }
  ],
- "valeur": 80.36,
+ "valeur": 80.23,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T10:50+00:00",
+ "mis_a_jour": "2026-12-03T10:55+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Pétrole Brent (risque fort)",
  "regle": "Pétrole Brent seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"

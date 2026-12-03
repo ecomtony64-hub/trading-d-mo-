@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 71.68,
+ "capital": 67.53,
  "positions": [
-  {
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "sens": "ACHAT",
-   "entree": 86.49,
-   "stop": 85.45,
-   "objectif": 88.57,
-   "unites": 4,
-   "risque": 3.84,
-   "marge": 31.86,
-   "reel": true,
-   "ouvert_le": "2026-12-01T15:10+00:00",
-   "t_entree": 1796137208,
-   "t_reel": 1796137821
-  },
   {
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
@@ -232,24 +217,29 @@
    "ferme_le": "2026-12-01T12:05+00:00",
    "frais_nuit": 0.0,
    "resultat": -2.91
+  },
+  {
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "sens": "ACHAT",
+   "entree": 86.49,
+   "stop": 85.45,
+   "objectif": 88.57,
+   "unites": 4,
+   "risque": 3.84,
+   "marge": 31.86,
+   "reel": true,
+   "ouvert_le": "2026-12-01T15:10+00:00",
+   "t_entree": 1796137208,
+   "t_reel": 1796137821,
+   "sortie": 85.435,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T10:40+00:00",
+   "frais_nuit": 0.25,
+   "resultat": -4.15
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T06:00+00:00",
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "prix": 86.45,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T06:05+00:00",
    "marche": "PETROLE",
@@ -1125,6 +1115,21 @@
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
    "prix": 85.54,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T10:55+00:00",
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "prix": 85.61,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -6556,15 +6561,19 @@
   {
    "quand": "2026-12-03T10:50+00:00",
    "valeur": 64.42
+  },
+  {
+   "quand": "2026-12-03T10:55+00:00",
+   "valeur": 64.29
   }
  ],
- "valeur": 64.42,
+ "valeur": 64.29,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T10:50+00:00",
+ "mis_a_jour": "2026-12-03T10:55+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Pétrole WTI",
  "regle": "Pétrole WTI seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

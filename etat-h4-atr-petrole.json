@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 106.0,
+ "capital": 99.78,
  "positions": [
-  {
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "sens": "ACHAT",
-   "entree": 87.16,
-   "stop": 85.49,
-   "objectif": 90.48,
-   "unites": 4,
-   "risque": 6.13,
-   "marge": 32.13,
-   "reel": true,
-   "ouvert_le": "2026-12-03T00:10+00:00",
-   "t_entree": 1796256007,
-   "t_reel": 1796256617
-  },
   {
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
@@ -148,24 +133,29 @@
    "ferme_le": "2026-12-01T14:55+00:00",
    "frais_nuit": 0.06,
    "resultat": 12.43
+  },
+  {
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "sens": "ACHAT",
+   "entree": 87.16,
+   "stop": 85.49,
+   "objectif": 90.48,
+   "unites": 4,
+   "risque": 6.13,
+   "marge": 32.13,
+   "reel": true,
+   "ouvert_le": "2026-12-03T00:10+00:00",
+   "t_entree": 1796256007,
+   "t_reel": 1796256617,
+   "sortie": 85.475,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T10:40+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -6.22
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T06:00+00:00",
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "prix": 86.45,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T06:05+00:00",
    "marche": "PETROLE",
@@ -1039,6 +1029,21 @@
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
    "prix": 85.54,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T10:55+00:00",
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "prix": 85.61,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -6470,15 +6475,19 @@
   {
    "quand": "2026-12-03T10:50+00:00",
    "valeur": 90.01
+  },
+  {
+   "quand": "2026-12-03T10:55+00:00",
+   "valeur": 90.29
   }
  ],
- "valeur": 90.01,
+ "valeur": 90.29,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T10:50+00:00",
+ "mis_a_jour": "2026-12-03T10:55+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Pétrole WTI",
  "regle": "Pétrole WTI seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
