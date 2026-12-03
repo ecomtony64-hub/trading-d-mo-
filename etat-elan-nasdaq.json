@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-02T21:50+00:00",
-   "marche": "NASDAQ",
-   "nom": "Nasdaq 100 (États-Unis)",
-   "prix": 27367.6,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Stop trop loin : ce trade risquerait 16.4 € (plus de 15 % du compte)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T21:55+00:00",
    "marche": "NASDAQ",
    "nom": "Nasdaq 100 (États-Unis)",
@@ -886,6 +871,21 @@
    "sens": null,
    "raisons": [
     "Stop trop loin : ce trade risquerait 16.41 € (plus de 15 % du compte)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
+   "marche": "NASDAQ",
+   "nom": "Nasdaq 100 (États-Unis)",
+   "prix": 27367.6,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Stop trop loin : ce trade risquerait 16.42 € (plus de 15 % du compte)."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   },
@@ -5924,6 +5924,10 @@
   },
   {
    "quand": "2026-12-03T02:40+00:00",
+   "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
    "valeur": 100.0
   },
   {

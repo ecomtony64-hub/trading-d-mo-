@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-02T21:50+00:00",
-   "marche": "DAX",
-   "nom": "DAX (Allemagne)",
-   "prix": 25801.2,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T21:55+00:00",
    "marche": "DAX",
    "nom": "DAX (Allemagne)",
@@ -876,6 +861,21 @@
   },
   {
    "quand": "2026-12-03T02:40+00:00",
+   "marche": "DAX",
+   "nom": "DAX (Allemagne)",
+   "prix": 25801.2,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
    "marche": "DAX",
    "nom": "DAX (Allemagne)",
    "prix": 25801.2,
@@ -5924,6 +5924,10 @@
   },
   {
    "quand": "2026-12-03T02:40+00:00",
+   "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
    "valeur": 100.0
   },
   {

@@ -142,21 +142,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T21:50+00:00",
-   "marche": "GBPJPY",
-   "nom": "Livre / Yen",
-   "prix": 209.255,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T21:55+00:00",
    "marche": "GBPJPY",
    "nom": "Livre / Yen",
@@ -1031,6 +1016,21 @@
    "marche": "GBPJPY",
    "nom": "Livre / Yen",
    "prix": 208.823,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 59.97 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "prix": 208.809,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -6066,9 +6066,13 @@
   {
    "quand": "2026-12-03T02:45+00:00",
    "valeur": 73.47
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
+   "valeur": 73.39
   }
  ],
- "valeur": 73.47,
+ "valeur": 73.39,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

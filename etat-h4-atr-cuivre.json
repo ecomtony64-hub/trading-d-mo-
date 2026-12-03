@@ -56,21 +56,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T21:50+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.6595,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Trop de risque en jeu : 18.52 € avec ce trade (maximum 20 % du compte au total)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T21:55+00:00",
    "marche": "CUIVRE",
    "nom": "Cuivre",
@@ -945,6 +930,21 @@
    "marche": "CUIVRE",
    "nom": "Cuivre",
    "prix": 5.6945,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Trop de risque en jeu : 19.02 € avec ce trade (maximum 20 % du compte au total)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.693,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -5980,9 +5980,13 @@
   {
    "quand": "2026-12-03T02:45+00:00",
    "valeur": 81.08
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
+   "valeur": 81.24
   }
  ],
- "valeur": 81.08,
+ "valeur": 81.24,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

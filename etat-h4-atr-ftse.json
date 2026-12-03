@@ -61,21 +61,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T21:50+00:00",
-   "marche": "FTSE",
-   "nom": "FTSE 100 (Londres)",
-   "prix": 10924.1,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Trop de risque en jeu : 20.14 € avec ce trade (maximum 20 % du compte au total)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T21:55+00:00",
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
@@ -942,6 +927,21 @@
    "sens": null,
    "raisons": [
     "Trop de risque en jeu : 20.14 € avec ce trade (maximum 20 % du compte au total)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "prix": 10924.1,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Trop de risque en jeu : 20.13 € avec ce trade (maximum 20 % du compte au total)."
    ],
    "alerte": null
   },
@@ -5981,6 +5981,10 @@
   {
    "quand": "2026-12-03T02:40+00:00",
    "valeur": 92.06
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
+   "valeur": 92.05
   },
   {
    "quand": "2026-12-03T02:45+00:00",

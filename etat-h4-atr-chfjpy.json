@@ -81,21 +81,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T21:50+00:00",
-   "marche": "CHFJPY",
-   "nom": "Franc suisse / Yen",
-   "prix": 189.325,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T21:55+00:00",
    "marche": "CHFJPY",
    "nom": "Franc suisse / Yen",
@@ -970,6 +955,21 @@
    "marche": "CHFJPY",
    "nom": "Franc suisse / Yen",
    "prix": 188.977,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "prix": 188.957,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -6005,9 +6005,13 @@
   {
    "quand": "2026-12-03T02:45+00:00",
    "valeur": 101.05
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
+   "valeur": 101.16
   }
  ],
- "valeur": 101.05,
+ "valeur": 101.16,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

@@ -574,19 +574,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T21:50+00:00",
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "prix": 0.9326,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "TRADE",
-   "sens": "VENTE",
-   "raisons": [],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T21:55+00:00",
    "marche": "XRP",
    "nom": "XRP (Ripple)",
@@ -1468,6 +1455,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 30.02 € de garantie pour cette position."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "prix": 0.9287,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 30.01 € de garantie pour cette position."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
@@ -6492,9 +6494,13 @@
   {
    "quand": "2026-12-03T02:45+00:00",
    "valeur": 88.75
+  },
+  {
+   "quand": "2026-12-03T02:45+00:00",
+   "valeur": 88.79
   }
  ],
- "valeur": 88.75,
+ "valeur": 88.79,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
