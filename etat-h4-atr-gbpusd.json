@@ -75,21 +75,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T11:50+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.29847,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T11:55+00:00",
    "marche": "GBPUSD",
    "nom": "Livre / Dollar",
@@ -971,6 +956,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 39.96 € de garantie pour cette position."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T16:45+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.2966,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 39.95 € de garantie pour cette position."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
@@ -6679,15 +6679,19 @@
   {
    "quand": "2026-12-03T16:40+00:00",
    "valeur": 100.8
+  },
+  {
+   "quand": "2026-12-03T16:45+00:00",
+   "valeur": 101.17
   }
  ],
- "valeur": 100.8,
+ "valeur": 101.17,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T16:40+00:00",
+ "mis_a_jour": "2026-12-03T16:45+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Livre / Dollar",
  "regle": "Livre / Dollar seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
