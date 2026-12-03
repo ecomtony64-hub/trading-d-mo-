@@ -129,21 +129,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T03:30+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66269,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T03:35+00:00",
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
@@ -1018,6 +1003,21 @@
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
    "prix": 0.66278,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T08:25+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.66287,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -6329,9 +6329,13 @@
   {
    "quand": "2026-12-03T08:25+00:00",
    "valeur": 101.92
+  },
+  {
+   "quand": "2026-12-03T08:25+00:00",
+   "valeur": 102.0
   }
  ],
- "valeur": 101.92,
+ "valeur": 102.0,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

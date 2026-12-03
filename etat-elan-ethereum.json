@@ -501,21 +501,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T03:30+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1660.3,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 30.68 € de garantie pour cette position."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T03:35+00:00",
    "marche": "ETHEREUM",
    "nom": "Ethereum",
@@ -1384,6 +1369,21 @@
    "marche": "ETHEREUM",
    "nom": "Ethereum",
    "prix": 1578.9,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T08:25+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1576.6,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -6695,9 +6695,13 @@
   {
    "quand": "2026-12-03T08:25+00:00",
    "valeur": 92.35
+  },
+  {
+   "quand": "2026-12-03T08:25+00:00",
+   "valeur": 92.44
   }
  ],
- "valeur": 92.35,
+ "valeur": 92.44,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

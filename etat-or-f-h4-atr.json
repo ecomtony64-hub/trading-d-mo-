@@ -185,21 +185,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T03:30+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3685.1,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T03:35+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1081,6 +1066,21 @@
    "sens": null,
    "raisons": [
     "Trop de risque en jeu : 24.29 € avec ce trade (maximum 20 % du compte au total)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T08:25+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3683.7,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Trop de risque en jeu : 24.32 € avec ce trade (maximum 20 % du compte au total)."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
@@ -7545,10 +7545,14 @@
   {
    "quand": "2026-12-03T08:25+00:00",
    "valeur": 112.62
+  },
+  {
+   "quand": "2026-12-03T08:25+00:00",
+   "valeur": 112.5
   }
  ],
  "risque_trade": 5.0,
- "valeur": 112.62,
+ "valeur": 112.5,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

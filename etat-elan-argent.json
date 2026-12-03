@@ -246,21 +246,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T03:30+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 45.73,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte en pause : il a perdu la moitié de sa mise de départ."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T03:35+00:00",
    "marche": "ARGENT",
    "nom": "Argent (métal)",
@@ -1135,6 +1120,21 @@
    "marche": "ARGENT",
    "nom": "Argent (métal)",
    "prix": 45.88,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte en pause : il a perdu la moitié de sa mise de départ."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T08:25+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 45.825,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -6437,6 +6437,10 @@
   },
   {
    "quand": "2026-12-03T08:20+00:00",
+   "valeur": 49.61
+  },
+  {
+   "quand": "2026-12-03T08:25+00:00",
    "valeur": 49.61
   },
   {
