@@ -31,6 +31,21 @@
    "ouvert_le": "2026-12-03T11:15+00:00",
    "t_entree": 1796295898,
    "t_reel": 1796296502
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3755.4,
+   "stop": 3696.2,
+   "objectif": 3874.0,
+   "unites": 0.18,
+   "risque": 9.85,
+   "marge": 31.2,
+   "reel": true,
+   "ouvert_le": "2026-12-03T12:20+00:00",
+   "t_entree": 1796299798,
+   "t_reel": 1796300402
   }
  ],
  "historique": [
@@ -249,22 +264,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T07:25+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3694.0,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h.",
-    "Déjà 4 trade(s) ouvert(s) sur ce compte."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T07:30+00:00",
    "marche": "OR",
@@ -1153,6 +1152,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 1 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T12:20+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3755.0,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7804,16 +7816,20 @@
   {
    "quand": "2026-12-03T12:15+00:00",
    "valeur": 110.36
+  },
+  {
+   "quand": "2026-12-03T12:20+00:00",
+   "valeur": 108.83
   }
  ],
  "risque_trade": 10.0,
- "valeur": 110.36,
+ "valeur": 108.83,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T12:15+00:00",
+ "mis_a_jour": "2026-12-03T12:20+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Tendance 4 h, stop serré (risque max)",
  "regle": "Or seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"

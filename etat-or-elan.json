@@ -31,6 +31,21 @@
    "ouvert_le": "2026-12-03T11:15+00:00",
    "t_entree": 1796295898,
    "t_reel": 1796296502
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3755.4,
+   "stop": 3718.4,
+   "objectif": 3829.6,
+   "unites": 0.05,
+   "risque": 1.71,
+   "marge": 8.67,
+   "reel": true,
+   "ouvert_le": "2026-12-03T12:20+00:00",
+   "t_entree": 1796299798,
+   "t_reel": 1796300402
   }
  ],
  "historique": [
@@ -868,21 +883,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T07:25+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3694.0,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Déjà 4 trade(s) ouvert(s) sur ce compte."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T07:30+00:00",
    "marche": "OR",
@@ -1760,6 +1760,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 1 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T12:20+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3755.0,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -8411,16 +8424,20 @@
   {
    "quand": "2026-12-03T12:15+00:00",
    "valeur": 90.95
+  },
+  {
+   "quand": "2026-12-03T12:20+00:00",
+   "valeur": 90.52
   }
  ],
  "risque_trade": 2.0,
- "valeur": 90.95,
+ "valeur": 90.52,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T12:15+00:00",
+ "mis_a_jour": "2026-12-03T12:20+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Élan 24 h (risque fort) (normal)",
  "regle": "Or seulement. Le prix a bougé de plus de 0,3 % en 24 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 2 % du compte par trade ; 4 trades ouverts au plus"
