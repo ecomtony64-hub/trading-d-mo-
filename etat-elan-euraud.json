@@ -162,21 +162,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T11:10+00:00",
-   "marche": "EURAUD",
-   "nom": "Euro / Dollar australien",
-   "prix": 1.63305,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 50.0 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-03T11:15+00:00",
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
@@ -1054,6 +1039,21 @@
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T16:05+00:00",
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "prix": 1.63402,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -6734,15 +6734,19 @@
   {
    "quand": "2026-12-03T16:00+00:00",
    "valeur": 91.78
+  },
+  {
+   "quand": "2026-12-03T16:05+00:00",
+   "valeur": 92.2
   }
  ],
- "valeur": 91.78,
+ "valeur": 92.2,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T16:00+00:00",
+ "mis_a_jour": "2026-12-03T16:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Euro / Dollar australien (risque fort)",
  "regle": "Euro / Dollar australien seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
