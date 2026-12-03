@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 88.26,
- "positions": [
-  {
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "sens": "ACHAT",
-   "entree": 0.9284,
-   "stop": 0.9072,
-   "objectif": 0.9707,
-   "unites": 70,
-   "risque": 1.36,
-   "marge": 29.75,
-   "reel": true,
-   "ouvert_le": "2026-11-30T18:05+00:00",
-   "t_entree": 1796061945,
-   "t_reel": 1796061954
-  }
- ],
+ "capital": 86.69,
+ "positions": [],
  "historique": [
   {
    "marche": "XRP",
@@ -157,24 +141,29 @@
    "ferme_le": "2026-12-03T05:00+00:00",
    "frais_nuit": 0.07,
    "resultat": -1.61
+  },
+  {
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "sens": "ACHAT",
+   "entree": 0.9284,
+   "stop": 0.9072,
+   "objectif": 0.9707,
+   "unites": 70,
+   "risque": 1.36,
+   "marge": 29.75,
+   "reel": true,
+   "ouvert_le": "2026-11-30T18:05+00:00",
+   "t_entree": 1796061945,
+   "t_reel": 1796061954,
+   "sortie": 0.9057000000000001,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T05:25+00:00",
+   "frais_nuit": 0.11,
+   "resultat": -1.57
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T00:35+00:00",
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "prix": 0.9298,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T00:40+00:00",
    "marche": "XRP",
@@ -1050,6 +1039,21 @@
    "marche": "XRP",
    "nom": "XRP (Ripple)",
    "prix": 0.9108,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T05:30+00:00",
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "prix": 0.9043,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -6217,15 +6221,19 @@
   {
    "quand": "2026-12-03T05:25+00:00",
    "valeur": 87.02
+  },
+  {
+   "quand": "2026-12-03T05:30+00:00",
+   "valeur": 86.69
   }
  ],
- "valeur": 87.02,
+ "valeur": 86.69,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T05:25+00:00",
+ "mis_a_jour": "2026-12-03T05:30+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · XRP (Ripple)",
  "regle": "XRP (Ripple) seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
