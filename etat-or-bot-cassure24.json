@@ -86,21 +86,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T01:05+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3669.2,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure du plus haut ou du plus bas des 24 dernières heures (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-03T01:10+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -982,6 +967,21 @@
    "sens": null,
    "raisons": [
     "Dernière bougie trop ancienne (marché fermé ?)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T06:00+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3681.2,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure du plus haut ou du plus bas des 24 dernières heures (attendu)."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
@@ -4454,6 +4454,10 @@
   {
    "quand": "2026-12-03T05:55+00:00",
    "valeur": 72.35
+  },
+  {
+   "quand": "2026-12-03T06:00+00:00",
+   "valeur": 72.35
   }
  ],
  "mois": "2026-12",
@@ -4463,7 +4467,7 @@
  "ratio": 4.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T05:55+00:00",
+ "mis_a_jour": "2026-12-03T06:00+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Bot Cassure 24 h 1/4 (podium gain)",
  "regle": "Or seulement. Suit le prix s'il dépasse le plus haut ou le plus bas des 24 dernières heures ; stop 1 fois l'agitation, objectif 4 fois ; risque 7 € max par trade, perte max 90 € par mois (on garde toujours 10 €), 100 € remis chaque mois ; 1 trade à la fois",
