@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-03T17:15+00:00",
    "t_entree": 1796318106,
    "t_reel": 1796318132
+  },
+  {
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "sens": "ACHAT",
+   "entree": 1.42732,
+   "stop": 1.4247,
+   "objectif": 1.43256,
+   "unites": 1000,
+   "risque": 1.7,
+   "marge": 30.82,
+   "reel": true,
+   "ouvert_le": "2026-12-03T21:15+00:00",
+   "t_entree": 1796332506,
+   "t_reel": 1796332533
   }
  ],
  "historique": [
@@ -320,21 +335,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T16:20+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.42637,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T16:25+00:00",
    "marche": "USDCAD",
@@ -1233,6 +1233,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T21:15+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.42667,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7160,15 +7173,19 @@
   {
    "quand": "2026-12-03T21:10+00:00",
    "valeur": 92.62
+  },
+  {
+   "quand": "2026-12-03T21:15+00:00",
+   "valeur": 92.0
   }
  ],
- "valeur": 92.62,
+ "valeur": 92.0,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T21:10+00:00",
+ "mis_a_jour": "2026-12-03T21:15+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar / Dollar canadien",
  "regle": "Dollar / Dollar canadien seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
