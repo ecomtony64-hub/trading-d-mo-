@@ -204,21 +204,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T20:20+00:00",
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "prix": 0.54309,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T20:25+00:00",
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
@@ -1093,6 +1078,21 @@
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
    "prix": 0.54198,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T01:15+00:00",
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "prix": 0.5418,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -6052,6 +6052,10 @@
   {
    "quand": "2026-12-03T01:10+00:00",
    "valeur": 90.84
+  },
+  {
+   "quand": "2026-12-03T01:15+00:00",
+   "valeur": 90.84
   }
  ],
  "valeur": 90.84,
@@ -6060,7 +6064,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T01:10+00:00",
+ "mis_a_jour": "2026-12-03T01:15+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar néo-zélandais / Dollar (risque fort)",
  "regle": "Dollar néo-zélandais / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
