@@ -31,6 +31,21 @@
    "ouvert_le": "2026-12-02T16:45+00:00",
    "t_entree": 1796229000,
    "t_reel": 1796229910
+  },
+  {
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "sens": "ACHAT",
+   "entree": 6228.6,
+   "stop": 6202.6,
+   "objectif": 6280.7,
+   "unites": 0.1,
+   "risque": 2.6,
+   "marge": 31.13,
+   "reel": true,
+   "ouvert_le": "2026-12-03T08:20+00:00",
+   "t_entree": 1796285100,
+   "t_reel": 1796286009
   }
  ],
  "historique": [
@@ -154,21 +169,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T03:20+00:00",
-   "marche": "EUROSTOXX",
-   "nom": "Euro Stoxx 50 (Europe)",
-   "prix": 6210.6,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T03:25+00:00",
    "marche": "EUROSTOXX",
@@ -1052,6 +1052,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T08:20+00:00",
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "prix": 6226.1,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -6343,15 +6356,19 @@
   {
    "quand": "2026-12-03T08:15+00:00",
    "valeur": 105.44
+  },
+  {
+   "quand": "2026-12-03T08:20+00:00",
+   "valeur": 108.3
   }
  ],
- "valeur": 105.44,
+ "valeur": 108.3,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T08:15+00:00",
+ "mis_a_jour": "2026-12-03T08:20+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Euro Stoxx 50 (Europe) (risque fort)",
  "regle": "Euro Stoxx 50 (Europe) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
