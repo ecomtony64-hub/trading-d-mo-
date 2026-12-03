@@ -261,21 +261,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T19:50+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.95909,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 60.04 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T19:55+00:00",
    "marche": "GBPAUD",
    "nom": "Livre / Dollar australien",
@@ -1150,6 +1135,21 @@
    "marche": "GBPAUD",
    "nom": "Livre / Dollar australien",
    "prix": 1.96122,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 60.02 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T00:45+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.96134,
    "jour": "HAUSSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -6085,15 +6085,19 @@
   {
    "quand": "2026-12-03T00:40+00:00",
    "valeur": 87.78
+  },
+  {
+   "quand": "2026-12-03T00:45+00:00",
+   "valeur": 87.71
   }
  ],
- "valeur": 87.78,
+ "valeur": 87.71,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T00:40+00:00",
+ "mis_a_jour": "2026-12-03T00:45+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Livre / Dollar australien",
  "regle": "Livre / Dollar australien seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
