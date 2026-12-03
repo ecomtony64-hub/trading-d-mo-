@@ -229,21 +229,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T19:45+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 160.815,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 30.76 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T19:50+00:00",
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
@@ -1116,6 +1101,21 @@
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
    "prix": 160.74,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T00:40+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 160.688,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "HAUSSIER",
@@ -6047,15 +6047,19 @@
   {
    "quand": "2026-12-03T00:35+00:00",
    "valeur": 96.57
+  },
+  {
+   "quand": "2026-12-03T00:40+00:00",
+   "valeur": 95.68
   }
  ],
- "valeur": 96.57,
+ "valeur": 95.68,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T00:35+00:00",
+ "mis_a_jour": "2026-12-03T00:40+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Dollar / Yen",
  "regle": "Dollar / Yen seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
