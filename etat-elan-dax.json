@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-03T04:20+00:00",
-   "marche": "DAX",
-   "nom": "DAX (Allemagne)",
-   "prix": 25801.2,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 129.01 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-03T04:25+00:00",
    "marche": "DAX",
    "nom": "DAX (Allemagne)",
@@ -901,6 +886,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 129.39 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T09:15+00:00",
+   "marche": "DAX",
+   "nom": "DAX (Allemagne)",
+   "prix": 25851.0,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 129.25 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -6245,6 +6245,10 @@
   {
    "quand": "2026-12-03T09:10+00:00",
    "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-03T09:15+00:00",
+   "valeur": 100.0
   }
  ],
  "valeur": 100.0,
@@ -6253,7 +6257,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T09:10+00:00",
+ "mis_a_jour": "2026-12-03T09:15+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · DAX (Allemagne) (risque fort)",
  "regle": "DAX (Allemagne) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
