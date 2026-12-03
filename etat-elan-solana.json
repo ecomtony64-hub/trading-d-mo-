@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-02T21:45+00:00",
    "t_entree": 1796247913,
    "t_reel": 1796247915
+  },
+  {
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "sens": "VENTE",
+   "entree": 71.2,
+   "stop": 72.13,
+   "objectif": 69.35,
+   "unites": 0.9,
+   "risque": 0.77,
+   "marge": 29.62,
+   "reel": true,
+   "ouvert_le": "2026-12-03T01:50+00:00",
+   "t_entree": 1796262608,
+   "t_reel": 1796262613
   }
  ],
  "historique": [
@@ -480,21 +495,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T20:55+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 72.56,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 30.11 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T21:00+00:00",
    "marche": "SOLANA",
@@ -1376,6 +1376,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T01:50+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 71.28,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -6355,15 +6368,19 @@
   {
    "quand": "2026-12-03T01:45+00:00",
    "valeur": 87.17
+  },
+  {
+   "quand": "2026-12-03T01:50+00:00",
+   "valeur": 86.94
   }
  ],
- "valeur": 87.17,
+ "valeur": 86.94,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T01:45+00:00",
+ "mis_a_jour": "2026-12-03T01:50+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Solana (risque fort)",
  "regle": "Solana seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
