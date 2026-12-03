@@ -205,21 +205,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T18:40+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.85216,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T18:45+00:00",
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
@@ -1094,6 +1079,21 @@
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
    "prix": 0.85236,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T23:35+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.85242,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -7141,6 +7141,10 @@
   {
    "quand": "2026-12-03T23:30+00:00",
    "valeur": 103.3
+  },
+  {
+   "quand": "2026-12-03T23:35+00:00",
+   "valeur": 103.3
   }
  ],
  "valeur": 103.3,
@@ -7149,7 +7153,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T23:30+00:00",
+ "mis_a_jour": "2026-12-03T23:35+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Dollar / Franc suisse",
  "regle": "Dollar / Franc suisse seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
