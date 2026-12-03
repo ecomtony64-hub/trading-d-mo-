@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 102.31,
+ "capital": 104.36,
  "positions": [
   {
    "marche": "XRP",
    "nom": "XRP (Ripple)",
    "sens": "VENTE",
-   "entree": 0.8899,
-   "stop": 0.9057,
-   "objectif": 0.8581,
-   "unites": 70,
-   "risque": 1.03,
-   "marge": 28.76,
+   "entree": 0.8528,
+   "stop": 0.8702,
+   "objectif": 0.8179,
+   "unites": 80,
+   "risque": 1.29,
+   "marge": 31.51,
    "reel": true,
-   "ouvert_le": "2026-12-03T10:10+00:00",
-   "t_entree": 1796292607,
-   "t_reel": 1796292620
+   "ouvert_le": "2026-12-03T12:10+00:00",
+   "t_entree": 1796299807,
+   "t_reel": 1796299821
   }
  ],
  "historique": [
@@ -218,25 +218,29 @@
    "ferme_le": "2026-12-03T10:05+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.12
+  },
+  {
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "sens": "VENTE",
+   "entree": 0.8899,
+   "stop": 0.9057,
+   "objectif": 0.8581,
+   "unites": 70,
+   "risque": 1.03,
+   "marge": 28.76,
+   "reel": true,
+   "ouvert_le": "2026-12-03T10:10+00:00",
+   "t_entree": 1796292607,
+   "t_reel": 1796292620,
+   "sortie": 0.8581,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-03T12:05+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 2.05
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T07:15+00:00",
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "prix": 0.8988,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T07:20+00:00",
    "marche": "XRP",
@@ -1157,6 +1161,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T12:10+00:00",
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "prix": 0.8535,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -6640,15 +6657,19 @@
   {
    "quand": "2026-12-03T12:05+00:00",
    "valeur": 103.5
+  },
+  {
+   "quand": "2026-12-03T12:10+00:00",
+   "valeur": 104.09
   }
  ],
- "valeur": 103.5,
+ "valeur": 104.09,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T12:05+00:00",
+ "mis_a_jour": "2026-12-03T12:10+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · XRP (Ripple)",
  "regle": "XRP (Ripple) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
