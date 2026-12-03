@@ -102,21 +102,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T06:20+00:00",
-   "marche": "GAZ",
-   "nom": "Gaz naturel",
-   "prix": 3.505,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Trop de risque en jeu : 14.62 € avec ce trade (maximum 20 % du compte au total)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T06:25+00:00",
    "marche": "GAZ",
    "nom": "Gaz naturel",
@@ -991,6 +976,21 @@
    "marche": "GAZ",
    "nom": "Gaz naturel",
    "prix": 3.511,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Trop de risque en jeu : 14.91 € avec ce trade (maximum 20 % du compte au total)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T11:15+00:00",
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "prix": 3.51,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -6438,15 +6438,19 @@
   {
    "quand": "2026-12-03T11:10+00:00",
    "valeur": 65.15
+  },
+  {
+   "quand": "2026-12-03T11:15+00:00",
+   "valeur": 65.06
   }
  ],
- "valeur": 65.15,
+ "valeur": 65.06,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T11:10+00:00",
+ "mis_a_jour": "2026-12-03T11:15+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Gaz naturel",
  "regle": "Gaz naturel seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
