@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 110.77,
- "positions": [
-  {
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "sens": "VENTE",
-   "entree": 90.73,
-   "stop": 91.45,
-   "objectif": 89.29,
-   "unites": 4,
-   "risque": 2.66,
-   "marge": 33.56,
-   "reel": true,
-   "ouvert_le": "2026-12-03T14:00+00:00",
-   "t_entree": 1796305809,
-   "t_reel": 1796306423
-  }
- ],
+ "capital": 108.05,
+ "positions": [],
  "historique": [
   {
    "marche": "BRENT",
@@ -238,25 +222,29 @@
    "ferme_le": "2026-12-03T14:50+00:00",
    "frais_nuit": 0.0,
    "resultat": 3.92
+  },
+  {
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "sens": "VENTE",
+   "entree": 90.73,
+   "stop": 91.45,
+   "objectif": 89.29,
+   "unites": 4,
+   "risque": 2.66,
+   "marge": 33.56,
+   "reel": true,
+   "ouvert_le": "2026-12-03T14:00+00:00",
+   "t_entree": 1796305809,
+   "t_reel": 1796306423,
+   "sortie": 91.465,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T16:50+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.72
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T12:05+00:00",
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "prix": 91.07,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T12:10+00:00",
    "marche": "BRENT",
@@ -1172,6 +1160,21 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T17:00+00:00",
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "prix": 91.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
@@ -6892,15 +6895,19 @@
   {
    "quand": "2026-12-03T16:55+00:00",
    "valeur": 108.77
+  },
+  {
+   "quand": "2026-12-03T17:00+00:00",
+   "valeur": 108.05
   }
  ],
- "valeur": 108.77,
+ "valeur": 108.05,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T16:55+00:00",
+ "mis_a_jour": "2026-12-03T17:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Pétrole Brent",
  "regle": "Pétrole Brent seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

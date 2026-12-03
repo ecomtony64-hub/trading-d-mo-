@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 83.95,
+ "capital": 81.34,
  "positions": [
   {
    "marche": "BRENT",
@@ -21,16 +21,16 @@
    "marche": "BRENT",
    "nom": "Pétrole Brent",
    "sens": "VENTE",
-   "entree": 90.66,
-   "stop": 91.35,
-   "objectif": 89.29,
+   "entree": 91.49,
+   "stop": 92.32,
+   "objectif": 89.85,
    "unites": 4,
-   "risque": 2.54,
-   "marge": 33.54,
+   "risque": 3.04,
+   "marge": 33.82,
    "reel": true,
-   "ouvert_le": "2026-12-03T14:15+00:00",
-   "t_entree": 1796306704,
-   "t_reel": 1796307332
+   "ouvert_le": "2026-12-03T17:00+00:00",
+   "t_entree": 1796316617,
+   "t_reel": 1796317235
   }
  ],
  "historique": [
@@ -372,24 +372,29 @@
    "ferme_le": "2026-12-02T16:25+00:00",
    "frais_nuit": 0.0,
    "resultat": -3.58
+  },
+  {
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "sens": "VENTE",
+   "entree": 90.66,
+   "stop": 91.35,
+   "objectif": 89.29,
+   "unites": 4,
+   "risque": 2.54,
+   "marge": 33.54,
+   "reel": true,
+   "ouvert_le": "2026-12-03T14:15+00:00",
+   "t_entree": 1796306704,
+   "t_reel": 1796307332,
+   "sortie": 91.365,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T16:45+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.61
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T12:05+00:00",
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "prix": 91.07,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T12:10+00:00",
    "marche": "BRENT",
@@ -1271,6 +1276,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T17:00+00:00",
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "prix": 91.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -6990,15 +7008,19 @@
   {
    "quand": "2026-12-03T16:55+00:00",
    "valeur": 80.88
+  },
+  {
+   "quand": "2026-12-03T17:00+00:00",
+   "valeur": 79.42
   }
  ],
- "valeur": 80.88,
+ "valeur": 79.42,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T16:55+00:00",
+ "mis_a_jour": "2026-12-03T17:00+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Pétrole Brent",
  "regle": "Pétrole Brent seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
