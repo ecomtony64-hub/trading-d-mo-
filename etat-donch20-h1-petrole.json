@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 99.72,
- "positions": [],
+ "positions": [
+  {
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "sens": "VENTE",
+   "entree": 86.04,
+   "stop": 86.66,
+   "objectif": 84.82,
+   "unites": 4,
+   "risque": 2.26,
+   "marge": 31.77,
+   "reel": true,
+   "ouvert_le": "2026-12-03T10:00+00:00",
+   "t_entree": 1796291408,
+   "t_reel": 1796292019
+  }
+ ],
  "historique": [
   {
    "marche": "PETROLE",
@@ -65,21 +81,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T05:05+00:00",
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "prix": 86.92,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T05:10+00:00",
    "marche": "PETROLE",
@@ -963,6 +964,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T10:00+00:00",
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "prix": 86.05,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -6342,15 +6356,19 @@
   {
    "quand": "2026-12-03T09:55+00:00",
    "valeur": 99.72
+  },
+  {
+   "quand": "2026-12-03T10:00+00:00",
+   "valeur": 99.57
   }
  ],
- "valeur": 99.72,
+ "valeur": 99.57,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T09:55+00:00",
+ "mis_a_jour": "2026-12-03T10:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Pétrole WTI",
  "regle": "Pétrole WTI seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

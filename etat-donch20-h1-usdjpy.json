@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 100.99,
- "positions": [],
+ "positions": [
+  {
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "sens": "VENTE",
+   "entree": 160.328,
+   "stop": 160.605,
+   "objectif": 159.774,
+   "unites": 1000,
+   "risque": 1.59,
+   "marge": 30.77,
+   "reel": true,
+   "ouvert_le": "2026-12-03T10:00+00:00",
+   "t_entree": 1796292002,
+   "t_reel": 1796292017
+  }
+ ],
  "historique": [
   {
    "marche": "USDJPY",
@@ -145,21 +161,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T05:05+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 160.868,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T05:10+00:00",
    "marche": "USDJPY",
@@ -1043,6 +1044,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T10:00+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 160.332,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -6422,15 +6436,19 @@
   {
    "quand": "2026-12-03T09:55+00:00",
    "valeur": 100.99
+  },
+  {
+   "quand": "2026-12-03T10:00+00:00",
+   "valeur": 100.88
   }
  ],
- "valeur": 100.99,
+ "valeur": 100.88,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T09:55+00:00",
+ "mis_a_jour": "2026-12-03T10:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Dollar / Yen",
  "regle": "Dollar / Yen seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
