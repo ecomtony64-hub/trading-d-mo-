@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 87.48,
- "positions": [],
+ "positions": [
+  {
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "sens": "VENTE",
+   "entree": 1635.9,
+   "stop": 1682.2,
+   "objectif": 1543.3,
+   "unites": 0.04,
+   "risque": 1.71,
+   "marge": 30.24,
+   "reel": true,
+   "ouvert_le": "2026-12-03T22:05+00:00",
+   "t_entree": 1796335519,
+   "t_reel": 1796335520
+  }
+ ],
  "historique": [
   {
    "marche": "ETHEREUM",
@@ -584,21 +600,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T17:10+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1607.4,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Stop trop loin du prix (plus de 3 %)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T17:15+00:00",
    "marche": "ETHEREUM",
@@ -1480,6 +1481,19 @@
    "raisons": [
     "Stop trop loin du prix (plus de 3 %)."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T22:05+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1636.6,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7447,15 +7461,19 @@
   {
    "quand": "2026-12-03T22:00+00:00",
    "valeur": 87.48
+  },
+  {
+   "quand": "2026-12-03T22:05+00:00",
+   "valeur": 87.34
   }
  ],
- "valeur": 87.48,
+ "valeur": 87.34,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T22:00+00:00",
+ "mis_a_jour": "2026-12-03T22:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Ethereum (risque fort)",
  "regle": "Ethereum seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"

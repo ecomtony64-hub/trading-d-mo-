@@ -1,36 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 93.31,
+ "capital": 87.83,
  "positions": [
   {
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
    "sens": "ACHAT",
-   "entree": 0.85218,
-   "stop": 0.84981,
-   "objectif": 0.85693,
+   "entree": 0.8516,
+   "stop": 0.8495,
+   "objectif": 0.85581,
    "unites": 1000,
-   "risque": 2.58,
-   "marge": 30.82,
+   "risque": 2.29,
+   "marge": 30.84,
    "reel": true,
-   "ouvert_le": "2026-12-03T16:30+00:00",
-   "t_entree": 1796315406,
-   "t_reel": 1796315407
-  },
-  {
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "sens": "ACHAT",
-   "entree": 0.85257,
-   "stop": 0.85018,
-   "objectif": 0.85735,
-   "unites": 1000,
-   "risque": 2.59,
-   "marge": 30.82,
-   "reel": true,
-   "ouvert_le": "2026-12-03T20:30+00:00",
-   "t_entree": 1796329806,
-   "t_reel": 1796329807
+   "ouvert_le": "2026-12-03T22:05+00:00",
+   "t_entree": 1796335505,
+   "t_reel": 1796335507
   }
  ],
  "historique": [
@@ -373,25 +358,49 @@
    "ferme_le": "2026-12-03T09:55+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.93
+  },
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.85218,
+   "stop": 0.84981,
+   "objectif": 0.85693,
+   "unites": 1000,
+   "risque": 2.58,
+   "marge": 30.82,
+   "reel": true,
+   "ouvert_le": "2026-12-03T16:30+00:00",
+   "t_entree": 1796315406,
+   "t_reel": 1796315407,
+   "sortie": 0.84971,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T22:00+00:00",
+   "frais_nuit": 0.05,
+   "resultat": -2.73
+  },
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.85257,
+   "stop": 0.85018,
+   "objectif": 0.85735,
+   "unites": 1000,
+   "risque": 2.59,
+   "marge": 30.82,
+   "reel": true,
+   "ouvert_le": "2026-12-03T20:30+00:00",
+   "t_entree": 1796329806,
+   "t_reel": 1796329807,
+   "sortie": 0.8500800000000001,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T22:00+00:00",
+   "frais_nuit": 0.05,
+   "resultat": -2.75
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T17:10+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.85207,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T17:15+00:00",
    "marche": "USDCHF",
@@ -1291,6 +1300,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T22:05+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.85095,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7258,15 +7280,19 @@
   {
    "quand": "2026-12-03T22:00+00:00",
    "valeur": 92.71
+  },
+  {
+   "quand": "2026-12-03T22:05+00:00",
+   "valeur": 87.12
   }
  ],
- "valeur": 92.71,
+ "valeur": 87.12,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T22:00+00:00",
+ "mis_a_jour": "2026-12-03T22:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar / Franc suisse (risque fort)",
  "regle": "Dollar / Franc suisse seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
