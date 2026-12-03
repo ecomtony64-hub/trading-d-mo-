@@ -341,19 +341,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-02T20:05+00:00",
-   "marche": "AUDJPY",
-   "nom": "Dollar australien / Yen",
-   "prix": 106.837,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "TRADE",
-   "sens": "ACHAT",
-   "raisons": [],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-02T20:10+00:00",
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
@@ -1242,6 +1229,21 @@
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
    "prix": 106.606,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T01:00+00:00",
+   "marche": "AUDJPY",
+   "nom": "Dollar australien / Yen",
+   "prix": 106.605,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -6189,15 +6191,19 @@
   {
    "quand": "2026-12-03T00:55+00:00",
    "valeur": 103.18
+  },
+  {
+   "quand": "2026-12-03T01:00+00:00",
+   "valeur": 103.17
   }
  ],
- "valeur": 103.18,
+ "valeur": 103.17,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T00:55+00:00",
+ "mis_a_jour": "2026-12-03T01:00+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar australien / Yen (risque fort)",
  "regle": "Dollar australien / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
