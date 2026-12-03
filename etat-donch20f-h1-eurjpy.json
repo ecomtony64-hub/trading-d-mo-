@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 104.73,
- "positions": [
-  {
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "sens": "VENTE",
-   "entree": 173.581,
-   "stop": 173.899,
-   "objectif": 172.945,
-   "unites": 1000,
-   "risque": 1.83,
-   "marge": 33.33,
-   "reel": true,
-   "ouvert_le": "2026-12-03T13:00+00:00",
-   "t_entree": 1796302803,
-   "t_reel": 1796302827
-  }
- ],
+ "capital": 102.84,
+ "positions": [],
  "historique": [
   {
    "marche": "EURJPY",
@@ -157,24 +141,29 @@
    "ferme_le": "2026-12-03T13:20+00:00",
    "frais_nuit": 0.15,
    "resultat": 4.32
+  },
+  {
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "sens": "VENTE",
+   "entree": 173.581,
+   "stop": 173.899,
+   "objectif": 172.945,
+   "unites": 1000,
+   "risque": 1.83,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-03T13:00+00:00",
+   "t_entree": 1796302803,
+   "t_reel": 1796302827,
+   "sortie": 173.909,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-03T15:45+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.89
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T10:55+00:00",
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "prix": 173.823,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T11:00+00:00",
    "marche": "EURJPY",
@@ -1065,6 +1054,21 @@
    "raisons": [
     "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T15:50+00:00",
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "prix": 173.902,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
    ],
    "alerte": null
   }
@@ -6729,15 +6733,19 @@
   {
    "quand": "2026-12-03T15:45+00:00",
    "valeur": 103.35
+  },
+  {
+   "quand": "2026-12-03T15:50+00:00",
+   "valeur": 102.84
   }
  ],
- "valeur": 103.35,
+ "valeur": 102.84,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T15:45+00:00",
+ "mis_a_jour": "2026-12-03T15:50+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Euro / Yen",
  "regle": "Euro / Yen seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
