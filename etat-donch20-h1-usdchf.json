@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 104.35,
+ "capital": 107.11,
  "positions": [
-  {
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "sens": "ACHAT",
-   "entree": 0.84849,
-   "stop": 0.84716,
-   "objectif": 0.85116,
-   "unites": 1000,
-   "risque": 1.45,
-   "marge": 30.7,
-   "reel": true,
-   "ouvert_le": "2026-12-02T09:00+00:00",
-   "t_entree": 1796202004,
-   "t_reel": 1796202021
-  },
   {
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
@@ -172,24 +157,29 @@
    "ferme_le": "2026-12-02T14:35+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.92
+  },
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.84849,
+   "stop": 0.84716,
+   "objectif": 0.85116,
+   "unites": 1000,
+   "risque": 1.45,
+   "marge": 30.7,
+   "reel": true,
+   "ouvert_le": "2026-12-02T09:00+00:00",
+   "t_entree": 1796202004,
+   "t_reel": 1796202021,
+   "sortie": 0.85116,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-03T03:15+00:00",
+   "frais_nuit": 0.14,
+   "resultat": 2.76
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-02T22:25+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.84885,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-02T22:30+00:00",
    "marche": "USDCHF",
@@ -1065,6 +1055,21 @@
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
    "prix": 0.85105,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T03:20+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.85137,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -6128,15 +6133,19 @@
   {
    "quand": "2026-12-03T03:15+00:00",
    "valeur": 108.44
+  },
+  {
+   "quand": "2026-12-03T03:20+00:00",
+   "valeur": 108.9
   }
  ],
- "valeur": 108.44,
+ "valeur": 108.9,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T03:15+00:00",
+ "mis_a_jour": "2026-12-03T03:20+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Dollar / Franc suisse",
  "regle": "Dollar / Franc suisse seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
