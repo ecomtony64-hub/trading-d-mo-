@@ -1,20 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 117.2,
+ "capital": 136.52,
  "positions": [
   {
    "marche": "OR",
    "nom": "Or",
    "sens": "ACHAT",
-   "entree": 3631.7,
-   "stop": 3580.4,
-   "objectif": 3734.2,
-   "unites": 0.21,
-   "risque": 9.82,
-   "marge": 34.75,
+   "entree": 3735.1,
+   "stop": 3701.2,
+   "objectif": 3802.7,
+   "unites": 0.32,
+   "risque": 9.99,
+   "marge": 55.14,
    "reel": true,
-   "ouvert_le": "2026-11-26T03:00+00:00",
-   "t_entree": 1795661015
+   "ouvert_le": "2026-12-03T10:10+00:00",
+   "t_entree": 1796292000,
+   "t_reel": 1796292601
   }
  ],
  "historique": [
@@ -451,24 +452,28 @@
    "ferme_le": "2026-12-03T07:45+00:00",
    "frais_nuit": 0.0,
    "resultat": -9.82
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3631.7,
+   "stop": 3580.4,
+   "objectif": 3734.2,
+   "unites": 0.21,
+   "risque": 9.82,
+   "marge": 34.75,
+   "reel": true,
+   "ouvert_le": "2026-11-26T03:00+00:00",
+   "t_entree": 1795661015,
+   "sortie": 3734.2,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-03T10:00+00:00",
+   "frais_nuit": 0.54,
+   "resultat": 19.32
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T05:15+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3674.5,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T05:20+00:00",
    "marche": "OR",
@@ -1350,6 +1355,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T10:10+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3734.6,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7897,16 +7915,20 @@
   {
    "quand": "2026-12-03T10:05+00:00",
    "valeur": 132.27
+  },
+  {
+   "quand": "2026-12-03T10:10+00:00",
+   "valeur": 136.37
   }
  ],
  "risque_trade": 10.0,
- "valeur": 132.27,
+ "valeur": 136.37,
  "news": "",
  "methode": "c:donch10-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T10:05+00:00",
+ "mis_a_jour": "2026-12-03T10:10+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Cassure 10 bougies 1 h (risque max)",
  "regle": "Or seulement. Le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
