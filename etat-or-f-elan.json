@@ -31,6 +31,21 @@
    "ouvert_le": "2026-12-03T09:05+00:00",
    "t_entree": 1796288091,
    "t_reel": 1796288702
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3712.8,
+   "stop": 3681.8,
+   "objectif": 3774.6,
+   "unites": 0.12,
+   "risque": 3.42,
+   "marge": 20.55,
+   "reel": true,
+   "ouvert_le": "2026-12-03T10:05+00:00",
+   "t_entree": 1796291697,
+   "t_reel": 1796292302
   }
  ],
  "historique": [
@@ -569,21 +584,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T05:10+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3677.9,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 23.79 € de garantie pour cette position."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T05:15+00:00",
    "marche": "OR",
@@ -1461,6 +1461,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 1 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T10:05+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3712.3,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -8004,16 +8017,20 @@
   {
    "quand": "2026-12-03T10:00+00:00",
    "valeur": 77.27
+  },
+  {
+   "quand": "2026-12-03T10:05+00:00",
+   "valeur": 79.31
   }
  ],
  "risque_trade": 5.0,
- "valeur": 77.27,
+ "valeur": 79.31,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T10:00+00:00",
+ "mis_a_jour": "2026-12-03T10:05+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Élan 24 h (risque fort) (risque fort)",
  "regle": "Or seulement. Le prix a bougé de plus de 0,3 % en 24 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 5 % du compte par trade, pause sous 50 € ; 4 trades ouverts au plus"
