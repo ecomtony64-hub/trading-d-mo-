@@ -585,21 +585,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T16:30+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 68.87,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Stop trop loin du prix (plus de 3 %)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T16:35+00:00",
    "marche": "SOLANA",
    "nom": "Solana",
@@ -1474,6 +1459,21 @@
    "marche": "SOLANA",
    "nom": "Solana",
    "prix": 69.56,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Stop trop loin du prix (plus de 3 %)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T21:25+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 69.45,
    "jour": "HAUSSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -7417,6 +7417,10 @@
   {
    "quand": "2026-12-03T21:20+00:00",
    "valeur": 91.06
+  },
+  {
+   "quand": "2026-12-03T21:25+00:00",
+   "valeur": 91.06
   }
  ],
  "valeur": 91.06,
@@ -7425,7 +7429,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T21:20+00:00",
+ "mis_a_jour": "2026-12-03T21:25+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Solana (risque fort)",
  "regle": "Solana seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
