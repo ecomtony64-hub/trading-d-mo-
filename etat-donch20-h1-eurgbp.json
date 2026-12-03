@@ -242,21 +242,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T08:35+00:00",
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "prix": 0.83402,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-03T08:40+00:00",
    "marche": "EURGBP",
    "nom": "Euro / Livre",
@@ -1157,6 +1142,22 @@
    "marche": "EURGBP",
    "nom": "Euro / Livre",
    "prix": 0.83405,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T13:35+00:00",
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "prix": 0.83404,
    "jour": "RANGE",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -6717,15 +6718,19 @@
   {
    "quand": "2026-12-03T13:30+00:00",
    "valeur": 87.55
+  },
+  {
+   "quand": "2026-12-03T13:35+00:00",
+   "valeur": 87.54
   }
  ],
- "valeur": 87.55,
+ "valeur": 87.54,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T13:30+00:00",
+ "mis_a_jour": "2026-12-03T13:35+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Euro / Livre",
  "regle": "Euro / Livre seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
