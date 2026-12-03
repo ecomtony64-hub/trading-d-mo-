@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 97.34,
- "positions": [],
+ "positions": [
+  {
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "sens": "VENTE",
+   "entree": 188.586,
+   "stop": 188.999,
+   "objectif": 187.761,
+   "unites": 1000,
+   "risque": 2.37,
+   "marge": 54.2,
+   "reel": true,
+   "ouvert_le": "2026-12-03T22:55+00:00",
+   "t_entree": 1796338512,
+   "t_reel": 1796338512
+  }
+ ],
  "historique": [
   {
    "marche": "CHFJPY",
@@ -184,21 +200,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T18:00+00:00",
-   "marche": "CHFJPY",
-   "nom": "Franc suisse / Yen",
-   "prix": 188.646,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 54.26 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T18:05+00:00",
    "marche": "CHFJPY",
@@ -1076,6 +1077,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T22:55+00:00",
+   "marche": "CHFJPY",
+   "nom": "Franc suisse / Yen",
+   "prix": 188.594,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7083,15 +7097,19 @@
   {
    "quand": "2026-12-03T22:50+00:00",
    "valeur": 97.34
+  },
+  {
+   "quand": "2026-12-03T22:55+00:00",
+   "valeur": 97.12
   }
  ],
- "valeur": 97.34,
+ "valeur": 97.12,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T22:50+00:00",
+ "mis_a_jour": "2026-12-03T22:55+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Franc suisse / Yen (risque fort)",
  "regle": "Franc suisse / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
