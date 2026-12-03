@@ -166,21 +166,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T12:10+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 160.354,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T12:15+00:00",
    "marche": "USDJPY",
    "nom": "Dollar / Yen",
@@ -1066,6 +1051,21 @@
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-03T17:05+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 160.821,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -6794,6 +6794,10 @@
   {
    "quand": "2026-12-03T17:00+00:00",
    "valeur": 100.28
+  },
+  {
+   "quand": "2026-12-03T17:05+00:00",
+   "valeur": 100.28
   }
  ],
  "valeur": 100.28,
@@ -6802,7 +6806,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T17:00+00:00",
+ "mis_a_jour": "2026-12-03T17:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar / Yen (risque fort)",
  "regle": "Dollar / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
