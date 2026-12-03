@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 106.51,
- "positions": [],
+ "positions": [
+  {
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "sens": "VENTE",
+   "entree": 208.537,
+   "stop": 209.023,
+   "objectif": 207.564,
+   "unites": 1000,
+   "risque": 2.8,
+   "marge": 59.94,
+   "reel": true,
+   "ouvert_le": "2026-12-03T16:00+00:00",
+   "t_entree": 1796313609,
+   "t_reel": 1796313609
+  }
+ ],
  "historique": [
   {
    "marche": "GBPJPY",
@@ -163,21 +179,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T11:05+00:00",
-   "marche": "GBPJPY",
-   "nom": "Livre / Yen",
-   "prix": 208.286,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T11:10+00:00",
    "marche": "GBPJPY",
@@ -1061,6 +1062,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-03T16:00+00:00",
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "prix": 208.544,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -6732,15 +6746,19 @@
   {
    "quand": "2026-12-03T15:55+00:00",
    "valeur": 106.51
+  },
+  {
+   "quand": "2026-12-03T16:00+00:00",
+   "valeur": 106.3
   }
  ],
- "valeur": 106.51,
+ "valeur": 106.3,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-03T15:55+00:00",
+ "mis_a_jour": "2026-12-03T16:00+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Livre / Yen (risque fort)",
  "regle": "Livre / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
