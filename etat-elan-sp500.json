@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-04T14:50+00:00",
    "t_entree": 1796395809,
    "t_reel": 1796395809
+  },
+  {
+   "marche": "SP500",
+   "nom": "S&P 500 (États-Unis)",
+   "sens": "VENTE",
+   "entree": 7304.2,
+   "stop": 7348.9,
+   "objectif": 7214.9,
+   "unites": 0.1,
+   "risque": 4.12,
+   "marge": 33.71,
+   "reel": true,
+   "ouvert_le": "2026-12-04T18:50+00:00",
+   "t_entree": 1796410209,
+   "t_reel": 1796410209
   }
  ],
  "historique": [
@@ -81,25 +96,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T13:55+00:00",
-   "marche": "SP500",
-   "nom": "S&P 500 (États-Unis)",
-   "prix": 7406.0,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T14:00+00:00",
    "marche": "SP500",
@@ -999,6 +995,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:50+00:00",
+   "marche": "SP500",
+   "nom": "S&P 500 (États-Unis)",
+   "prix": 7304.4,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7978,15 +7987,19 @@
   {
    "quand": "2026-12-04T18:45+00:00",
    "valeur": 95.32
+  },
+  {
+   "quand": "2026-12-04T18:50+00:00",
+   "valeur": 94.65
   }
  ],
- "valeur": 95.32,
+ "valeur": 94.65,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T18:45+00:00",
+ "mis_a_jour": "2026-12-04T18:50+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · S&P 500 (États-Unis) (risque fort)",
  "regle": "S&P 500 (États-Unis) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
