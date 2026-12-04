@@ -31,6 +31,21 @@
    "ouvert_le": "2026-12-04T10:30+00:00",
    "t_entree": 1796380223,
    "t_reel": 1796380242
+  },
+  {
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "sens": "VENTE",
+   "entree": 51530.0,
+   "stop": 52891.0,
+   "objectif": 48809.0,
+   "unites": 0.001,
+   "risque": 1.26,
+   "marge": 23.8,
+   "reel": true,
+   "ouvert_le": "2026-12-04T14:35+00:00",
+   "t_entree": 1796394918,
+   "t_reel": 1796394935
   }
  ],
  "historique": [
@@ -533,21 +548,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T09:40+00:00",
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "prix": 50908.0,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T09:45+00:00",
    "marche": "BITCOIN",
@@ -1480,6 +1480,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T14:35+00:00",
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "prix": 51543.0,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -8251,15 +8264,19 @@
   {
    "quand": "2026-12-04T14:30+00:00",
    "valeur": 99.88
+  },
+  {
+   "quand": "2026-12-04T14:35+00:00",
+   "valeur": 99.96
   }
  ],
- "valeur": 99.88,
+ "valeur": 99.96,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T14:30+00:00",
+ "mis_a_jour": "2026-12-04T14:35+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Bitcoin",
  "regle": "Bitcoin seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
