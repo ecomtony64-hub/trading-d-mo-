@@ -621,21 +621,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T09:20+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3661.3,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T09:25+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1561,6 +1546,21 @@
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T14:15+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3736.1,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -9481,6 +9481,10 @@
   {
    "quand": "2026-12-04T14:10+00:00",
    "valeur": 55.24
+  },
+  {
+   "quand": "2026-12-04T14:15+00:00",
+   "valeur": 55.24
   }
  ],
  "risque_trade": 10.0,
@@ -9490,7 +9494,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T14:10+00:00",
+ "mis_a_jour": "2026-12-04T14:15+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Moyennes 1 h (risque fort) (risque max)",
  "regle": "Or seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
