@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 92.1,
+ "capital": 93.79,
  "positions": [
   {
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
    "sens": "VENTE",
-   "entree": 0.65968,
-   "stop": 0.6606,
-   "objectif": 0.65785,
+   "entree": 0.65773,
+   "stop": 0.65887,
+   "objectif": 0.65544,
    "unites": 1000,
-   "risque": 0.85,
-   "marge": 30.5,
+   "risque": 1.06,
+   "marge": 30.43,
    "reel": true,
-   "ouvert_le": "2026-12-04T05:30+00:00",
-   "t_entree": 1796362173,
-   "t_reel": 1796362203
+   "ouvert_le": "2026-12-04T08:00+00:00",
+   "t_entree": 1796371171,
+   "t_reel": 1796371206
   }
  ],
  "historique": [
@@ -397,25 +397,29 @@
    "ferme_le": "2026-12-04T05:35+00:00",
    "frais_nuit": 0.0,
    "resultat": 2.26
+  },
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "VENTE",
+   "entree": 0.65968,
+   "stop": 0.6606,
+   "objectif": 0.65785,
+   "unites": 1000,
+   "risque": 0.85,
+   "marge": 30.5,
+   "reel": true,
+   "ouvert_le": "2026-12-04T05:30+00:00",
+   "t_entree": 1796362173,
+   "t_reel": 1796362203,
+   "sortie": 0.65785,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-04T07:55+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 1.69
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T03:05+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66081,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T03:10+00:00",
    "marche": "AUDUSD",
@@ -1307,6 +1311,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T08:00+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.65776,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7758,15 +7775,19 @@
   {
    "quand": "2026-12-04T07:55+00:00",
    "valeur": 93.69
+  },
+  {
+   "quand": "2026-12-04T08:00+00:00",
+   "valeur": 93.62
   }
  ],
- "valeur": 93.69,
+ "valeur": 93.62,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T07:55+00:00",
+ "mis_a_jour": "2026-12-04T08:00+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar australien / Dollar (risque fort)",
  "regle": "Dollar australien / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
