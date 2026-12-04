@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 90.54,
+ "capital": 88.24,
  "positions": [
   {
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
-   "sens": "VENTE",
-   "entree": 1.63727,
-   "stop": 1.64057,
-   "objectif": 1.63069,
+   "sens": "ACHAT",
+   "entree": 1.64068,
+   "stop": 1.63754,
+   "objectif": 1.64694,
    "unites": 1000,
-   "risque": 2.01,
+   "risque": 1.91,
    "marge": 50.0,
    "reel": true,
-   "ouvert_le": "2026-12-02T09:05+00:00",
-   "t_entree": 1796202309,
-   "t_reel": 1796202310
+   "ouvert_le": "2026-12-04T05:40+00:00",
+   "t_entree": 1796362806,
+   "t_reel": 1796362806
   }
  ],
  "historique": [
@@ -158,24 +158,29 @@
    "ferme_le": "2026-12-02T00:30+00:00",
    "frais_nuit": 0.05,
    "resultat": -2.46
+  },
+  {
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "sens": "VENTE",
+   "entree": 1.63727,
+   "stop": 1.64057,
+   "objectif": 1.63069,
+   "unites": 1000,
+   "risque": 2.01,
+   "marge": 50.0,
+   "reel": true,
+   "ouvert_le": "2026-12-02T09:05+00:00",
+   "t_entree": 1796202309,
+   "t_reel": 1796202310,
+   "sortie": 1.6407200000000002,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T05:35+00:00",
+   "frais_nuit": 0.2,
+   "resultat": -2.3
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T00:45+00:00",
-   "marche": "EURAUD",
-   "nom": "Euro / Dollar australien",
-   "prix": 1.6332,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T00:50+00:00",
    "marche": "EURAUD",
@@ -1059,6 +1064,19 @@
    "raisons": [
     "Compte trop petit : le courtier demanderait 50.0 € de garantie pour cette position."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T05:40+00:00",
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "prix": 1.6403,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7394,15 +7412,19 @@
   {
    "quand": "2026-12-04T05:35+00:00",
    "valeur": 88.44
+  },
+  {
+   "quand": "2026-12-04T05:40+00:00",
+   "valeur": 88.01
   }
  ],
- "valeur": 88.44,
+ "valeur": 88.01,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T05:35+00:00",
+ "mis_a_jour": "2026-12-04T05:40+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Euro / Dollar australien (risque fort)",
  "regle": "Euro / Dollar australien seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
