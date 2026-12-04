@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-04T08:05+00:00",
    "t_entree": 1796371504,
    "t_reel": 1796371504
+  },
+  {
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "sens": "ACHAT",
+   "entree": 161.081,
+   "stop": 160.859,
+   "objectif": 161.525,
+   "unites": 1000,
+   "risque": 1.28,
+   "marge": 30.85,
+   "reel": true,
+   "ouvert_le": "2026-12-04T12:05+00:00",
+   "t_entree": 1796385904,
+   "t_reel": 1796385905
   }
  ],
  "historique": [
@@ -181,21 +196,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T07:05+00:00",
-   "marche": "USDJPY",
-   "nom": "Dollar / Yen",
-   "prix": 160.889,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T07:10+00:00",
    "marche": "USDJPY",
@@ -1086,6 +1086,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T12:05+00:00",
+   "marche": "USDJPY",
+   "nom": "Dollar / Yen",
+   "prix": 161.062,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7733,15 +7746,19 @@
   {
    "quand": "2026-12-04T12:00+00:00",
    "valeur": 100.65
+  },
+  {
+   "quand": "2026-12-04T12:05+00:00",
+   "valeur": 100.49
   }
  ],
- "valeur": 100.65,
+ "valeur": 100.49,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T12:00+00:00",
+ "mis_a_jour": "2026-12-04T12:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar / Yen (risque fort)",
  "regle": "Dollar / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
