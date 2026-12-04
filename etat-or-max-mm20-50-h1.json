@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-04T17:00+00:00",
    "t_entree": 1796403001,
    "t_reel": 1796403603
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "VENTE",
+   "entree": 3786.1,
+   "stop": 3821.1,
+   "objectif": 3716.1,
+   "unites": 0.3,
+   "risque": 9.7,
+   "marge": 52.44,
+   "reel": true,
+   "ouvert_le": "2026-12-04T18:05+00:00",
+   "t_entree": 1796406900,
+   "t_reel": 1796407502
   }
  ],
  "historique": [
@@ -119,25 +134,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T13:05+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3676.0,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : la moyenne de 20 bougies croise celle de 50 sur le graphique 1 h (attendu).",
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T13:10+00:00",
    "marche": "OR",
@@ -1080,6 +1076,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 1 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:05+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3786.2,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -9179,16 +9188,20 @@
   {
    "quand": "2026-12-04T18:00+00:00",
    "valeur": 139.01
+  },
+  {
+   "quand": "2026-12-04T18:05+00:00",
+   "valeur": 139.5
   }
  ],
  "risque_trade": 10.0,
- "valeur": 139.01,
+ "valeur": 139.5,
  "news": "",
  "methode": "c:mm20-50-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T18:00+00:00",
+ "mis_a_jour": "2026-12-04T18:05+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Moyennes 20/50 1 h (risque max)",
  "regle": "Or seulement. La moyenne de 20 bougies croise celle de 50 sur le graphique 1 h, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
