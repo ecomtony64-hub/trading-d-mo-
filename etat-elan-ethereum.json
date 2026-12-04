@@ -641,21 +641,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T07:30+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1558.9,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 28.85 € de garantie pour cette position."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T07:35+00:00",
    "marche": "ETHEREUM",
    "nom": "Ethereum",
@@ -1556,6 +1541,21 @@
    "marche": "ETHEREUM",
    "nom": "Ethereum",
    "prix": 1581.2,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T12:30+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1586.9,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -8231,15 +8231,19 @@
   {
    "quand": "2026-12-04T12:25+00:00",
    "valeur": 90.06
+  },
+  {
+   "quand": "2026-12-04T12:30+00:00",
+   "valeur": 89.85
   }
  ],
- "valeur": 90.06,
+ "valeur": 89.85,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T12:25+00:00",
+ "mis_a_jour": "2026-12-04T12:30+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Ethereum (risque fort)",
  "regle": "Ethereum seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
