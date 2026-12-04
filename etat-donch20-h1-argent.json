@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 62.19,
+ "capital": 56.7,
  "positions": [
   {
    "marche": "ARGENT",
@@ -16,21 +16,6 @@
    "ouvert_le": "2026-12-03T02:05+00:00",
    "t_entree": 1796262908,
    "t_reel": 1796263521
-  },
-  {
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "sens": "ACHAT",
-   "entree": 46.563,
-   "stop": 45.739,
-   "objectif": 48.21,
-   "unites": 7,
-   "risque": 5.32,
-   "marge": 30.05,
-   "reel": true,
-   "ouvert_le": "2026-12-03T11:00+00:00",
-   "t_entree": 1796295002,
-   "t_reel": 1796295620
   }
  ],
  "historique": [
@@ -193,24 +178,29 @@
    "ferme_le": "2026-12-03T08:45+00:00",
    "frais_nuit": 0.0,
    "resultat": -4.43
+  },
+  {
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "sens": "ACHAT",
+   "entree": 46.563,
+   "stop": 45.739,
+   "objectif": 48.21,
+   "unites": 7,
+   "risque": 5.32,
+   "marge": 30.05,
+   "reel": true,
+   "ouvert_le": "2026-12-03T11:00+00:00",
+   "t_entree": 1796295002,
+   "t_reel": 1796295620,
+   "sortie": 45.724,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T01:55+00:00",
+   "frais_nuit": 0.06,
+   "resultat": -5.49
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T21:15+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 46.24,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T21:20+00:00",
    "marche": "ARGENT",
@@ -1089,6 +1079,21 @@
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T02:10+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 45.895,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -7261,15 +7266,19 @@
   {
    "quand": "2026-12-04T02:05+00:00",
    "valeur": 57.92
+  },
+  {
+   "quand": "2026-12-04T02:10+00:00",
+   "valeur": 58.24
   }
  ],
- "valeur": 57.92,
+ "valeur": 58.24,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T02:05+00:00",
+ "mis_a_jour": "2026-12-04T02:10+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Argent (métal)",
  "regle": "Argent (métal) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
