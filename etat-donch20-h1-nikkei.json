@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 123.83,
- "positions": [
-  {
-   "marche": "NIKKEI",
-   "nom": "Nikkei 225 (Japon)",
-   "sens": "ACHAT",
-   "entree": 62013.0,
-   "stop": 61563.0,
-   "objectif": 62912.0,
-   "unites": 1.7,
-   "risque": 4.4,
-   "marge": 30.3,
-   "reel": true,
-   "ouvert_le": "2026-12-04T01:00+00:00",
-   "t_entree": 1796345115,
-   "t_reel": 1796346029
-  }
- ],
+ "capital": 119.38,
+ "positions": [],
  "historique": [
   {
    "marche": "NIKKEI",
@@ -98,24 +82,29 @@
    "ferme_le": "2026-12-02T03:30+00:00",
    "frais_nuit": 0.0,
    "resultat": -4.95
+  },
+  {
+   "marche": "NIKKEI",
+   "nom": "Nikkei 225 (Japon)",
+   "sens": "ACHAT",
+   "entree": 62013.0,
+   "stop": 61563.0,
+   "objectif": 62912.0,
+   "unites": 1.7,
+   "risque": 4.4,
+   "marge": 30.3,
+   "reel": true,
+   "ouvert_le": "2026-12-04T01:00+00:00",
+   "t_entree": 1796345115,
+   "t_reel": 1796346029,
+   "sortie": 61558.0,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T02:15+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -4.45
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T21:40+00:00",
-   "marche": "NIKKEI",
-   "nom": "Nikkei 225 (Japon)",
-   "prix": 61610.0,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T21:45+00:00",
    "marche": "NIKKEI",
@@ -1003,6 +992,21 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T02:35+00:00",
+   "marche": "NIKKEI",
+   "nom": "Nikkei 225 (Japon)",
+   "prix": 61479.0,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
    "alerte": null
   }
@@ -7191,15 +7195,19 @@
   {
    "quand": "2026-12-04T02:30+00:00",
    "valeur": 120.57
+  },
+  {
+   "quand": "2026-12-04T02:35+00:00",
+   "valeur": 119.38
   }
  ],
- "valeur": 120.57,
+ "valeur": 119.38,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T02:30+00:00",
+ "mis_a_jour": "2026-12-04T02:35+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Nikkei 225 (Japon)",
  "regle": "Nikkei 225 (Japon) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
