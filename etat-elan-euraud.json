@@ -162,21 +162,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T20:30+00:00",
-   "marche": "EURAUD",
-   "nom": "Euro / Dollar australien",
-   "prix": 1.63228,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-03T20:35+00:00",
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
@@ -1051,6 +1036,21 @@
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
    "prix": 1.63232,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T01:25+00:00",
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "prix": 1.63215,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -7190,9 +7190,13 @@
   {
    "quand": "2026-12-04T01:25+00:00",
    "valeur": 93.19
+  },
+  {
+   "quand": "2026-12-04T01:25+00:00",
+   "valeur": 93.29
   }
  ],
- "valeur": 93.19,
+ "valeur": 93.29,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

@@ -292,21 +292,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T20:30+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3777.3,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T20:35+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1181,6 +1166,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3764.6,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T01:25+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3756.9,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -8480,10 +8480,14 @@
   {
    "quand": "2026-12-04T01:25+00:00",
    "valeur": 116.63
+  },
+  {
+   "quand": "2026-12-04T01:25+00:00",
+   "valeur": 112.64
   }
  ],
  "risque_trade": 10.0,
- "valeur": 116.63,
+ "valeur": 112.64,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
