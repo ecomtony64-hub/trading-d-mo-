@@ -46,6 +46,21 @@
    "ouvert_le": "2026-12-04T19:15+00:00",
    "t_entree": 1796411098,
    "t_reel": 1796411702
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3813.1,
+   "stop": 3779.6,
+   "objectif": 3879.9,
+   "unites": 0.32,
+   "risque": 9.87,
+   "marge": 56.31,
+   "reel": true,
+   "ouvert_le": "2026-12-04T20:20+00:00",
+   "t_entree": 1796414996,
+   "t_reel": 1796415602
   }
  ],
  "historique": [
@@ -1064,21 +1079,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T15:25+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3746.5,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T15:30+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1963,6 +1963,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 1 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T20:20+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3812.6,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -10174,16 +10187,20 @@
   {
    "quand": "2026-12-04T20:15+00:00",
    "valeur": 25.31
+  },
+  {
+   "quand": "2026-12-04T20:20+00:00",
+   "valeur": 26.13
   }
  ],
  "risque_trade": 10.0,
- "valeur": 25.31,
+ "valeur": 26.13,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T20:15+00:00",
+ "mis_a_jour": "2026-12-04T20:20+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Élan 24 h (risque fort) (risque max)",
  "regle": "Or seulement. Le prix a bougé de plus de 0,3 % en 24 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
