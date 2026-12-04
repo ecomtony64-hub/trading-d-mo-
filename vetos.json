@@ -1,14 +1,16 @@
 [
- "EURUSD=Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
- "GBPUSD=Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
- "USDJPY=Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
- "AUDUSD=Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
- "NZDUSD=Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
- "USDCHF=Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
- "OR=Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
- "ARGENT=Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
- "SP500=Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
- "NASDAQ=Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
- "DOW=Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
- "USDCAD=Emploi Canada 13h30 UTC + NFP US"
+ "EURUSD=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "GBPUSD=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "USDJPY=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "AUDUSD=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "NZDUSD=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "USDCHF=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "OR=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "ARGENT=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "SP500=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "NASDAQ=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "DOW=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "PETROLE=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "BRENT=Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+ "USDCAD=Annonce rouge CAD+USD (emploi Canada, NFP) 13h30 UTC"
 ]
