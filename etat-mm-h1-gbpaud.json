@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 88.01,
- "positions": [
-  {
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "sens": "VENTE",
-   "entree": 1.95893,
-   "stop": 1.96274,
-   "objectif": 1.9513,
-   "unites": 1000,
-   "risque": 2.33,
-   "marge": 59.97,
-   "reel": true,
-   "ouvert_le": "2026-12-03T14:40+00:00",
-   "t_entree": 1796308810,
-   "t_reel": 1796308832
-  }
- ],
+ "capital": 85.5,
+ "positions": [],
  "historique": [
   {
    "marche": "GBPAUD",
@@ -297,24 +281,29 @@
    "ferme_le": "2026-12-03T11:30+00:00",
    "frais_nuit": 0.0,
    "resultat": -2.34
+  },
+  {
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "sens": "VENTE",
+   "entree": 1.95893,
+   "stop": 1.96274,
+   "objectif": 1.9513,
+   "unites": 1000,
+   "risque": 2.33,
+   "marge": 59.97,
+   "reel": true,
+   "ouvert_le": "2026-12-03T14:40+00:00",
+   "t_entree": 1796308810,
+   "t_reel": 1796308832,
+   "sortie": 1.96294,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T04:55+00:00",
+   "frais_nuit": 0.06,
+   "resultat": -2.51
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T00:05+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.9587,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T00:10+00:00",
    "marche": "GBPAUD",
@@ -1193,6 +1182,21 @@
    "jour": "HAUSSIER",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T05:00+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.96238,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -7501,15 +7505,19 @@
   {
    "quand": "2026-12-04T04:55+00:00",
    "valeur": 86.17
+  },
+  {
+   "quand": "2026-12-04T05:00+00:00",
+   "valeur": 85.5
   }
  ],
- "valeur": 86.17,
+ "valeur": 85.5,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T04:55+00:00",
+ "mis_a_jour": "2026-12-04T05:00+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Livre / Dollar australien",
  "regle": "Livre / Dollar australien seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
