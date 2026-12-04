@@ -574,21 +574,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T15:00+00:00",
-   "marche": "AUDJPY",
-   "nom": "Dollar australien / Yen",
-   "prix": 105.825,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T15:05+00:00",
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
@@ -1463,6 +1448,21 @@
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
    "prix": 105.792,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 30.4 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T19:55+00:00",
+   "marche": "AUDJPY",
+   "nom": "Dollar australien / Yen",
+   "prix": 105.809,
    "jour": "HAUSSIER",
    "h4": "BAISSIER",
    "h1": "HAUSSIER",
@@ -8502,15 +8502,19 @@
   {
    "quand": "2026-12-04T19:50+00:00",
    "valeur": 92.54
+  },
+  {
+   "quand": "2026-12-04T19:55+00:00",
+   "valeur": 92.34
   }
  ],
- "valeur": 92.54,
+ "valeur": 92.34,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T19:50+00:00",
+ "mis_a_jour": "2026-12-04T19:55+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar australien / Yen",
  "regle": "Dollar australien / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
