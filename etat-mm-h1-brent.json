@@ -445,21 +445,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T09:00+00:00",
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "prix": 91.58,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T09:05+00:00",
    "marche": "BRENT",
    "nom": "Pétrole Brent",
@@ -1360,6 +1345,24 @@
   },
   {
    "quand": "2026-12-04T13:50+00:00",
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "prix": 87.93,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
+    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
+    "Annonce importante trop proche : Unemployment Rate (USD).",
+    "Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T13:55+00:00",
    "marche": "BRENT",
    "nom": "Pétrole Brent",
    "prix": 87.93,
@@ -8113,6 +8116,10 @@
   {
    "quand": "2026-12-04T13:50+00:00",
    "valeur": 79.42
+  },
+  {
+   "quand": "2026-12-04T13:55+00:00",
+   "valeur": 79.42
   }
  ],
  "valeur": 79.42,
@@ -8121,7 +8128,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T13:50+00:00",
+ "mis_a_jour": "2026-12-04T13:55+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Pétrole Brent",
  "regle": "Pétrole Brent seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

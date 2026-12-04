@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 108.25,
+ "capital": 112.71,
  "positions": [
-  {
-   "marche": "EUROSTOXX",
-   "nom": "Euro Stoxx 50 (Europe)",
-   "sens": "ACHAT",
-   "entree": 6190.2,
-   "stop": 6166.6,
-   "objectif": 6237.3,
-   "unites": 0.1,
-   "risque": 2.36,
-   "marge": 30.94,
-   "reel": true,
-   "ouvert_le": "2026-12-02T12:45+00:00",
-   "t_entree": 1796214600,
-   "t_reel": 1796215526
-  },
   {
    "marche": "EUROSTOXX",
    "nom": "Euro Stoxx 50 (Europe)",
@@ -46,6 +31,21 @@
    "ouvert_le": "2026-12-04T09:15+00:00",
    "t_entree": 1796374800,
    "t_reel": 1796375742
+  },
+  {
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "sens": "ACHAT",
+   "entree": 6242.5,
+   "stop": 6218.1,
+   "objectif": 6291.4,
+   "unites": 0.1,
+   "risque": 2.44,
+   "marge": 31.2,
+   "reel": true,
+   "ouvert_le": "2026-12-04T13:55+00:00",
+   "t_entree": 1796391600,
+   "t_reel": 1796392526
   }
  ],
  "historique": [
@@ -268,24 +268,29 @@
    "ferme_le": "2026-12-04T08:05+00:00",
    "frais_nuit": 0.12,
    "resultat": -2.74
+  },
+  {
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "sens": "ACHAT",
+   "entree": 6190.2,
+   "stop": 6166.6,
+   "objectif": 6237.3,
+   "unites": 0.1,
+   "risque": 2.36,
+   "marge": 30.94,
+   "reel": true,
+   "ouvert_le": "2026-12-02T12:45+00:00",
+   "t_entree": 1796214600,
+   "t_reel": 1796215526,
+   "sortie": 6237.3,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-04T13:35+00:00",
+   "frais_nuit": 0.25,
+   "resultat": 4.46
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T09:00+00:00",
-   "marche": "EUROSTOXX",
-   "nom": "Euro Stoxx 50 (Europe)",
-   "prix": 6197.6,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T09:05+00:00",
    "marche": "EUROSTOXX",
@@ -1169,6 +1174,19 @@
    "raisons": [
     "Compte trop petit : le courtier demanderait 31.17 € de garantie pour cette position."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T13:55+00:00",
+   "marche": "EUROSTOXX",
+   "nom": "Euro Stoxx 50 (Europe)",
+   "prix": 6240.0,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7908,15 +7926,19 @@
   {
    "quand": "2026-12-04T13:50+00:00",
    "valeur": 119.16
+  },
+  {
+   "quand": "2026-12-04T13:55+00:00",
+   "valeur": 120.17
   }
  ],
- "valeur": 119.16,
+ "valeur": 120.17,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T13:50+00:00",
+ "mis_a_jour": "2026-12-04T13:55+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro Stoxx 50 (Europe)",
  "regle": "Euro Stoxx 50 (Europe) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
