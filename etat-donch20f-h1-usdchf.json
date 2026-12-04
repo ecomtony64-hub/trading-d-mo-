@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 101.86,
- "positions": [
-  {
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "sens": "ACHAT",
-   "entree": 0.85354,
-   "stop": 0.85131,
-   "objectif": 0.85799,
-   "unites": 1000,
-   "risque": 2.41,
-   "marge": 30.85,
-   "reel": true,
-   "ouvert_le": "2026-12-04T01:00+00:00",
-   "t_entree": 1796346006,
-   "t_reel": 1796346030
-  }
- ],
+ "capital": 99.33,
+ "positions": [],
  "historique": [
   {
    "marche": "USDCHF",
@@ -178,24 +162,29 @@
    "ferme_le": "2026-12-03T10:00+00:00",
    "frais_nuit": 0.14,
    "resultat": -2.21
+  },
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.85354,
+   "stop": 0.85131,
+   "objectif": 0.85799,
+   "unites": 1000,
+   "risque": 2.41,
+   "marge": 30.85,
+   "reel": true,
+   "ouvert_le": "2026-12-04T01:00+00:00",
+   "t_entree": 1796346006,
+   "t_reel": 1796346030,
+   "sortie": 0.85121,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T03:30+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.53
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T22:40+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.85136,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T22:45+00:00",
    "marche": "USDCHF",
@@ -1095,6 +1084,21 @@
    "raisons": [
     "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T03:35+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.85165,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
@@ -7331,15 +7335,19 @@
   {
    "quand": "2026-12-04T03:30+00:00",
    "valeur": 99.48
+  },
+  {
+   "quand": "2026-12-04T03:35+00:00",
+   "valeur": 99.33
   }
  ],
- "valeur": 99.48,
+ "valeur": 99.33,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T03:30+00:00",
+ "mis_a_jour": "2026-12-04T03:35+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Dollar / Franc suisse",
  "regle": "Dollar / Franc suisse seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
