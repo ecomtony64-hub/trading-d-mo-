@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 100.54,
- "positions": [],
+ "positions": [
+  {
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "sens": "VENTE",
+   "entree": 64.54,
+   "stop": 66.23,
+   "objectif": 61.14,
+   "unites": 1.0,
+   "risque": 1.56,
+   "marge": 29.81,
+   "reel": true,
+   "ouvert_le": "2026-12-04T15:00+00:00",
+   "t_entree": 1796396414,
+   "t_reel": 1796396425
+  }
+ ],
  "historique": [
   {
    "marche": "SOLANA",
@@ -145,21 +161,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T10:05+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 66.65,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T10:10+00:00",
    "marche": "SOLANA",
@@ -1079,6 +1080,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T15:00+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 64.61,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7870,15 +7884,19 @@
   {
    "quand": "2026-12-04T14:55+00:00",
    "valeur": 100.54
+  },
+  {
+   "quand": "2026-12-04T15:00+00:00",
+   "valeur": 100.2
   }
  ],
- "valeur": 100.54,
+ "valeur": 100.2,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T14:55+00:00",
+ "mis_a_jour": "2026-12-04T15:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Solana",
  "regle": "Solana seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
