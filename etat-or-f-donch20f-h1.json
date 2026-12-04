@@ -282,21 +282,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T06:40+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3668.2,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T06:45+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1171,6 +1156,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3673.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T11:35+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3676.7,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -8962,6 +8962,10 @@
   {
    "quand": "2026-12-04T11:30+00:00",
    "valeur": 86.26
+  },
+  {
+   "quand": "2026-12-04T11:35+00:00",
+   "valeur": 86.26
   }
  ],
  "risque_trade": 5.0,
@@ -8971,7 +8975,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T11:30+00:00",
+ "mis_a_jour": "2026-12-04T11:35+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Cassure 20 + moyenne 200 1 h (risque fort)",
  "regle": "Or seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; risque 5 % du compte par trade, pause sous 50 € ; 4 trades ouverts au plus"
