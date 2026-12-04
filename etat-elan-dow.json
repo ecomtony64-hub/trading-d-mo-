@@ -5,21 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-04T14:25+00:00",
-   "marche": "DOW",
-   "nom": "Dow Jones (États-Unis)",
-   "prix": 51156.9,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T14:30+00:00",
    "marche": "DOW",
    "nom": "Dow Jones (États-Unis)",
@@ -894,6 +879,21 @@
    "marche": "DOW",
    "nom": "Dow Jones (États-Unis)",
    "prix": 50918.3,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T19:20+00:00",
+   "marche": "DOW",
+   "nom": "Dow Jones (États-Unis)",
+   "prix": 50924.3,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -7905,6 +7905,10 @@
   {
    "quand": "2026-12-04T19:15+00:00",
    "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-04T19:20+00:00",
+   "valeur": 100.0
   }
  ],
  "valeur": 100.0,
@@ -7913,7 +7917,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T19:15+00:00",
+ "mis_a_jour": "2026-12-04T19:20+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dow Jones (États-Unis) (risque fort)",
  "regle": "Dow Jones (États-Unis) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"

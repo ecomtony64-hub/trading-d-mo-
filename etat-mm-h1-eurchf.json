@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-04T15:20+00:00",
    "t_entree": 1796397605,
    "t_reel": 1796397626
+  },
+  {
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.92266,
+   "stop": 0.92087,
+   "objectif": 0.92625,
+   "unites": 1000,
+   "risque": 1.95,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-04T19:20+00:00",
+   "t_entree": 1796412005,
+   "t_reel": 1796412024
   }
  ],
  "historique": [
@@ -459,21 +474,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T14:25+00:00",
-   "marche": "EURCHF",
-   "nom": "Euro / Franc suisse",
-   "prix": 0.92162,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T14:30+00:00",
    "marche": "EURCHF",
@@ -1358,6 +1358,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T19:20+00:00",
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "prix": 0.92241,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -8361,15 +8374,19 @@
   {
    "quand": "2026-12-04T19:15+00:00",
    "valeur": 76.68
+  },
+  {
+   "quand": "2026-12-04T19:20+00:00",
+   "valeur": 76.49
   }
  ],
- "valeur": 76.68,
+ "valeur": 76.49,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T19:15+00:00",
+ "mis_a_jour": "2026-12-04T19:20+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro / Franc suisse",
  "regle": "Euro / Franc suisse seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
