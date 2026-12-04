@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 80.24,
- "positions": [
-  {
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "sens": "VENTE",
-   "entree": 5.5702,
-   "stop": 5.6177,
-   "objectif": 5.4754,
-   "unites": 60,
-   "risque": 2.63,
-   "marge": 30.93,
-   "reel": true,
-   "ouvert_le": "2026-12-04T09:40+00:00",
-   "t_entree": 1796376623,
-   "t_reel": 1796377242
-  }
- ],
+ "capital": 77.48,
+ "positions": [],
  "historique": [
   {
    "marche": "CUIVRE",
@@ -318,24 +302,29 @@
    "ferme_le": "2026-12-04T11:35+00:00",
    "frais_nuit": 0.0,
    "resultat": -2.44
+  },
+  {
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "sens": "VENTE",
+   "entree": 5.5702,
+   "stop": 5.6177,
+   "objectif": 5.4754,
+   "unites": 60,
+   "risque": 2.63,
+   "marge": 30.93,
+   "reel": true,
+   "ouvert_le": "2026-12-04T09:40+00:00",
+   "t_entree": 1796376623,
+   "t_reel": 1796377242,
+   "sortie": 5.6202000000000005,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T13:30+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.76
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T08:45+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.5535,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T08:50+00:00",
    "marche": "CUIVRE",
@@ -1240,6 +1229,23 @@
     "Annonce importante trop proche : Non-Farm Employment Change (USD).",
     "Annonce importante trop proche : Unemployment Rate (USD).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T13:40+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.6035,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
+    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
+    "Annonce importante trop proche : Unemployment Rate (USD)."
    ],
    "alerte": null
   }
@@ -7968,15 +7974,19 @@
   {
    "quand": "2026-12-04T13:35+00:00",
    "valeur": 80.06
+  },
+  {
+   "quand": "2026-12-04T13:40+00:00",
+   "valeur": 77.48
   }
  ],
- "valeur": 80.06,
+ "valeur": 77.48,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T13:35+00:00",
+ "mis_a_jour": "2026-12-04T13:40+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Cuivre",
  "regle": "Cuivre seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
