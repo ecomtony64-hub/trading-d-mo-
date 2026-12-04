@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-04T02:05+00:00",
    "t_entree": 1796349910,
    "t_reel": 1796349914
+  },
+  {
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "sens": "VENTE",
+   "entree": 66.45,
+   "stop": 68.31,
+   "objectif": 62.74,
+   "unites": 1.0,
+   "risque": 1.72,
+   "marge": 30.79,
+   "reel": true,
+   "ouvert_le": "2026-12-04T07:55+00:00",
+   "t_entree": 1796370924,
+   "t_reel": 1796370927
   }
  ],
  "historique": [
@@ -600,21 +615,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T03:00+00:00",
-   "marche": "SOLANA",
-   "nom": "Solana",
-   "prix": 68.14,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T03:05+00:00",
    "marche": "SOLANA",
@@ -1507,6 +1507,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T07:55+00:00",
+   "marche": "SOLANA",
+   "nom": "Solana",
+   "prix": 66.53,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7954,15 +7967,19 @@
   {
    "quand": "2026-12-04T07:50+00:00",
    "valeur": 92.18
+  },
+  {
+   "quand": "2026-12-04T07:55+00:00",
+   "valeur": 92.06
   }
  ],
- "valeur": 92.18,
+ "valeur": 92.06,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T07:50+00:00",
+ "mis_a_jour": "2026-12-04T07:55+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Solana (risque fort)",
  "regle": "Solana seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
