@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 100.2,
+ "capital": 103.63,
  "positions": [
   {
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
    "sens": "ACHAT",
-   "entree": 1.63808,
-   "stop": 1.63527,
-   "objectif": 1.64371,
+   "entree": 1.64366,
+   "stop": 1.64,
+   "objectif": 1.65097,
    "unites": 1000,
-   "risque": 1.72,
+   "risque": 2.23,
    "marge": 50.0,
    "reel": true,
-   "ouvert_le": "2026-12-04T05:05+00:00",
-   "t_entree": 1796360705,
-   "t_reel": 1796360725
+   "ouvert_le": "2026-12-04T08:05+00:00",
+   "t_entree": 1796371510,
+   "t_reel": 1796371546
   }
  ],
  "historique": [
@@ -416,24 +416,29 @@
    "ferme_le": "2026-12-04T02:35+00:00",
    "frais_nuit": 0.05,
    "resultat": -2.18
+  },
+  {
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "sens": "ACHAT",
+   "entree": 1.63808,
+   "stop": 1.63527,
+   "objectif": 1.64371,
+   "unites": 1000,
+   "risque": 1.72,
+   "marge": 50.0,
+   "reel": true,
+   "ouvert_le": "2026-12-04T05:05+00:00",
+   "t_entree": 1796360705,
+   "t_reel": 1796360725,
+   "sortie": 1.64371,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-04T08:00+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 3.43
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T03:10+00:00",
-   "marche": "EURAUD",
-   "nom": "Euro / Dollar australien",
-   "prix": 1.63547,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T03:15+00:00",
    "marche": "EURAUD",
@@ -1315,6 +1320,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T08:05+00:00",
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "prix": 1.64328,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7770,15 +7788,19 @@
   {
    "quand": "2026-12-04T08:00+00:00",
    "valeur": 103.05
+  },
+  {
+   "quand": "2026-12-04T08:05+00:00",
+   "valeur": 103.4
   }
  ],
- "valeur": 103.05,
+ "valeur": 103.4,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T08:00+00:00",
+ "mis_a_jour": "2026-12-04T08:05+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro / Dollar australien",
  "regle": "Euro / Dollar australien seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
