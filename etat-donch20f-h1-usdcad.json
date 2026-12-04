@@ -26,21 +26,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T09:05+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.42708,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T09:10+00:00",
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
@@ -996,6 +981,21 @@
     "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
     "Annonce importante trop proche : Non-Farm Employment Change (USD).",
     "Annonce importante trop proche : Unemployment Rate (USD).",
+    "Annonce rouge CAD+USD (emploi Canada, NFP) 13h30 UTC"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T14:00+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.41986,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
     "Annonce rouge CAD+USD (emploi Canada, NFP) 13h30 UTC"
    ],
    "alerte": null
@@ -7741,6 +7741,10 @@
   {
    "quand": "2026-12-04T13:55+00:00",
    "valeur": 98.47
+  },
+  {
+   "quand": "2026-12-04T14:00+00:00",
+   "valeur": 98.47
   }
  ],
  "valeur": 98.47,
@@ -7749,7 +7753,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T13:55+00:00",
+ "mis_a_jour": "2026-12-04T14:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Dollar / Dollar canadien",
  "regle": "Dollar / Dollar canadien seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

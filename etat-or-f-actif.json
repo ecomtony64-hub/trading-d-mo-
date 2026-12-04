@@ -378,21 +378,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T09:05+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3661.5,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire : les graphiques 4 h et 1 h ne vont pas dans le même sens."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T09:10+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1324,6 +1309,22 @@
     "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
     "Annonce importante trop proche : Non-Farm Employment Change (USD).",
     "Annonce importante trop proche : Unemployment Rate (USD).",
+    "Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T14:00+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3730.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire : les graphiques 4 h et 1 h ne vont pas dans le même sens.",
     "Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min"
    ],
    "alerte": null
@@ -9229,6 +9230,10 @@
   {
    "quand": "2026-12-04T13:55+00:00",
    "valeur": 95.84
+  },
+  {
+   "quand": "2026-12-04T14:00+00:00",
+   "valeur": 95.84
   }
  ],
  "risque_trade": 5.0,
@@ -9238,7 +9243,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T13:55+00:00",
+ "mis_a_jour": "2026-12-04T14:00+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Tendance 4 h + 1 h (risque fort)",
  "regle": "Or seulement. Les graphiques 4 h et 1 h vont dans le même sens, objectif 2 fois le risque ; risque 5 % du compte par trade, pause sous 50 € ; 4 trades ouverts au plus"
