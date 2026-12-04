@@ -636,21 +636,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T08:55+00:00",
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "prix": 50757.0,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T09:00+00:00",
    "marche": "BITCOIN",
    "nom": "Bitcoin",
@@ -1556,6 +1541,24 @@
    "marche": "BITCOIN",
    "nom": "Bitcoin",
    "prix": 52401.0,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
+    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
+    "Annonce importante trop proche : Unemployment Rate (USD).",
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T13:50+00:00",
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "prix": 52234.0,
    "jour": "RANGE",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -8298,15 +8301,19 @@
   {
    "quand": "2026-12-04T13:45+00:00",
    "valeur": 94.82
+  },
+  {
+   "quand": "2026-12-04T13:50+00:00",
+   "valeur": 95.13
   }
  ],
- "valeur": 94.82,
+ "valeur": 95.13,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T13:45+00:00",
+ "mis_a_jour": "2026-12-04T13:50+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Bitcoin (risque fort)",
  "regle": "Bitcoin seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
