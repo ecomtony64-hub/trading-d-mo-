@@ -621,22 +621,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T02:10+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3757.5,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette.",
-    "Déjà 4 trade(s) ouvert(s) sur ce compte."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T02:15+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1522,6 +1506,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3672.2,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T07:05+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3670.6,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -9092,6 +9091,10 @@
   },
   {
    "quand": "2026-12-04T07:00+00:00",
+   "valeur": 55.24
+  },
+  {
+   "quand": "2026-12-04T07:05+00:00",
    "valeur": 55.24
   },
   {

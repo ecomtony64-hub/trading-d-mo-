@@ -146,21 +146,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T02:10+00:00",
-   "marche": "EURCHF",
-   "nom": "Euro / Franc suisse",
-   "prix": 0.92213,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T02:15+00:00",
    "marche": "EURCHF",
    "nom": "Euro / Franc suisse",
@@ -1035,6 +1020,21 @@
    "marche": "EURCHF",
    "nom": "Euro / Franc suisse",
    "prix": 0.92072,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T07:05+00:00",
+   "marche": "EURCHF",
+   "nom": "Euro / Franc suisse",
+   "prix": 0.92077,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -7445,6 +7445,10 @@
   },
   {
    "quand": "2026-12-04T07:00+00:00",
+   "valeur": 90.51
+  },
+  {
+   "quand": "2026-12-04T07:05+00:00",
    "valeur": 90.51
   },
   {

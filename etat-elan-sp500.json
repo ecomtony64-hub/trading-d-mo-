@@ -62,21 +62,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T02:10+00:00",
-   "marche": "SP500",
-   "nom": "S&P 500 (États-Unis)",
-   "prix": 7406.0,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T02:15+00:00",
    "marche": "SP500",
    "nom": "S&P 500 (États-Unis)",
@@ -933,6 +918,21 @@
   },
   {
    "quand": "2026-12-04T07:00+00:00",
+   "marche": "SP500",
+   "nom": "S&P 500 (États-Unis)",
+   "prix": 7406.0,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T07:05+00:00",
    "marche": "SP500",
    "nom": "S&P 500 (États-Unis)",
    "prix": 7406.0,
@@ -7361,6 +7361,10 @@
   },
   {
    "quand": "2026-12-04T07:00+00:00",
+   "valeur": 98.93
+  },
+  {
+   "quand": "2026-12-04T07:05+00:00",
    "valeur": 98.93
   },
   {
