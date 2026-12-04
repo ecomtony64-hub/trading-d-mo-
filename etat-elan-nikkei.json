@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 157.59,
- "positions": [
-  {
-   "marche": "NIKKEI",
-   "nom": "Nikkei 225 (Japon)",
-   "sens": "ACHAT",
-   "entree": 60840.0,
-   "stop": 60326.0,
-   "objectif": 61869.0,
-   "unites": 1.7,
-   "risque": 5.02,
-   "marge": 29.73,
-   "reel": true,
-   "ouvert_le": "2026-12-04T03:50+00:00",
-   "t_entree": 1796355310,
-   "t_reel": 1796356211
-  }
- ],
+ "capital": 152.52,
+ "positions": [],
  "historique": [
   {
    "marche": "NIKKEI",
@@ -257,24 +241,29 @@
    "ferme_le": "2026-12-04T03:30+00:00",
    "frais_nuit": 0.0,
    "resultat": -4.97
+  },
+  {
+   "marche": "NIKKEI",
+   "nom": "Nikkei 225 (Japon)",
+   "sens": "ACHAT",
+   "entree": 60840.0,
+   "stop": 60326.0,
+   "objectif": 61869.0,
+   "unites": 1.7,
+   "risque": 5.02,
+   "marge": 29.73,
+   "reel": true,
+   "ouvert_le": "2026-12-04T03:50+00:00",
+   "t_entree": 1796355310,
+   "t_reel": 1796356211,
+   "sortie": 60321.0,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T03:55+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -5.07
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T23:20+00:00",
-   "marche": "NIKKEI",
-   "nom": "Nikkei 225 (Japon)",
-   "prix": 61610.0,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T23:25+00:00",
    "marche": "NIKKEI",
@@ -1151,6 +1140,21 @@
    "sens": null,
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T04:15+00:00",
+   "marche": "NIKKEI",
+   "nom": "Nikkei 225 (Japon)",
+   "prix": 60253.0,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
    "alerte": null
   }
@@ -7419,15 +7423,19 @@
   {
    "quand": "2026-12-04T04:10+00:00",
    "valeur": 153.74
+  },
+  {
+   "quand": "2026-12-04T04:15+00:00",
+   "valeur": 152.52
   }
  ],
- "valeur": 153.74,
+ "valeur": 152.52,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T04:10+00:00",
+ "mis_a_jour": "2026-12-04T04:15+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Nikkei 225 (Japon) (risque fort)",
  "regle": "Nikkei 225 (Japon) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
