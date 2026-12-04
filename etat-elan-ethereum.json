@@ -616,21 +616,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T21:20+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1636.7,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Stop trop loin du prix (plus de 3 %)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T21:25+00:00",
    "marche": "ETHEREUM",
    "nom": "Ethereum",
@@ -1513,6 +1498,21 @@
    "verdict": "TRADE",
    "sens": "VENTE",
    "raisons": [],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T02:15+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1597.8,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7684,15 +7684,19 @@
   {
    "quand": "2026-12-04T02:10+00:00",
    "valeur": 88.43
+  },
+  {
+   "quand": "2026-12-04T02:15+00:00",
+   "valeur": 88.85
   }
  ],
- "valeur": 88.43,
+ "valeur": 88.85,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T02:10+00:00",
+ "mis_a_jour": "2026-12-04T02:15+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Ethereum (risque fort)",
  "regle": "Ethereum seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
