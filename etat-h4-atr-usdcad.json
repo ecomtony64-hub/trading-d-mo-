@@ -163,21 +163,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T12:35+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.42777,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T12:40+00:00",
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
@@ -1137,6 +1122,21 @@
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
    "prix": 1.4196,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T17:30+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.42004,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -8056,6 +8056,10 @@
   {
    "quand": "2026-12-04T17:25+00:00",
    "valeur": 84.94
+  },
+  {
+   "quand": "2026-12-04T17:30+00:00",
+   "valeur": 84.94
   }
  ],
  "valeur": 84.94,
@@ -8064,7 +8068,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T17:25+00:00",
+ "mis_a_jour": "2026-12-04T17:30+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Dollar / Dollar canadien",
  "regle": "Dollar / Dollar canadien seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
