@@ -5,24 +5,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-04T13:30+00:00",
-   "marche": "DOW",
-   "nom": "Dow Jones (États-Unis)",
-   "prix": 51156.9,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:35+00:00",
    "marche": "DOW",
    "nom": "Dow Jones (États-Unis)",
@@ -912,6 +894,21 @@
    "marche": "DOW",
    "nom": "Dow Jones (États-Unis)",
    "prix": 50898.8,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Stop trop loin : ce trade risquerait 33.81 € (plus de 15 % du compte)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "marche": "DOW",
+   "nom": "Dow Jones (États-Unis)",
+   "prix": 50911.6,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -7874,6 +7871,10 @@
   },
   {
    "quand": "2026-12-04T18:20+00:00",
+   "valeur": 100.0
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
    "valeur": 100.0
   },
   {

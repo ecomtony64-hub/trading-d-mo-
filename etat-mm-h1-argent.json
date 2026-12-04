@@ -286,24 +286,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T13:30+00:00",
-   "marche": "ARGENT",
-   "nom": "Argent (métal)",
-   "prix": 43.695,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:35+00:00",
    "marche": "ARGENT",
    "nom": "Argent (métal)",
@@ -1206,6 +1188,21 @@
    "marche": "ARGENT",
    "nom": "Argent (métal)",
    "prix": 46.21,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:26+00:00",
+   "marche": "ARGENT",
+   "nom": "Argent (métal)",
+   "prix": 46.185,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -8173,6 +8170,10 @@
   {
    "quand": "2026-12-04T18:25+00:00",
    "valeur": 60.34
+  },
+  {
+   "quand": "2026-12-04T18:26+00:00",
+   "valeur": 60.34
   }
  ],
  "valeur": 60.34,
@@ -8181,7 +8182,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T18:25+00:00",
+ "mis_a_jour": "2026-12-04T18:26+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Argent (métal)",
  "regle": "Argent (métal) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

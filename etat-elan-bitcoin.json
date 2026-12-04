@@ -651,24 +651,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T13:30+00:00",
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "prix": 52500.0,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:35+00:00",
    "marche": "BITCOIN",
    "nom": "Bitcoin",
@@ -1556,6 +1538,21 @@
    "marche": "BITCOIN",
    "nom": "Bitcoin",
    "prix": 49890.0,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "prix": 49884.0,
    "jour": "RANGE",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -8519,9 +8516,13 @@
   {
    "quand": "2026-12-04T18:25+00:00",
    "valeur": 100.93
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "valeur": 100.94
   }
  ],
- "valeur": 100.93,
+ "valeur": 100.94,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,

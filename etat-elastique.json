@@ -234,36 +234,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T16:00+00:00",
-   "marche": "EURUSD",
-   "nom": "Euro / Dollar",
-   "prix": 1.08448,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
-  {
-   "quand": "2026-12-04T16:00+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3763.8,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T16:05+00:00",
    "marche": "EURUSD",
    "nom": "Euro / Dollar",
@@ -1123,6 +1093,36 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3783.4,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "prix": 1.08295,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3782.2,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -11213,6 +11213,10 @@
   },
   {
    "quand": "2026-12-04T18:20+00:00",
+   "valeur": 101.94
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
    "valeur": 101.94
   },
   {

@@ -183,23 +183,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T13:30+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1587.7,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:35+00:00",
    "marche": "ETHEREUM",
    "nom": "Ethereum",
@@ -1084,6 +1067,21 @@
    "marche": "ETHEREUM",
    "nom": "Ethereum",
    "prix": 1554.3,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Stop trop loin du prix (plus de 3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1555.3,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -8046,6 +8044,10 @@
   },
   {
    "quand": "2026-12-04T18:20+00:00",
+   "valeur": 95.37
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
    "valeur": 95.37
   },
   {

@@ -163,27 +163,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T13:30+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.42255,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h.",
-    "Annonce importante trop proche : Employment Change (CAD).",
-    "Annonce importante trop proche : Unemployment Rate (CAD).",
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Emploi Canada 13h30 UTC + NFP US"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:35+00:00",
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
@@ -1098,6 +1077,21 @@
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
    "prix": 1.4217,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.42203,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -8060,6 +8054,10 @@
   },
   {
    "quand": "2026-12-04T18:20+00:00",
+   "valeur": 84.94
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
    "valeur": 84.94
   },
   {

@@ -669,24 +669,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T13:30+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3662.8,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:35+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1581,6 +1563,21 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3783.4,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3782.2,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -9708,10 +9705,14 @@
   {
    "quand": "2026-12-04T18:25+00:00",
    "valeur": 56.55
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "valeur": 56.48
   }
  ],
  "risque_trade": 5.0,
- "valeur": 56.55,
+ "valeur": 56.48,
  "news": "",
  "methode": "h4",
  "ratio": 2.0,

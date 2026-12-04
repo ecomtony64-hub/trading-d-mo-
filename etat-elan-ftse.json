@@ -122,21 +122,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T13:30+00:00",
-   "marche": "FTSE",
-   "nom": "FTSE 100 (Londres)",
-   "prix": 10998.7,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:35+00:00",
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
@@ -1003,6 +988,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 65.85 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "prix": 10976.3,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 65.86 € de garantie pour cette position."
    ],
    "alerte": null
   },
@@ -7973,6 +7973,10 @@
   },
   {
    "quand": "2026-12-04T18:20+00:00",
+   "valeur": 127.79
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
    "valeur": 127.79
   },
   {

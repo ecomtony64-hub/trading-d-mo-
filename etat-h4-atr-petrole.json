@@ -277,24 +277,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T13:30+00:00",
-   "marche": "PETROLE",
-   "nom": "Pétrole WTI",
-   "prix": 82.41,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:35+00:00",
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
@@ -1194,6 +1176,21 @@
    "marche": "PETROLE",
    "nom": "Pétrole WTI",
    "prix": 82.89,
+   "jour": "BAISSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "marche": "PETROLE",
+   "nom": "Pétrole WTI",
+   "prix": 82.91,
    "jour": "BAISSIER",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -8161,9 +8158,13 @@
   {
    "quand": "2026-12-04T18:25+00:00",
    "valeur": 66.33
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "valeur": 66.48
   }
  ],
- "valeur": 66.33,
+ "valeur": 66.48,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,

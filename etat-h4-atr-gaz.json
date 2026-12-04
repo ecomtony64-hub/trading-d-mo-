@@ -126,25 +126,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T13:30+00:00",
-   "marche": "GAZ",
-   "nom": "Gaz naturel",
-   "prix": 3.613,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h.",
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:35+00:00",
    "marche": "GAZ",
    "nom": "Gaz naturel",
@@ -1066,6 +1047,21 @@
    "marche": "GAZ",
    "nom": "Gaz naturel",
    "prix": 3.562,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "prix": 3.56,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -8028,6 +8024,10 @@
   },
   {
    "quand": "2026-12-04T18:20+00:00",
+   "valeur": 72.17
+  },
+  {
+   "quand": "2026-12-04T18:25+00:00",
    "valeur": 72.17
   },
   {
