@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 135.68,
+ "capital": 144.05,
  "positions": [
   {
    "marche": "FTSE",
@@ -21,16 +21,16 @@
    "marche": "FTSE",
    "nom": "FTSE 100 (Londres)",
    "sens": "ACHAT",
-   "entree": 10910.6,
-   "stop": 10874.5,
-   "objectif": 10982.7,
+   "entree": 10985.4,
+   "stop": 10947.4,
+   "objectif": 11061.5,
    "unites": 0.1,
-   "risque": 4.33,
-   "marge": 65.44,
+   "risque": 4.55,
+   "marge": 65.73,
    "reel": true,
-   "ouvert_le": "2026-12-03T14:55+00:00",
-   "t_entree": 1796308814,
-   "t_reel": 1796309733
+   "ouvert_le": "2026-12-04T09:35+00:00",
+   "t_entree": 1796376019,
+   "t_reel": 1796376942
   }
  ],
  "historique": [
@@ -132,24 +132,29 @@
    "ferme_le": "2026-12-03T14:35+00:00",
    "frais_nuit": 0.26,
    "resultat": -4.73
+  },
+  {
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "sens": "ACHAT",
+   "entree": 10910.6,
+   "stop": 10874.5,
+   "objectif": 10982.7,
+   "unites": 0.1,
+   "risque": 4.33,
+   "marge": 65.44,
+   "reel": true,
+   "ouvert_le": "2026-12-03T14:55+00:00",
+   "t_entree": 1796308814,
+   "t_reel": 1796309733,
+   "sortie": 10982.7,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-04T09:15+00:00",
+   "frais_nuit": 0.26,
+   "resultat": 8.37
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T04:40+00:00",
-   "marche": "FTSE",
-   "nom": "FTSE 100 (Londres)",
-   "prix": 10926.5,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T04:45+00:00",
    "marche": "FTSE",
@@ -1033,6 +1038,19 @@
    "raisons": [
     "Compte trop petit : le courtier demanderait 65.69 € de garantie pour cette position."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T09:35+00:00",
+   "marche": "FTSE",
+   "nom": "FTSE 100 (Londres)",
+   "prix": 10983.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7560,15 +7578,19 @@
   {
    "quand": "2026-12-04T09:30+00:00",
    "valeur": 149.61
+  },
+  {
+   "quand": "2026-12-04T09:35+00:00",
+   "valeur": 150.73
   }
  ],
- "valeur": 149.61,
+ "valeur": 150.73,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T09:30+00:00",
+ "mis_a_jour": "2026-12-04T09:35+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · FTSE 100 (Londres)",
  "regle": "FTSE 100 (Londres) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
