@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 82.72,
+ "capital": 90.79,
  "positions": [
-  {
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "sens": "ACHAT",
-   "entree": 0.84642,
-   "stop": 0.84259,
-   "objectif": 0.85408,
-   "unites": 1000,
-   "risque": 4.16,
-   "marge": 30.66,
-   "reel": true,
-   "ouvert_le": "2026-12-01T16:00+00:00",
-   "t_entree": 1796140804,
-   "t_reel": 1796140814
-  },
   {
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
@@ -110,24 +95,29 @@
    "ferme_le": "2026-11-30T09:55+00:00",
    "frais_nuit": 0.05,
    "resultat": -4.05
+  },
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.84642,
+   "stop": 0.84259,
+   "objectif": 0.85408,
+   "unites": 1000,
+   "risque": 4.16,
+   "marge": 30.66,
+   "reel": true,
+   "ouvert_le": "2026-12-01T16:00+00:00",
+   "t_entree": 1796140804,
+   "t_reel": 1796140814,
+   "sortie": 0.85408,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-04T08:55+00:00",
+   "frais_nuit": 0.23,
+   "resultat": 8.07
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T04:05+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.85161,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T04:10+00:00",
    "marche": "USDCHF",
@@ -1003,6 +993,21 @@
    "marche": "USDCHF",
    "nom": "Dollar / Franc suisse",
    "prix": 0.85318,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T09:00+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.85411,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -7510,15 +7515,19 @@
   {
    "quand": "2026-12-04T08:55+00:00",
    "valeur": 96.15
+  },
+  {
+   "quand": "2026-12-04T09:00+00:00",
+   "valeur": 98.13
   }
  ],
- "valeur": 96.15,
+ "valeur": 98.13,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T08:55+00:00",
+ "mis_a_jour": "2026-12-04T09:00+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Dollar / Franc suisse",
  "regle": "Dollar / Franc suisse seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
