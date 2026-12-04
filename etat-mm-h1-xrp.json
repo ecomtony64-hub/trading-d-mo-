@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 88.59,
+ "capital": 91.89,
  "positions": [
-  {
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "sens": "VENTE",
-   "entree": 0.8654,
-   "stop": 0.8908,
-   "objectif": 0.8144,
-   "unites": 70,
-   "risque": 1.65,
-   "marge": 28.01,
-   "reel": true,
-   "ouvert_le": "2026-12-03T22:05+00:00",
-   "t_entree": 1796335518,
-   "t_reel": 1796335535
-  },
   {
    "marche": "XRP",
    "nom": "XRP (Ripple)",
@@ -31,6 +16,21 @@
    "ouvert_le": "2026-12-04T02:10+00:00",
    "t_entree": 1796350212,
    "t_reel": 1796350228
+  },
+  {
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "sens": "VENTE",
+   "entree": 0.8115,
+   "stop": 0.8305,
+   "objectif": 0.7733,
+   "unites": 80,
+   "risque": 1.41,
+   "marge": 30.07,
+   "reel": true,
+   "ouvert_le": "2026-12-04T10:15+00:00",
+   "t_entree": 1796379322,
+   "t_reel": 1796379343
   }
  ],
  "historique": [
@@ -669,24 +669,29 @@
    "ferme_le": "2026-12-03T20:10+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.92
+  },
+  {
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "sens": "VENTE",
+   "entree": 0.8654,
+   "stop": 0.8908,
+   "objectif": 0.8144,
+   "unites": 70,
+   "risque": 1.65,
+   "marge": 28.01,
+   "reel": true,
+   "ouvert_le": "2026-12-03T22:05+00:00",
+   "t_entree": 1796335518,
+   "t_reel": 1796335535,
+   "sortie": 0.8144,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-04T10:10+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 3.3
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T05:20+00:00",
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "prix": 0.8402,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T05:25+00:00",
    "marche": "XRP",
@@ -1570,6 +1575,19 @@
    "raisons": [
     "Compte trop petit : le courtier demanderait 30.08 € de garantie pour cette position."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T10:15+00:00",
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "prix": 0.8122,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -8129,15 +8147,19 @@
   {
    "quand": "2026-12-04T10:10+00:00",
    "valeur": 94.73
+  },
+  {
+   "quand": "2026-12-04T10:15+00:00",
+   "valeur": 94.56
   }
  ],
- "valeur": 94.73,
+ "valeur": 94.56,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T10:10+00:00",
+ "mis_a_jour": "2026-12-04T10:15+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · XRP (Ripple)",
  "regle": "XRP (Ripple) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
