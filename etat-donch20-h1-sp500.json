@@ -36,25 +36,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-04T13:45+00:00",
-   "marche": "SP500",
-   "nom": "S&P 500 (États-Unis)",
-   "prix": 7406.0,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:50+00:00",
    "marche": "SP500",
    "nom": "S&P 500 (États-Unis)",
@@ -954,6 +935,21 @@
    "sens": null,
    "raisons": [
     "Trop de risque en jeu : 21.79 € avec ce trade (maximum 20 % du compte au total)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:40+00:00",
+   "marche": "SP500",
+   "nom": "S&P 500 (États-Unis)",
+   "prix": 7303.0,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Trop de risque en jeu : 21.81 € avec ce trade (maximum 20 % du compte au total)."
    ],
    "alerte": null
   }
@@ -7926,15 +7922,19 @@
   {
    "quand": "2026-12-04T18:35+00:00",
    "valeur": 98.02
+  },
+  {
+   "quand": "2026-12-04T18:40+00:00",
+   "valeur": 98.64
   }
  ],
- "valeur": 98.02,
+ "valeur": 98.64,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T18:35+00:00",
+ "mis_a_jour": "2026-12-04T18:40+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · S&P 500 (États-Unis)",
  "regle": "S&P 500 (États-Unis) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
