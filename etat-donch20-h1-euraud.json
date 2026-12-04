@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 99.24,
+ "capital": 97.12,
  "positions": [
   {
    "marche": "EURAUD",
    "nom": "Euro / Dollar australien",
    "sens": "ACHAT",
-   "entree": 1.64275,
-   "stop": 1.63943,
-   "objectif": 1.64941,
+   "entree": 1.6402,
+   "stop": 1.6367,
+   "objectif": 1.64721,
    "unites": 1000,
-   "risque": 2.03,
+   "risque": 2.13,
    "marge": 50.0,
    "reel": true,
-   "ouvert_le": "2026-12-04T06:00+00:00",
-   "t_entree": 1796364006,
-   "t_reel": 1796364019
+   "ouvert_le": "2026-12-04T06:45+00:00",
+   "t_entree": 1796366705,
+   "t_reel": 1796366718
   }
  ],
  "historique": [
@@ -138,24 +138,29 @@
    "ferme_le": "2026-12-03T14:30+00:00",
    "frais_nuit": 0.0,
    "resultat": -2.14
+  },
+  {
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "sens": "ACHAT",
+   "entree": 1.64275,
+   "stop": 1.63943,
+   "objectif": 1.64941,
+   "unites": 1000,
+   "risque": 2.03,
+   "marge": 50.0,
+   "reel": true,
+   "ouvert_le": "2026-12-04T06:00+00:00",
+   "t_entree": 1796364006,
+   "t_reel": 1796364019,
+   "sortie": 1.6392799999999998,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T06:40+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.12
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T01:45+00:00",
-   "marche": "EURAUD",
-   "nom": "Euro / Dollar australien",
-   "prix": 1.632,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T01:50+00:00",
    "marche": "EURAUD",
@@ -1037,6 +1042,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T06:45+00:00",
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "prix": 1.63983,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7424,15 +7442,19 @@
   {
    "quand": "2026-12-04T06:40+00:00",
    "valeur": 97.56
+  },
+  {
+   "quand": "2026-12-04T06:45+00:00",
+   "valeur": 96.89
   }
  ],
- "valeur": 97.56,
+ "valeur": 96.89,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T06:40+00:00",
+ "mis_a_jour": "2026-12-04T06:45+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Euro / Dollar australien",
  "regle": "Euro / Dollar australien seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
