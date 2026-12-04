@@ -185,21 +185,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T15:55+00:00",
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "prix": 174.014,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T16:00+00:00",
    "marche": "EURJPY",
    "nom": "Euro / Yen",
@@ -1074,6 +1059,21 @@
    "marche": "EURJPY",
    "nom": "Euro / Yen",
    "prix": 173.943,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T20:50+00:00",
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "prix": 173.979,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -8157,6 +8157,10 @@
   {
    "quand": "2026-12-04T20:45+00:00",
    "valeur": 101.62
+  },
+  {
+   "quand": "2026-12-04T20:50+00:00",
+   "valeur": 101.62
   }
  ],
  "valeur": 101.62,
@@ -8165,7 +8169,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T20:45+00:00",
+ "mis_a_jour": "2026-12-04T20:50+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Euro / Yen",
  "regle": "Euro / Yen seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
