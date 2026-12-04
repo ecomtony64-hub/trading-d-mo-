@@ -36,21 +36,6 @@
  "historique": [],
  "analyses": [
   {
-   "quand": "2026-12-04T10:40+00:00",
-   "marche": "SP500",
-   "nom": "S&P 500 (États-Unis)",
-   "prix": 7406.0,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T10:45+00:00",
    "marche": "SP500",
    "nom": "S&P 500 (États-Unis)",
@@ -993,6 +978,21 @@
    "sens": null,
    "raisons": [
     "Trop de risque en jeu : 21.41 € avec ce trade (maximum 20 % du compte au total)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T15:35+00:00",
+   "marche": "SP500",
+   "nom": "S&P 500 (États-Unis)",
+   "prix": 7309.5,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Trop de risque en jeu : 21.38 € avec ce trade (maximum 20 % du compte au total)."
    ],
    "alerte": null
   }
@@ -7813,15 +7813,19 @@
   {
    "quand": "2026-12-04T15:30+00:00",
    "valeur": 99.86
+  },
+  {
+   "quand": "2026-12-04T15:35+00:00",
+   "valeur": 99.85
   }
  ],
- "valeur": 99.86,
+ "valeur": 99.85,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T15:30+00:00",
+ "mis_a_jour": "2026-12-04T15:35+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · S&P 500 (États-Unis)",
  "regle": "S&P 500 (États-Unis) seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
