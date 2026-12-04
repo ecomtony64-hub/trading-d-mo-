@@ -162,19 +162,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T08:00+00:00",
-   "marche": "GBPAUD",
-   "nom": "Livre / Dollar australien",
-   "prix": 1.96717,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "TRADE",
-   "sens": "ACHAT",
-   "raisons": [],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T08:05+00:00",
    "marche": "GBPAUD",
    "nom": "Livre / Dollar australien",
@@ -1056,6 +1043,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 59.94 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T12:55+00:00",
+   "marche": "GBPAUD",
+   "nom": "Livre / Dollar australien",
+   "prix": 1.97007,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 59.95 € de garantie pour cette position."
    ],
    "alerte": null
   }
@@ -7748,15 +7750,19 @@
   {
    "quand": "2026-12-04T12:50+00:00",
    "valeur": 85.01
+  },
+  {
+   "quand": "2026-12-04T12:55+00:00",
+   "valeur": 84.82
   }
  ],
- "valeur": 85.01,
+ "valeur": 84.82,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T12:50+00:00",
+ "mis_a_jour": "2026-12-04T12:55+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Livre / Dollar australien (risque fort)",
  "regle": "Livre / Dollar australien seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
