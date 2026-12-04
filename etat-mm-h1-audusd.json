@@ -1,38 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 93.71,
- "positions": [
-  {
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "sens": "VENTE",
-   "entree": 0.65781,
-   "stop": 0.65893,
-   "objectif": 0.65558,
-   "unites": 1000,
-   "risque": 1.04,
-   "marge": 30.44,
-   "reel": true,
-   "ouvert_le": "2026-12-04T07:25+00:00",
-   "t_entree": 1796369010,
-   "t_reel": 1796369140
-  },
-  {
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "sens": "VENTE",
-   "entree": 0.65665,
-   "stop": 0.65812,
-   "objectif": 0.6537,
-   "unites": 1000,
-   "risque": 1.36,
-   "marge": 30.39,
-   "reel": true,
-   "ouvert_le": "2026-12-04T11:25+00:00",
-   "t_entree": 1796383412,
-   "t_reel": 1796383540
-  }
- ],
+ "capital": 88.23,
+ "positions": [],
  "historique": [
   {
    "marche": "AUDUSD",
@@ -631,24 +600,49 @@
    "ferme_le": "2026-12-04T07:23+00:00",
    "frais_nuit": 0.0,
    "resultat": 1.66
+  },
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "VENTE",
+   "entree": 0.65781,
+   "stop": 0.65893,
+   "objectif": 0.65558,
+   "unites": 1000,
+   "risque": 1.04,
+   "marge": 30.44,
+   "reel": true,
+   "ouvert_le": "2026-12-04T07:25+00:00",
+   "t_entree": 1796369010,
+   "t_reel": 1796369140,
+   "sortie": 0.6602038665771485,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T13:30+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.21
+  },
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "VENTE",
+   "entree": 0.65665,
+   "stop": 0.65812,
+   "objectif": 0.6537,
+   "unites": 1000,
+   "risque": 1.36,
+   "marge": 30.39,
+   "reel": true,
+   "ouvert_le": "2026-12-04T11:25+00:00",
+   "t_entree": 1796383412,
+   "t_reel": 1796383540,
+   "sortie": 0.6602038665771485,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T13:30+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -3.27
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T08:40+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.65854,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T08:45+00:00",
    "marche": "AUDUSD",
@@ -1560,6 +1554,24 @@
     "Annonce importante trop proche : Unemployment Rate (USD).",
     "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T13:35+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.65954,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
+    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
+    "Annonce importante trop proche : Unemployment Rate (USD).",
+    "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
    ],
    "alerte": null
   }
@@ -8284,15 +8296,19 @@
   {
    "quand": "2026-12-04T13:30+00:00",
    "valeur": 93.96
+  },
+  {
+   "quand": "2026-12-04T13:35+00:00",
+   "valeur": 88.23
   }
  ],
- "valeur": 93.96,
+ "valeur": 88.23,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T13:30+00:00",
+ "mis_a_jour": "2026-12-04T13:35+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar australien / Dollar",
  "regle": "Dollar australien / Dollar seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
