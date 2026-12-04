@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 79.32,
- "positions": [],
+ "positions": [
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3778.6,
+   "stop": 3744.7,
+   "objectif": 3846.5,
+   "unites": 0.05,
+   "risque": 1.57,
+   "marge": 8.71,
+   "reel": true,
+   "ouvert_le": "2026-12-04T16:20+00:00",
+   "t_entree": 1796400598,
+   "t_reel": 1796401202
+  }
+ ],
  "historique": [
   {
    "marche": "OR",
@@ -1018,21 +1034,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T11:25+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3672.2,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T11:30+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1976,6 +1977,19 @@
    "raisons": [
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T16:20+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3778.2,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -9991,16 +10005,20 @@
   {
    "quand": "2026-12-04T16:15+00:00",
    "valeur": 79.32
+  },
+  {
+   "quand": "2026-12-04T16:20+00:00",
+   "valeur": 79.3
   }
  ],
  "risque_trade": 2.0,
- "valeur": 79.32,
+ "valeur": 79.3,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T16:15+00:00",
+ "mis_a_jour": "2026-12-04T16:20+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Élan 24 h (risque fort) (normal)",
  "regle": "Or seulement. Le prix a bougé de plus de 0,3 % en 24 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 2 % du compte par trade ; 4 trades ouverts au plus"
