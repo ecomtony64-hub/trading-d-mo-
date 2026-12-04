@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 91.37,
+ "capital": 93.32,
  "positions": [
-  {
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "sens": "VENTE",
-   "entree": 0.54067,
-   "stop": 0.54173,
-   "objectif": 0.53854,
-   "unites": 1000,
-   "risque": 0.98,
-   "marge": 24.97,
-   "reel": true,
-   "ouvert_le": "2026-12-03T02:20+00:00",
-   "t_entree": 1796264369,
-   "t_reel": 1796264424
-  },
   {
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
@@ -46,6 +31,21 @@
    "ouvert_le": "2026-12-04T02:05+00:00",
    "t_entree": 1796349814,
    "t_reel": 1796349923
+  },
+  {
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "sens": "VENTE",
+   "entree": 0.53819,
+   "stop": 0.53909,
+   "objectif": 0.5364,
+   "unites": 1000,
+   "risque": 0.83,
+   "marge": 24.89,
+   "reel": true,
+   "ouvert_le": "2026-12-04T06:35+00:00",
+   "t_entree": 1796366009,
+   "t_reel": 1796366122
   }
  ],
  "historique": [
@@ -567,24 +567,29 @@
    "ferme_le": "2026-12-04T00:15+00:00",
    "frais_nuit": 0.02,
    "resultat": 1.83
+  },
+  {
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "sens": "VENTE",
+   "entree": 0.54067,
+   "stop": 0.54173,
+   "objectif": 0.53854,
+   "unites": 1000,
+   "risque": 0.98,
+   "marge": 24.97,
+   "reel": true,
+   "ouvert_le": "2026-12-03T02:20+00:00",
+   "t_entree": 1796264369,
+   "t_reel": 1796264424,
+   "sortie": 0.53854,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-04T06:30+00:00",
+   "frais_nuit": 0.02,
+   "resultat": 1.95
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T01:35+00:00",
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "prix": 0.53914,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T01:40+00:00",
    "marche": "NZDUSD",
@@ -1467,6 +1472,19 @@
    "raisons": [
     "Compte trop petit : le courtier demanderait 24.9 € de garantie pour cette position."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T06:35+00:00",
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "prix": 0.53824,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7846,15 +7864,19 @@
   {
    "quand": "2026-12-04T06:30+00:00",
    "valeur": 94.96
+  },
+  {
+   "quand": "2026-12-04T06:35+00:00",
+   "valeur": 95.2
   }
  ],
- "valeur": 94.96,
+ "valeur": 95.2,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T06:30+00:00",
+ "mis_a_jour": "2026-12-04T06:35+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar néo-zélandais / Dollar",
  "regle": "Dollar néo-zélandais / Dollar seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
