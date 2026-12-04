@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 98.49,
- "positions": [],
+ "positions": [
+  {
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "sens": "ACHAT",
+   "entree": 1.64783,
+   "stop": 1.64342,
+   "objectif": 1.65667,
+   "unites": 1000,
+   "risque": 2.68,
+   "marge": 50.0,
+   "reel": true,
+   "ouvert_le": "2026-12-04T10:00+00:00",
+   "t_entree": 1796378412,
+   "t_reel": 1796378439
+  }
+ ],
  "historique": [
   {
    "marche": "EURAUD",
@@ -85,21 +101,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T05:05+00:00",
-   "marche": "EURAUD",
-   "nom": "Euro / Dollar australien",
-   "prix": 1.63771,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T05:10+00:00",
    "marche": "EURAUD",
@@ -983,6 +984,19 @@
    "raisons": [
     "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T10:00+00:00",
+   "marche": "EURAUD",
+   "nom": "Euro / Dollar australien",
+   "prix": 1.64746,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7530,15 +7544,19 @@
   {
    "quand": "2026-12-04T09:55+00:00",
    "valeur": 98.49
+  },
+  {
+   "quand": "2026-12-04T10:00+00:00",
+   "valeur": 98.27
   }
  ],
- "valeur": 98.49,
+ "valeur": 98.27,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T09:55+00:00",
+ "mis_a_jour": "2026-12-04T10:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Euro / Dollar australien",
  "regle": "Euro / Dollar australien seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

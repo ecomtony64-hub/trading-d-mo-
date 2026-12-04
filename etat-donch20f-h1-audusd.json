@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 95.07,
- "positions": [],
+ "positions": [
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "VENTE",
+   "entree": 0.65596,
+   "stop": 0.6574,
+   "objectif": 0.65308,
+   "unites": 1000,
+   "risque": 1.33,
+   "marge": 30.34,
+   "reel": true,
+   "ouvert_le": "2026-12-04T10:00+00:00",
+   "t_entree": 1796378371,
+   "t_reel": 1796378438
+  }
+ ],
  "historique": [
   {
    "marche": "AUDUSD",
@@ -245,19 +261,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T05:05+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.6605,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "TRADE",
-   "sens": "VENTE",
-   "raisons": [],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T05:10+00:00",
    "marche": "AUDUSD",
@@ -1160,6 +1163,19 @@
    "raisons": [
     "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T10:00+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.656,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7707,15 +7723,19 @@
   {
    "quand": "2026-12-04T09:55+00:00",
    "valeur": 95.07
+  },
+  {
+   "quand": "2026-12-04T10:00+00:00",
+   "valeur": 94.9
   }
  ],
- "valeur": 95.07,
+ "valeur": 94.9,
  "news": "",
  "methode": "c:donch20f-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T09:55+00:00",
+ "mis_a_jour": "2026-12-04T10:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Dollar australien / Dollar",
  "regle": "Dollar australien / Dollar seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
