@@ -56,21 +56,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T04:35+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.5775,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T04:40+00:00",
    "marche": "CUIVRE",
    "nom": "Cuivre",
@@ -945,6 +930,21 @@
    "marche": "CUIVRE",
    "nom": "Cuivre",
    "prix": 5.5675,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T09:30+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.573,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -7476,15 +7476,19 @@
   {
    "quand": "2026-12-04T09:25+00:00",
    "valeur": 95.05
+  },
+  {
+   "quand": "2026-12-04T09:30+00:00",
+   "valeur": 94.44
   }
  ],
- "valeur": 95.05,
+ "valeur": 94.44,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T09:25+00:00",
+ "mis_a_jour": "2026-12-04T09:30+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Cuivre",
  "regle": "Cuivre seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
