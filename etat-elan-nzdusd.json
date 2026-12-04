@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 92.23,
+ "capital": 93.97,
  "positions": [
-  {
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "sens": "VENTE",
-   "entree": 0.53964,
-   "stop": 0.54058,
-   "objectif": 0.53776,
-   "unites": 1000,
-   "risque": 0.87,
-   "marge": 24.93,
-   "reel": true,
-   "ouvert_le": "2026-12-03T22:05+00:00",
-   "t_entree": 1796335409,
-   "t_reel": 1796335506
-  },
   {
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
@@ -326,22 +311,29 @@
    "ferme_le": "2026-12-04T06:30+00:00",
    "frais_nuit": 0.02,
    "resultat": 1.95
+  },
+  {
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "sens": "VENTE",
+   "entree": 0.53964,
+   "stop": 0.54058,
+   "objectif": 0.53776,
+   "unites": 1000,
+   "risque": 0.87,
+   "marge": 24.93,
+   "reel": true,
+   "ouvert_le": "2026-12-03T22:05+00:00",
+   "t_entree": 1796335409,
+   "t_reel": 1796335506,
+   "sortie": 0.53776,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-04T07:25+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 1.74
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T02:35+00:00",
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "prix": 0.53903,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "TRADE",
-   "sens": "VENTE",
-   "raisons": [],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T02:40+00:00",
    "marche": "NZDUSD",
@@ -1251,6 +1243,21 @@
   },
   {
    "quand": "2026-12-04T07:25+00:00",
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "prix": 0.53758,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T07:30+00:00",
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
    "prix": 0.53758,
@@ -7689,15 +7696,19 @@
   {
    "quand": "2026-12-04T07:25+00:00",
    "valeur": 95.45
+  },
+  {
+   "quand": "2026-12-04T07:30+00:00",
+   "valeur": 95.47
   }
  ],
- "valeur": 95.45,
+ "valeur": 95.47,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T07:25+00:00",
+ "mis_a_jour": "2026-12-04T07:30+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar néo-zélandais / Dollar (risque fort)",
  "regle": "Dollar néo-zélandais / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
