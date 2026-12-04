@@ -62,21 +62,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T09:10+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3666.8,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure de la nuit asiatique à l'ouverture de Londres (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T09:15+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1037,6 +1022,23 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3730.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure de la nuit asiatique à l'ouverture de Londres (attendu).",
+    "Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min",
+    "Déjà 1 trade(s) ouvert(s) sur ce compte."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T14:05+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3732.9,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -6082,16 +6084,20 @@
   {
    "quand": "2026-12-04T14:00+00:00",
    "valeur": 97.46
+  },
+  {
+   "quand": "2026-12-04T14:05+00:00",
+   "valeur": 97.29
   }
  ],
  "mois": "2026-12",
- "valeur": 97.46,
+ "valeur": 97.29,
  "news": "",
  "methode": "b:londres:5",
  "ratio": 0.2,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T14:00+00:00",
+ "mis_a_jour": "2026-12-04T14:05+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Bot Londres 5/1 (podium 89 %)",
  "regle": "Or seulement. Entre 8 h et 10 h UTC, suit le prix s'il sort du haut ou du bas de la nuit (0-7 h) ; stop 5 fois l'agitation, objectif 1 fois ; risque 7 € max par trade, perte max 90 € par mois (on garde toujours 10 €), 100 € remis chaque mois ; 1 trade à la fois",
