@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 83.17,
+ "capital": 80.52,
  "positions": [
   {
    "marche": "CUIVRE",
    "nom": "Cuivre",
    "sens": "VENTE",
-   "entree": 5.5242,
-   "stop": 5.5694,
-   "objectif": 5.4339,
+   "entree": 5.5663,
+   "stop": 5.6158,
+   "objectif": 5.4672,
    "unites": 60,
-   "risque": 2.51,
-   "marge": 30.66,
+   "risque": 2.75,
+   "marge": 30.91,
    "reel": true,
-   "ouvert_le": "2026-12-04T06:05+00:00",
-   "t_entree": 1796363707,
-   "t_reel": 1796364319
+   "ouvert_le": "2026-12-04T08:55+00:00",
+   "t_entree": 1796373921,
+   "t_reel": 1796374537
   }
  ],
  "historique": [
@@ -198,25 +198,29 @@
    "ferme_le": "2026-12-04T05:50+00:00",
    "frais_nuit": 0.0,
    "resultat": 4.54
+  },
+  {
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "sens": "VENTE",
+   "entree": 5.5242,
+   "stop": 5.5694,
+   "objectif": 5.4339,
+   "unites": 60,
+   "risque": 2.51,
+   "marge": 30.66,
+   "reel": true,
+   "ouvert_le": "2026-12-04T06:05+00:00",
+   "t_entree": 1796363707,
+   "t_reel": 1796364319,
+   "sortie": 5.5719,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T08:40+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -2.65
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T04:00+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.5885,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T04:05+00:00",
    "marche": "CUIVRE",
@@ -1111,6 +1115,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T08:55+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.5675,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7606,15 +7623,19 @@
   {
    "quand": "2026-12-04T08:50+00:00",
    "valeur": 81.32
+  },
+  {
+   "quand": "2026-12-04T08:55+00:00",
+   "valeur": 80.18
   }
  ],
- "valeur": 81.32,
+ "valeur": 80.18,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T08:50+00:00",
+ "mis_a_jour": "2026-12-04T08:55+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Cuivre",
  "regle": "Cuivre seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
