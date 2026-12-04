@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-04T12:10+00:00",
    "t_entree": 1796386210,
    "t_reel": 1796386230
+  },
+  {
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "sens": "ACHAT",
+   "entree": 0.83378,
+   "stop": 0.83209,
+   "objectif": 0.83716,
+   "unites": 1000,
+   "risque": 2.03,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-04T16:15+00:00",
+   "t_entree": 1796400906,
+   "t_reel": 1796400919
   }
  ],
  "historique": [
@@ -138,21 +153,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T11:20+00:00",
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "prix": 0.83462,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T11:25+00:00",
    "marche": "EURGBP",
@@ -1034,6 +1034,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T16:15+00:00",
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "prix": 0.83359,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "HAUSSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7885,15 +7898,19 @@
   {
    "quand": "2026-12-04T16:10+00:00",
    "valeur": 86.36
+  },
+  {
+   "quand": "2026-12-04T16:15+00:00",
+   "valeur": 86.05
   }
  ],
- "valeur": 86.36,
+ "valeur": 86.05,
  "news": "",
  "methode": "h4_atr",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T16:10+00:00",
+ "mis_a_jour": "2026-12-04T16:15+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Euro / Livre",
  "regle": "Euro / Livre seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
