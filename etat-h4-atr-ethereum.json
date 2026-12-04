@@ -183,21 +183,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T01:26+00:00",
-   "marche": "ETHEREUM",
-   "nom": "Ethereum",
-   "prix": 1607.9,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Stop trop loin du prix (plus de 3 %)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T01:30+00:00",
    "marche": "ETHEREUM",
    "nom": "Ethereum",
@@ -1072,6 +1057,21 @@
    "marche": "ETHEREUM",
    "nom": "Ethereum",
    "prix": 1551.7,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Stop trop loin du prix (plus de 3 %)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T06:25+00:00",
+   "marche": "ETHEREUM",
+   "nom": "Ethereum",
+   "prix": 1551.6,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -7451,6 +7451,10 @@
   {
    "quand": "2026-12-04T06:20+00:00",
    "valeur": 95.37
+  },
+  {
+   "quand": "2026-12-04T06:25+00:00",
+   "valeur": 95.37
   }
  ],
  "valeur": 95.37,
@@ -7459,7 +7463,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T06:20+00:00",
+ "mis_a_jour": "2026-12-04T06:25+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Ethereum",
  "regle": "Ethereum seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
