@@ -1,23 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 84.23,
- "positions": [
-  {
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "sens": "ACHAT",
-   "entree": 0.83495,
-   "stop": 0.83424,
-   "objectif": 0.83636,
-   "unites": 1000,
-   "risque": 0.84,
-   "marge": 33.33,
-   "reel": true,
-   "ouvert_le": "2026-12-04T11:05+00:00",
-   "t_entree": 1796382309,
-   "t_reel": 1796382341
-  }
- ],
+ "capital": 83.29,
+ "positions": [],
  "historique": [
   {
    "marche": "EURGBP",
@@ -435,24 +419,29 @@
    "ferme_le": "2026-12-04T11:00+00:00",
    "frais_nuit": 0.0,
    "resultat": -0.98
+  },
+  {
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "sens": "ACHAT",
+   "entree": 0.83495,
+   "stop": 0.83424,
+   "objectif": 0.83636,
+   "unites": 1000,
+   "risque": 0.84,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-04T11:05+00:00",
+   "t_entree": 1796382309,
+   "t_reel": 1796382341,
+   "sortie": 0.8341649999999999,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T12:05+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -0.94
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T07:10+00:00",
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "prix": 0.83471,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T07:15+00:00",
    "marche": "EURGBP",
@@ -1329,6 +1318,21 @@
    "sens": null,
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T12:10+00:00",
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "prix": 0.8342,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
    "alerte": null
   }
@@ -7981,15 +7985,19 @@
   {
    "quand": "2026-12-04T12:05+00:00",
    "valeur": 83.74
+  },
+  {
+   "quand": "2026-12-04T12:10+00:00",
+   "valeur": 83.29
   }
  ],
- "valeur": 83.74,
+ "valeur": 83.29,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T12:05+00:00",
+ "mis_a_jour": "2026-12-04T12:10+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro / Livre",
  "regle": "Euro / Livre seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
