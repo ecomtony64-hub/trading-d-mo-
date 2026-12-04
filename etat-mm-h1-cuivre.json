@@ -277,21 +277,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-03T20:15+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.6955,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 31.59 € de garantie pour cette position."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-03T20:20+00:00",
    "marche": "CUIVRE",
    "nom": "Cuivre",
@@ -1173,6 +1158,21 @@
    "sens": null,
    "raisons": [
     "Compte trop petit : le courtier demanderait 31.58 € de garantie pour cette position."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T01:15+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.6885,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 31.57 € de garantie pour cette position."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
@@ -7293,15 +7293,19 @@
   {
    "quand": "2026-12-04T01:10+00:00",
    "valeur": 91.17
+  },
+  {
+   "quand": "2026-12-04T01:15+00:00",
+   "valeur": 91.23
   }
  ],
- "valeur": 91.17,
+ "valeur": 91.23,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T01:10+00:00",
+ "mis_a_jour": "2026-12-04T01:15+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Cuivre",
  "regle": "Cuivre seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
