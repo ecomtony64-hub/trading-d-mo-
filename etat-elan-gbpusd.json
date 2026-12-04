@@ -324,25 +324,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T13:50+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.29933,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:55+00:00",
    "marche": "GBPUSD",
    "nom": "Livre / Dollar",
@@ -1231,6 +1212,21 @@
    "marche": "GBPUSD",
    "nom": "Livre / Dollar",
    "prix": 1.29936,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:45+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.29944,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -8214,6 +8210,10 @@
   {
    "quand": "2026-12-04T18:40+00:00",
    "valeur": 94.89
+  },
+  {
+   "quand": "2026-12-04T18:45+00:00",
+   "valeur": 94.89
   }
  ],
  "valeur": 94.89,
@@ -8222,7 +8222,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T18:40+00:00",
+ "mis_a_jour": "2026-12-04T18:45+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Livre / Dollar (risque fort)",
  "regle": "Livre / Dollar seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
