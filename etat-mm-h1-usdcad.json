@@ -1,38 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 92.19,
- "positions": [
-  {
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "sens": "ACHAT",
-   "entree": 1.42632,
-   "stop": 1.4236,
-   "objectif": 1.43176,
-   "unites": 1000,
-   "risque": 1.76,
-   "marge": 30.82,
-   "reel": true,
-   "ouvert_le": "2026-12-03T17:15+00:00",
-   "t_entree": 1796318106,
-   "t_reel": 1796318132
-  },
-  {
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "sens": "ACHAT",
-   "entree": 1.42732,
-   "stop": 1.4247,
-   "objectif": 1.43256,
-   "unites": 1000,
-   "risque": 1.7,
-   "marge": 30.82,
-   "reel": true,
-   "ouvert_le": "2026-12-03T21:15+00:00",
-   "t_entree": 1796332506,
-   "t_reel": 1796332533
-  }
- ],
+ "capital": 85.42,
+ "positions": [],
  "historique": [
   {
    "marche": "USDCAD",
@@ -332,24 +301,49 @@
    "ferme_le": "2026-12-03T16:50+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.69
+  },
+  {
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "sens": "ACHAT",
+   "entree": 1.42632,
+   "stop": 1.4236,
+   "objectif": 1.43176,
+   "unites": 1000,
+   "risque": 1.76,
+   "marge": 30.82,
+   "reel": true,
+   "ouvert_le": "2026-12-03T17:15+00:00",
+   "t_entree": 1796318106,
+   "t_reel": 1796318132,
+   "sortie": 1.421679990196228,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T13:30+00:00",
+   "frais_nuit": 0.05,
+   "resultat": -3.06
+  },
+  {
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "sens": "ACHAT",
+   "entree": 1.42732,
+   "stop": 1.4247,
+   "objectif": 1.43256,
+   "unites": 1000,
+   "risque": 1.7,
+   "marge": 30.82,
+   "reel": true,
+   "ouvert_le": "2026-12-03T21:15+00:00",
+   "t_entree": 1796332506,
+   "t_reel": 1796332533,
+   "sortie": 1.421679990196228,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T13:30+00:00",
+   "frais_nuit": 0.05,
+   "resultat": -3.71
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T08:35+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.42639,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T08:40+00:00",
    "marche": "USDCAD",
@@ -1269,6 +1263,27 @@
     "Emploi Canada 13h30 UTC + NFP US"
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T13:30+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.42255,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette.",
+    "Annonce importante trop proche : Employment Change (CAD).",
+    "Annonce importante trop proche : Unemployment Rate (CAD).",
+    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
+    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
+    "Annonce importante trop proche : Unemployment Rate (USD).",
+    "Emploi Canada 13h30 UTC + NFP US"
+   ],
+   "alerte": null
   }
  ],
  "courbe": [
@@ -7987,15 +8002,19 @@
   {
    "quand": "2026-12-04T13:25+00:00",
    "valeur": 91.7
+  },
+  {
+   "quand": "2026-12-04T13:30+00:00",
+   "valeur": 85.42
   }
  ],
- "valeur": 91.7,
+ "valeur": 85.42,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T13:25+00:00",
+ "mis_a_jour": "2026-12-04T13:30+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar / Dollar canadien",
  "regle": "Dollar / Dollar canadien seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

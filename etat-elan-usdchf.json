@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 87.83,
+ "capital": 84.75,
  "positions": [
   {
    "marche": "USDCHF",
@@ -16,21 +16,6 @@
    "ouvert_le": "2026-12-03T22:05+00:00",
    "t_entree": 1796335505,
    "t_reel": 1796335507
-  },
-  {
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "sens": "ACHAT",
-   "entree": 0.85305,
-   "stop": 0.85139,
-   "objectif": 0.85637,
-   "unites": 1000,
-   "risque": 1.8,
-   "marge": 30.85,
-   "reel": true,
-   "ouvert_le": "2026-12-04T07:35+00:00",
-   "t_entree": 1796369708,
-   "t_reel": 1796369709
   }
  ],
  "historique": [
@@ -413,24 +398,29 @@
    "ferme_le": "2026-12-03T22:00+00:00",
    "frais_nuit": 0.05,
    "resultat": -2.75
+  },
+  {
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "sens": "ACHAT",
+   "entree": 0.85305,
+   "stop": 0.85139,
+   "objectif": 0.85637,
+   "unites": 1000,
+   "risque": 1.8,
+   "marge": 30.85,
+   "reel": true,
+   "ouvert_le": "2026-12-04T07:35+00:00",
+   "t_entree": 1796369708,
+   "t_reel": 1796369709,
+   "sortie": 0.8502100275993347,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T13:30+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -3.08
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T08:35+00:00",
-   "marche": "USDCHF",
-   "nom": "Dollar / Franc suisse",
-   "prix": 0.85268,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T08:40+00:00",
    "marche": "USDCHF",
@@ -1333,6 +1323,25 @@
     "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T13:30+00:00",
+   "marche": "USDCHF",
+   "nom": "Dollar / Franc suisse",
+   "prix": 0.84994,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
+    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
+    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
+    "Annonce importante trop proche : Unemployment Rate (USD).",
+    "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
+   ],
+   "alerte": null
   }
  ],
  "courbe": [
@@ -8051,15 +8060,19 @@
   {
    "quand": "2026-12-04T13:25+00:00",
    "valeur": 91.29
+  },
+  {
+   "quand": "2026-12-04T13:30+00:00",
+   "valeur": 82.95
   }
  ],
- "valeur": 91.29,
+ "valeur": 82.95,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T13:25+00:00",
+ "mis_a_jour": "2026-12-04T13:30+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar / Franc suisse (risque fort)",
  "regle": "Dollar / Franc suisse seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
