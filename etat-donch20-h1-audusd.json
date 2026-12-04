@@ -266,21 +266,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T15:15+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.65894,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T15:20+00:00",
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
@@ -1167,6 +1152,22 @@
   },
   {
    "quand": "2026-12-04T20:05+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.65837,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu).",
+    "NFP US très faible (-6 000 emplois) = dollar faible, contre la tendance baissière"
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T20:10+00:00",
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
    "prix": 0.65837,
@@ -8222,6 +8223,10 @@
   {
    "quand": "2026-12-04T20:05+00:00",
    "valeur": 98.85
+  },
+  {
+   "quand": "2026-12-04T20:10+00:00",
+   "valeur": 98.85
   }
  ],
  "valeur": 98.85,
@@ -8230,7 +8235,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T20:05+00:00",
+ "mis_a_jour": "2026-12-04T20:10+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Dollar australien / Dollar",
  "regle": "Dollar australien / Dollar seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
