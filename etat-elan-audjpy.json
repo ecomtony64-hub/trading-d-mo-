@@ -16,6 +16,21 @@
    "ouvert_le": "2026-12-04T09:00+00:00",
    "t_entree": 1796374814,
    "t_reel": 1796374814
+  },
+  {
+   "marche": "AUDJPY",
+   "nom": "Dollar australien / Yen",
+   "sens": "VENTE",
+   "entree": 105.783,
+   "stop": 106.156,
+   "objectif": 105.036,
+   "unites": 1000,
+   "risque": 2.15,
+   "marge": 30.41,
+   "reel": true,
+   "ouvert_le": "2026-12-04T13:05+00:00",
+   "t_entree": 1796389512,
+   "t_reel": 1796389512
   }
  ],
  "historique": [
@@ -400,21 +415,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T08:10+00:00",
-   "marche": "AUDJPY",
-   "nom": "Dollar australien / Yen",
-   "prix": 105.814,
-   "jour": "HAUSSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T08:15+00:00",
    "marche": "AUDJPY",
@@ -1322,6 +1322,19 @@
     "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %).",
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T13:05+00:00",
+   "marche": "AUDJPY",
+   "nom": "Dollar australien / Yen",
+   "prix": 105.788,
+   "jour": "HAUSSIER",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -8021,15 +8034,19 @@
   {
    "quand": "2026-12-04T13:00+00:00",
    "valeur": 109.31
+  },
+  {
+   "quand": "2026-12-04T13:05+00:00",
+   "valeur": 109.37
   }
  ],
- "valeur": 109.31,
+ "valeur": 109.37,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T13:00+00:00",
+ "mis_a_jour": "2026-12-04T13:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar australien / Yen (risque fort)",
  "regle": "Dollar australien / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"

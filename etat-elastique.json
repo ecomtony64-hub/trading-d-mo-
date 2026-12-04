@@ -234,36 +234,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T10:40+00:00",
-   "marche": "EURUSD",
-   "nom": "Euro / Dollar",
-   "prix": 1.0798,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 33.33 € de garantie pour cette position."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
-   "quand": "2026-12-04T10:40+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3668.1,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T10:45+00:00",
    "marche": "EURUSD",
    "nom": "Euro / Dollar",
@@ -1129,6 +1099,43 @@
    "marche": "OR",
    "nom": "Or",
    "prix": 3674.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'est pas trop éloigné de sa moyenne de 20 jours.",
+    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
+    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
+    "Annonce importante trop proche : Unemployment Rate (USD).",
+    "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T13:05+00:00",
+   "marche": "EURUSD",
+   "nom": "Euro / Dollar",
+   "prix": 1.0805,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
+    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
+    "Annonce importante trop proche : Unemployment Rate (USD).",
+    "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T13:05+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3676.0,
    "jour": "RANGE",
    "h4": "HAUSSIER",
    "h1": "BAISSIER",
@@ -10968,6 +10975,10 @@
   {
    "quand": "2026-12-04T13:00+00:00",
    "valeur": 97.4
+  },
+  {
+   "quand": "2026-12-04T13:05+00:00",
+   "valeur": 97.4
   }
  ],
  "valeur": 97.4,
@@ -10976,7 +10987,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T13:00+00:00",
+ "mis_a_jour": "2026-12-04T13:05+00:00",
  "erreur_calendrier": null,
  "nom": "Élastique jour",
  "regle": "Contre-pied quand le prix est très loin de sa moyenne de 20 jours, objectif 2 fois le risque"
