@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 82.97,
- "positions": [],
+ "positions": [
+  {
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "sens": "ACHAT",
+   "entree": 0.83416,
+   "stop": 0.8334,
+   "objectif": 0.83566,
+   "unites": 1000,
+   "risque": 0.9,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-04T01:55+00:00",
+   "t_entree": 1796349305,
+   "t_reel": 1796349324
+  }
+ ],
  "historique": [
   {
    "marche": "EURGBP",
@@ -342,21 +358,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T21:00+00:00",
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "prix": 0.83392,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T21:05+00:00",
    "marche": "EURGBP",
@@ -1242,6 +1243,19 @@
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T01:55+00:00",
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "prix": 0.83397,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7397,15 +7411,19 @@
   {
    "quand": "2026-12-04T01:50+00:00",
    "valeur": 82.97
+  },
+  {
+   "quand": "2026-12-04T01:55+00:00",
+   "valeur": 82.74
   }
  ],
- "valeur": 82.97,
+ "valeur": 82.74,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T01:50+00:00",
+ "mis_a_jour": "2026-12-04T01:55+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro / Livre",
  "regle": "Euro / Livre seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

@@ -1,22 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 90.32,
+ "capital": 88.23,
  "positions": [
-  {
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "sens": "VENTE",
-   "entree": 173.811,
-   "stop": 174.156,
-   "objectif": 173.12,
-   "unites": 1000,
-   "risque": 1.99,
-   "marge": 33.33,
-   "reel": true,
-   "ouvert_le": "2026-12-03T15:25+00:00",
-   "t_entree": 1796311506,
-   "t_reel": 1796311534
-  },
   {
    "marche": "EURJPY",
    "nom": "Euro / Yen",
@@ -390,25 +375,29 @@
    "ferme_le": "2026-12-03T16:00+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.58
+  },
+  {
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "sens": "VENTE",
+   "entree": 173.811,
+   "stop": 174.156,
+   "objectif": 173.12,
+   "unites": 1000,
+   "risque": 1.99,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-03T15:25+00:00",
+   "t_entree": 1796311506,
+   "t_reel": 1796311534,
+   "sortie": 174.166,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T01:50+00:00",
+   "frais_nuit": 0.05,
+   "resultat": -2.09
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T21:00+00:00",
-   "marche": "EURJPY",
-   "nom": "Euro / Yen",
-   "prix": 173.952,
-   "jour": "RANGE",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette.",
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-03T21:05+00:00",
    "marche": "EURJPY",
@@ -1312,6 +1301,21 @@
    "prix": 174.113,
    "jour": "HAUSSIER",
    "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T01:55+00:00",
+   "marche": "EURJPY",
+   "nom": "Euro / Yen",
+   "prix": 174.123,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
    "h1": "RANGE",
    "verdict": "PAS DE TRADE",
    "sens": null,
@@ -7473,15 +7477,19 @@
   {
    "quand": "2026-12-04T01:50+00:00",
    "valeur": 86.84
+  },
+  {
+   "quand": "2026-12-04T01:55+00:00",
+   "valeur": 86.59
   }
  ],
- "valeur": 86.84,
+ "valeur": 86.59,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T01:50+00:00",
+ "mis_a_jour": "2026-12-04T01:55+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Euro / Yen",
  "regle": "Euro / Yen seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
