@@ -621,21 +621,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T08:05+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3654.6,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T08:10+00:00",
    "marche": "OR",
    "nom": "Or",
@@ -1519,6 +1504,25 @@
    "sens": null,
    "raisons": [
     "Les moyennes du graphique d'1 h ne donnent pas de direction nette.",
+    "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T13:00+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3674.5,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette.",
+    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
+    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
+    "Annonce importante trop proche : Unemployment Rate (USD).",
     "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
@@ -9376,6 +9380,10 @@
   {
    "quand": "2026-12-04T12:55+00:00",
    "valeur": 55.24
+  },
+  {
+   "quand": "2026-12-04T13:00+00:00",
+   "valeur": 55.24
   }
  ],
  "risque_trade": 10.0,
@@ -9385,7 +9393,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T12:55+00:00",
+ "mis_a_jour": "2026-12-04T13:00+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Moyennes 1 h (risque fort) (risque max)",
  "regle": "Or seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
