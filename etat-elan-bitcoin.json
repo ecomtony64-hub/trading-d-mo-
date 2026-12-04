@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 96.38,
+ "capital": 98.89,
  "positions": [
   {
    "marche": "BITCOIN",
@@ -31,21 +31,6 @@
    "ouvert_le": "2026-12-04T10:30+00:00",
    "t_entree": 1796380223,
    "t_reel": 1796380225
-  },
-  {
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "sens": "VENTE",
-   "entree": 51530.0,
-   "stop": 52891.0,
-   "objectif": 48809.0,
-   "unites": 0.001,
-   "risque": 1.26,
-   "marge": 23.8,
-   "reel": true,
-   "ouvert_le": "2026-12-04T14:35+00:00",
-   "t_entree": 1796394918,
-   "t_reel": 1796394921
   },
   {
    "marche": "BITCOIN",
@@ -662,24 +647,29 @@
    "ferme_le": "2026-12-04T10:25+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.2
+  },
+  {
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "sens": "VENTE",
+   "entree": 51530.0,
+   "stop": 52891.0,
+   "objectif": 48809.0,
+   "unites": 0.001,
+   "risque": 1.26,
+   "marge": 23.8,
+   "reel": true,
+   "ouvert_le": "2026-12-04T14:35+00:00",
+   "t_entree": 1796394918,
+   "t_reel": 1796394921,
+   "sortie": 48809.0,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-04T19:45+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 2.51
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T14:55+00:00",
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "prix": 51449.0,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T15:00+00:00",
    "marche": "BITCOIN",
@@ -1553,6 +1543,21 @@
    "marche": "BITCOIN",
    "nom": "Bitcoin",
    "prix": 49112.0,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T19:50+00:00",
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "prix": 48748.0,
    "jour": "RANGE",
    "h4": "BAISSIER",
    "h1": "BAISSIER",
@@ -8584,15 +8589,19 @@
   {
    "quand": "2026-12-04T19:45+00:00",
    "valeur": 103.5
+  },
+  {
+   "quand": "2026-12-04T19:50+00:00",
+   "valeur": 104.83
   }
  ],
- "valeur": 103.5,
+ "valeur": 104.83,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T19:45+00:00",
+ "mis_a_jour": "2026-12-04T19:50+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Bitcoin (risque fort)",
  "regle": "Bitcoin seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
