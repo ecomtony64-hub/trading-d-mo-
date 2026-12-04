@@ -243,21 +243,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T01:20+00:00",
-   "marche": "AUDJPY",
-   "nom": "Dollar australien / Yen",
-   "prix": 106.538,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de tendance claire sur le graphique de 4 h."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T01:25+00:00",
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
@@ -1132,6 +1117,21 @@
    "marche": "AUDJPY",
    "nom": "Dollar australien / Yen",
    "prix": 105.911,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de tendance claire sur le graphique de 4 h."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T06:15+00:00",
+   "marche": "AUDJPY",
+   "nom": "Dollar australien / Yen",
+   "prix": 105.944,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
@@ -7503,6 +7503,10 @@
   {
    "quand": "2026-12-04T06:10+00:00",
    "valeur": 75.75
+  },
+  {
+   "quand": "2026-12-04T06:15+00:00",
+   "valeur": 75.75
   }
  ],
  "valeur": 75.75,
@@ -7511,7 +7515,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T06:10+00:00",
+ "mis_a_jour": "2026-12-04T06:15+00:00",
  "erreur_calendrier": null,
  "nom": "Tendance 4 h, stop serré · Dollar australien / Yen",
  "regle": "Dollar australien / Yen seulement. Tendance de 4 h, stop réglé sur la taille des bougies, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
