@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 103.77,
- "positions": [],
+ "positions": [
+  {
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "sens": "ACHAT",
+   "entree": 1.29945,
+   "stop": 1.29705,
+   "objectif": 1.30424,
+   "unites": 1000,
+   "risque": 2.21,
+   "marge": 39.97,
+   "reel": true,
+   "ouvert_le": "2026-12-04T14:50+00:00",
+   "t_entree": 1796395772,
+   "t_reel": 1796395822
+  }
+ ],
  "historique": [
   {
    "marche": "GBPUSD",
@@ -245,21 +261,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T09:55+00:00",
-   "marche": "GBPUSD",
-   "nom": "Livre / Dollar",
-   "prix": 1.29244,
-   "jour": "BAISSIER",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T10:00+00:00",
    "marche": "GBPUSD",
@@ -1196,6 +1197,19 @@
    "raisons": [
     "Annonce rouge USD (NFP, chômage, salaires) 13h30 UTC, fenêtre 30 min"
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T14:50+00:00",
+   "marche": "GBPUSD",
+   "nom": "Livre / Dollar",
+   "prix": 1.29926,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7979,15 +7993,19 @@
   {
    "quand": "2026-12-04T14:45+00:00",
    "valeur": 103.77
+  },
+  {
+   "quand": "2026-12-04T14:50+00:00",
+   "valeur": 103.59
   }
  ],
- "valeur": 103.77,
+ "valeur": 103.59,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T14:45+00:00",
+ "mis_a_jour": "2026-12-04T14:50+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Livre / Dollar",
  "regle": "Livre / Dollar seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

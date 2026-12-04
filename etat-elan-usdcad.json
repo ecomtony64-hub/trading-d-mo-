@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 92.25,
- "positions": [],
+ "positions": [
+  {
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "sens": "VENTE",
+   "entree": 1.41924,
+   "stop": 1.42275,
+   "objectif": 1.41223,
+   "unites": 1000,
+   "risque": 2.28,
+   "marge": 30.77,
+   "reel": true,
+   "ouvert_le": "2026-12-04T14:50+00:00",
+   "t_entree": 1796395800,
+   "t_reel": 1796395805
+  }
+ ],
  "historique": [
   {
    "marche": "USDCAD",
@@ -104,21 +120,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T09:55+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.42844,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T10:00+00:00",
    "marche": "USDCAD",
@@ -1073,6 +1074,19 @@
    "raisons": [
     "Annonce rouge CAD+USD (emploi Canada, NFP) 13h30 UTC"
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T14:50+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.41929,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7856,15 +7870,19 @@
   {
    "quand": "2026-12-04T14:45+00:00",
    "valeur": 92.25
+  },
+  {
+   "quand": "2026-12-04T14:50+00:00",
+   "valeur": 92.09
   }
  ],
- "valeur": 92.25,
+ "valeur": 92.09,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T14:45+00:00",
+ "mis_a_jour": "2026-12-04T14:50+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Dollar / Dollar canadien (risque fort)",
  "regle": "Dollar / Dollar canadien seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
