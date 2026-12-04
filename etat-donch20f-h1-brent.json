@@ -206,21 +206,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T05:40+00:00",
-   "marche": "BRENT",
-   "nom": "Pétrole Brent",
-   "prix": 89.18,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T05:45+00:00",
    "marche": "BRENT",
    "nom": "Pétrole Brent",
@@ -1108,6 +1093,21 @@
    "marche": "BRENT",
    "nom": "Pétrole Brent",
    "prix": 90.89,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T10:35+00:00",
+   "marche": "BRENT",
+   "nom": "Pétrole Brent",
+   "prix": 90.96,
    "jour": "HAUSSIER",
    "h4": "HAUSSIER",
    "h1": "RANGE",
@@ -7691,6 +7691,10 @@
   {
    "quand": "2026-12-04T10:30+00:00",
    "valeur": 99.29
+  },
+  {
+   "quand": "2026-12-04T10:35+00:00",
+   "valeur": 99.29
   }
  ],
  "valeur": 99.29,
@@ -7699,7 +7703,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T10:30+00:00",
+ "mis_a_jour": "2026-12-04T10:35+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Pétrole Brent",
  "regle": "Pétrole Brent seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
