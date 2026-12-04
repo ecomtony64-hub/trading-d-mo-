@@ -180,21 +180,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T00:25+00:00",
-   "marche": "GBPJPY",
-   "nom": "Livre / Yen",
-   "prix": 208.539,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T00:30+00:00",
    "marche": "GBPJPY",
    "nom": "Livre / Yen",
@@ -1066,6 +1051,21 @@
   },
   {
    "quand": "2026-12-04T05:15+00:00",
+   "marche": "GBPJPY",
+   "nom": "Livre / Yen",
+   "prix": 208.314,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Le prix n'a pas assez bougé depuis 24 h (moins de 0,3 %)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T05:20+00:00",
    "marche": "GBPJPY",
    "nom": "Livre / Yen",
    "prix": 208.314,
@@ -7396,6 +7396,10 @@
   {
    "quand": "2026-12-04T05:15+00:00",
    "valeur": 107.56
+  },
+  {
+   "quand": "2026-12-04T05:20+00:00",
+   "valeur": 107.56
   }
  ],
  "valeur": 107.56,
@@ -7404,7 +7408,7 @@
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T05:15+00:00",
+ "mis_a_jour": "2026-12-04T05:20+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · Livre / Yen (risque fort)",
  "regle": "Livre / Yen seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
