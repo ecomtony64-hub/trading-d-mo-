@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 91.89,
+ "capital": 90.37,
  "positions": [
   {
    "marche": "XRP",
@@ -21,16 +21,16 @@
    "marche": "XRP",
    "nom": "XRP (Ripple)",
    "sens": "VENTE",
-   "entree": 0.8115,
-   "stop": 0.8305,
-   "objectif": 0.7733,
+   "entree": 0.8239,
+   "stop": 0.8447,
+   "objectif": 0.7824,
    "unites": 80,
-   "risque": 1.41,
-   "marge": 30.07,
+   "risque": 1.54,
+   "marge": 30.52,
    "reel": true,
-   "ouvert_le": "2026-12-04T10:15+00:00",
-   "t_entree": 1796379322,
-   "t_reel": 1796379343
+   "ouvert_le": "2026-12-04T10:30+00:00",
+   "t_entree": 1796380224,
+   "t_reel": 1796380243
   }
  ],
  "historique": [
@@ -689,24 +689,29 @@
    "ferme_le": "2026-12-04T10:10+00:00",
    "frais_nuit": 0.0,
    "resultat": 3.3
+  },
+  {
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "sens": "VENTE",
+   "entree": 0.8115,
+   "stop": 0.8305,
+   "objectif": 0.7733,
+   "unites": 80,
+   "risque": 1.41,
+   "marge": 30.07,
+   "reel": true,
+   "ouvert_le": "2026-12-04T10:15+00:00",
+   "t_entree": 1796379322,
+   "t_reel": 1796379343,
+   "sortie": 0.832,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T10:25+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.52
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T05:35+00:00",
-   "marche": "XRP",
-   "nom": "XRP (Ripple)",
-   "prix": 0.8402,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 4 h."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T05:40+00:00",
    "marche": "XRP",
@@ -1588,6 +1593,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T10:30+00:00",
+   "marche": "XRP",
+   "nom": "XRP (Ripple)",
+   "prix": 0.8247,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -8159,15 +8177,19 @@
   {
    "quand": "2026-12-04T10:25+00:00",
    "valeur": 93.1
+  },
+  {
+   "quand": "2026-12-04T10:30+00:00",
+   "valeur": 92.11
   }
  ],
- "valeur": 93.1,
+ "valeur": 92.11,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T10:25+00:00",
+ "mis_a_jour": "2026-12-04T10:30+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · XRP (Ripple)",
  "regle": "XRP (Ripple) seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"

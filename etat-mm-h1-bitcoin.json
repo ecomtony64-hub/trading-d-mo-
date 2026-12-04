@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 101.19,
+ "capital": 99.99,
  "positions": [
   {
    "marche": "BITCOIN",
@@ -21,16 +21,16 @@
    "marche": "BITCOIN",
    "nom": "Bitcoin",
    "sens": "VENTE",
-   "entree": 50412.0,
-   "stop": 51688.0,
-   "objectif": 47861.0,
+   "entree": 51546.0,
+   "stop": 52952.0,
+   "objectif": 48733.0,
    "unites": 0.001,
-   "risque": 1.18,
-   "marge": 23.33,
+   "risque": 1.3,
+   "marge": 23.85,
    "reel": true,
-   "ouvert_le": "2026-12-04T10:05+00:00",
-   "t_entree": 1796378722,
-   "t_reel": 1796378742
+   "ouvert_le": "2026-12-04T10:30+00:00",
+   "t_entree": 1796380223,
+   "t_reel": 1796380242
   }
  ],
  "historique": [
@@ -510,24 +510,29 @@
    "ferme_le": "2026-12-03T14:05+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.42
+  },
+  {
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "sens": "VENTE",
+   "entree": 50412.0,
+   "stop": 51688.0,
+   "objectif": 47861.0,
+   "unites": 0.001,
+   "risque": 1.18,
+   "marge": 23.33,
+   "reel": true,
+   "ouvert_le": "2026-12-04T10:05+00:00",
+   "t_entree": 1796378722,
+   "t_reel": 1796378742,
+   "sortie": 51713.0,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T10:25+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -1.2
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T05:35+00:00",
-   "marche": "BITCOIN",
-   "nom": "Bitcoin",
-   "prix": 51487.0,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Stop trop loin du prix (plus de 3 %)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T05:40+00:00",
    "marche": "BITCOIN",
@@ -1407,6 +1412,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T10:30+00:00",
+   "marche": "BITCOIN",
+   "nom": "Bitcoin",
+   "prix": 51558.0,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "BAISSIER",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7978,15 +7996,19 @@
   {
    "quand": "2026-12-04T10:25+00:00",
    "valeur": 100.63
+  },
+  {
+   "quand": "2026-12-04T10:30+00:00",
+   "valeur": 99.99
   }
  ],
- "valeur": 100.63,
+ "valeur": 99.99,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T10:25+00:00",
+ "mis_a_jour": "2026-12-04T10:30+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Bitcoin",
  "regle": "Bitcoin seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
