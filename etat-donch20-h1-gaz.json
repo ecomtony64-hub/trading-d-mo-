@@ -262,21 +262,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T10:50+00:00",
-   "marche": "GAZ",
-   "nom": "Gaz naturel",
-   "prix": 3.655,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T10:55+00:00",
    "marche": "GAZ",
    "nom": "Gaz naturel",
@@ -1187,6 +1172,21 @@
    "marche": "GAZ",
    "nom": "Gaz naturel",
    "prix": 3.648,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T15:45+00:00",
+   "marche": "GAZ",
+   "nom": "Gaz naturel",
+   "prix": 3.645,
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -8022,15 +8022,19 @@
   {
    "quand": "2026-12-04T15:40+00:00",
    "valeur": 76.67
+  },
+  {
+   "quand": "2026-12-04T15:45+00:00",
+   "valeur": 76.42
   }
  ],
- "valeur": 76.67,
+ "valeur": 76.42,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T15:40+00:00",
+ "mis_a_jour": "2026-12-04T15:45+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Gaz naturel",
  "regle": "Gaz naturel seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"

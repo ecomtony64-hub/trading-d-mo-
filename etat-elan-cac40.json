@@ -131,21 +131,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T10:50+00:00",
-   "marche": "CAC40",
-   "nom": "CAC 40 (France)",
-   "prix": 8374.3,
-   "jour": "HAUSSIER",
-   "h4": "RANGE",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 41.87 € de garantie pour cette position."
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T10:55+00:00",
    "marche": "CAC40",
    "nom": "CAC 40 (France)",
@@ -1023,6 +1008,21 @@
    "jour": "HAUSSIER",
    "h4": "RANGE",
    "h1": "HAUSSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Compte trop petit : le courtier demanderait 41.86 € de garantie pour cette position."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T15:45+00:00",
+   "marche": "CAC40",
+   "nom": "CAC 40 (France)",
+   "prix": 8371.4,
+   "jour": "HAUSSIER",
+   "h4": "RANGE",
+   "h1": "RANGE",
    "verdict": "PAS DE TRADE",
    "sens": null,
    "raisons": [
@@ -7855,15 +7855,19 @@
   {
    "quand": "2026-12-04T15:40+00:00",
    "valeur": 129.83
+  },
+  {
+   "quand": "2026-12-04T15:45+00:00",
+   "valeur": 129.63
   }
  ],
- "valeur": 129.83,
+ "valeur": 129.63,
  "news": "",
  "methode": "elan",
  "ratio": 2.0,
  "risque_vise": 8.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T15:40+00:00",
+ "mis_a_jour": "2026-12-04T15:45+00:00",
  "erreur_calendrier": null,
  "nom": "Élan 24 h · CAC 40 (France) (risque fort)",
  "regle": "CAC 40 (France) seulement. Le prix a bougé de plus de 0,3 % sur les 24 dernières bougies d'1 h, on suit le mouvement, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade"
