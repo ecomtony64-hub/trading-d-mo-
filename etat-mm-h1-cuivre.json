@@ -1,6 +1,6 @@
 {
  "capital_depart": 100.0,
- "capital": 88.57,
+ "capital": 85.75,
  "positions": [
   {
    "marche": "CUIVRE",
@@ -16,21 +16,6 @@
    "ouvert_le": "2026-12-02T17:25+00:00",
    "t_entree": 1796231710,
    "t_reel": 1796232327
-  },
-  {
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "sens": "ACHAT",
-   "entree": 5.6712,
-   "stop": 5.6239,
-   "objectif": 5.766,
-   "unites": 60,
-   "risque": 2.63,
-   "marge": 31.41,
-   "reel": true,
-   "ouvert_le": "2026-12-03T15:30+00:00",
-   "t_entree": 1796311213,
-   "t_reel": 1796311833
   }
  ],
  "historique": [
@@ -273,24 +258,29 @@
    "ferme_le": "2026-12-03T11:35+00:00",
    "frais_nuit": 0.0,
    "resultat": -2.86
+  },
+  {
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "sens": "ACHAT",
+   "entree": 5.6712,
+   "stop": 5.6239,
+   "objectif": 5.766,
+   "unites": 60,
+   "risque": 2.63,
+   "marge": 31.41,
+   "reel": true,
+   "ouvert_le": "2026-12-03T15:30+00:00",
+   "t_entree": 1796311213,
+   "t_reel": 1796311833,
+   "sortie": 5.6213999999999995,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T02:35+00:00",
+   "frais_nuit": 0.06,
+   "resultat": -2.82
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-03T21:55+00:00",
-   "marche": "CUIVRE",
-   "nom": "Cuivre",
-   "prix": 5.682,
-   "jour": "BAISSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 31.51 € de garantie pour cette position."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-03T22:00+00:00",
    "marche": "CUIVRE",
@@ -1166,6 +1156,21 @@
    "marche": "CUIVRE",
    "nom": "Cuivre",
    "prix": 5.6375,
+   "jour": "BAISSIER",
+   "h4": "RANGE",
+   "h1": "BAISSIER",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T02:50+00:00",
+   "marche": "CUIVRE",
+   "nom": "Cuivre",
+   "prix": 5.6215,
    "jour": "BAISSIER",
    "h4": "RANGE",
    "h1": "BAISSIER",
@@ -7373,15 +7378,19 @@
   {
    "quand": "2026-12-04T02:45+00:00",
    "valeur": 85.57
+  },
+  {
+   "quand": "2026-12-04T02:50+00:00",
+   "valeur": 83.8
   }
  ],
- "valeur": 85.57,
+ "valeur": 83.8,
  "news": "",
  "methode": "mm_h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T02:45+00:00",
+ "mis_a_jour": "2026-12-04T02:50+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Cuivre",
  "regle": "Cuivre seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
