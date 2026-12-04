@@ -46,6 +46,21 @@
    "ouvert_le": "2026-12-04T17:00+00:00",
    "t_entree": 1796403001,
    "t_reel": 1796403602
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3804.8,
+   "stop": 3770.3,
+   "objectif": 3873.6,
+   "unites": 0.31,
+   "risque": 9.85,
+   "marge": 54.43,
+   "reel": true,
+   "ouvert_le": "2026-12-04T20:00+00:00",
+   "t_entree": 1796413800,
+   "t_reel": 1796414402
   }
  ],
  "historique": [
@@ -664,21 +679,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T15:05+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3756.8,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Un trade a été ouvert sur ce marché il y a moins de 1 h."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T15:10+00:00",
    "marche": "OR",
@@ -1568,6 +1568,19 @@
    "raisons": [
     "Pas de signal : le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h (attendu)."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T20:00+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3804.3,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -9763,16 +9776,20 @@
   {
    "quand": "2026-12-04T19:55+00:00",
    "valeur": 154.5
+  },
+  {
+   "quand": "2026-12-04T20:00+00:00",
+   "valeur": 150.59
   }
  ],
  "risque_trade": 10.0,
- "valeur": 154.5,
+ "valeur": 150.59,
  "news": "",
  "methode": "c:donch10-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T19:55+00:00",
+ "mis_a_jour": "2026-12-04T20:00+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Cassure 10 bougies 1 h (risque max)",
  "regle": "Or seulement. Le prix casse le plus haut ou le plus bas des 10 dernières bougies sur 1 h, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
