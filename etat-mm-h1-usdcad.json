@@ -345,21 +345,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T10:10+00:00",
-   "marche": "USDCAD",
-   "nom": "Dollar / Dollar canadien",
-   "prix": 1.4284,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Compte trop petit : le courtier demanderait 30.86 € de garantie pour cette position."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
-  {
    "quand": "2026-12-04T10:15+00:00",
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
@@ -1315,6 +1300,21 @@
    "marche": "USDCAD",
    "nom": "Dollar / Dollar canadien",
    "prix": 1.4195,
+   "jour": "RANGE",
+   "h4": "RANGE",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Les moyennes du graphique d'1 h ne donnent pas de direction nette."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T15:05+00:00",
+   "marche": "USDCAD",
+   "nom": "Dollar / Dollar canadien",
+   "prix": 1.42047,
    "jour": "RANGE",
    "h4": "RANGE",
    "h1": "RANGE",
@@ -8118,6 +8118,10 @@
   {
    "quand": "2026-12-04T15:00+00:00",
    "valeur": 85.42
+  },
+  {
+   "quand": "2026-12-04T15:05+00:00",
+   "valeur": 85.42
   }
  ],
  "valeur": 85.42,
@@ -8126,7 +8130,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T15:00+00:00",
+ "mis_a_jour": "2026-12-04T15:05+00:00",
  "erreur_calendrier": null,
  "nom": "Moyennes 1 h · Dollar / Dollar canadien",
  "regle": "Dollar / Dollar canadien seulement. Moyenne courte au-dessus ou en dessous de la moyenne longue, sur 1 h, objectif 2 fois le risque, mise forte : jusqu'à 8 % du compte risqué par trade ; environ 30 € de garantie par trade, pause sous 50 €"
