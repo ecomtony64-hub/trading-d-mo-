@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 96.89,
+ "capital": 98.43,
  "positions": [
   {
    "marche": "AUDUSD",
    "nom": "Dollar australien / Dollar",
    "sens": "VENTE",
-   "entree": 0.66046,
-   "stop": 0.6613,
-   "objectif": 0.65879,
+   "entree": 0.65859,
+   "stop": 0.65962,
+   "objectif": 0.65654,
    "unites": 1000,
-   "risque": 0.77,
-   "marge": 30.53,
+   "risque": 0.95,
+   "marge": 30.46,
    "reel": true,
-   "ouvert_le": "2026-12-04T05:05+00:00",
-   "t_entree": 1796360613,
-   "t_reel": 1796360718
+   "ouvert_le": "2026-12-04T06:00+00:00",
+   "t_entree": 1796363974,
+   "t_reel": 1796364018
   }
  ],
  "historique": [
@@ -218,24 +218,29 @@
    "ferme_le": "2026-12-03T15:25+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.09
+  },
+  {
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "sens": "VENTE",
+   "entree": 0.66046,
+   "stop": 0.6613,
+   "objectif": 0.65879,
+   "unites": 1000,
+   "risque": 0.77,
+   "marge": 30.53,
+   "reel": true,
+   "ouvert_le": "2026-12-04T05:05+00:00",
+   "t_entree": 1796360613,
+   "t_reel": 1796360718,
+   "sortie": 0.65879,
+   "motif": "Objectif atteint",
+   "ferme_le": "2026-12-04T05:59+00:00",
+   "frais_nuit": 0.0,
+   "resultat": 1.54
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T01:05+00:00",
-   "marche": "AUDUSD",
-   "nom": "Dollar australien / Dollar",
-   "prix": 0.66203,
-   "jour": "RANGE",
-   "h4": "BAISSIER",
-   "h1": "HAUSSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T01:10+00:00",
    "marche": "AUDUSD",
@@ -1117,6 +1122,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T06:00+00:00",
+   "marche": "AUDUSD",
+   "nom": "Dollar australien / Dollar",
+   "prix": 0.65863,
+   "jour": "RANGE",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "VENTE",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -7468,15 +7486,19 @@
   {
    "quand": "2026-12-04T05:55+00:00",
    "valeur": 98.12
+  },
+  {
+   "quand": "2026-12-04T06:00+00:00",
+   "valeur": 98.25
   }
  ],
- "valeur": 98.12,
+ "valeur": 98.25,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T05:55+00:00",
+ "mis_a_jour": "2026-12-04T06:00+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Dollar australien / Dollar",
  "regle": "Dollar australien / Dollar seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
