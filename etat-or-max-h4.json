@@ -1,7 +1,23 @@
 {
  "capital_depart": 100.0,
  "capital": 19.39,
- "positions": [],
+ "positions": [
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3668.4,
+   "stop": 3662.9,
+   "objectif": 3679.6,
+   "unites": 1.94,
+   "risque": 9.96,
+   "marge": 329.25,
+   "reel": true,
+   "ouvert_le": "2026-12-04T07:20+00:00",
+   "t_entree": 1796368199,
+   "t_reel": 1796368803
+  }
+ ],
  "historique": [
   {
    "marche": "OR",
@@ -797,21 +813,6 @@
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T02:25+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3750.7,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Déjà 4 trade(s) ouvert(s) sur ce compte."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T02:30+00:00",
    "marche": "OR",
@@ -1695,6 +1696,19 @@
    "raisons": [
     "Impossible de placer un stop logique."
    ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T07:20+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3668.0,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
  ],
@@ -9274,16 +9288,20 @@
   {
    "quand": "2026-12-04T07:15+00:00",
    "valeur": 19.39
+  },
+  {
+   "quand": "2026-12-04T07:20+00:00",
+   "valeur": 18.67
   }
  ],
  "risque_trade": 10.0,
- "valeur": 19.39,
+ "valeur": 18.67,
  "news": "",
  "methode": "h4",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T07:15+00:00",
+ "mis_a_jour": "2026-12-04T07:20+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Tendance 4 h (risque max)",
  "regle": "Or seulement. Tendance du graphique de 4 h seul, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
