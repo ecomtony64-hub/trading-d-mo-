@@ -1,21 +1,21 @@
 {
  "capital_depart": 100.0,
- "capital": 87.14,
+ "capital": 86.24,
  "positions": [
   {
    "marche": "EURGBP",
    "nom": "Euro / Livre",
    "sens": "ACHAT",
-   "entree": 0.83559,
-   "stop": 0.83491,
-   "objectif": 0.83693,
+   "entree": 0.83513,
+   "stop": 0.83435,
+   "objectif": 0.83668,
    "unites": 1000,
-   "risque": 0.81,
+   "risque": 0.93,
    "marge": 33.33,
    "reel": true,
-   "ouvert_le": "2026-12-04T09:00+00:00",
-   "t_entree": 1796374810,
-   "t_reel": 1796374835
+   "ouvert_le": "2026-12-04T10:40+00:00",
+   "t_entree": 1796380810,
+   "t_reel": 1796380835
   }
  ],
  "historique": [
@@ -258,24 +258,29 @@
    "ferme_le": "2026-12-03T13:40+00:00",
    "frais_nuit": 0.0,
    "resultat": -1.17
+  },
+  {
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "sens": "ACHAT",
+   "entree": 0.83559,
+   "stop": 0.83491,
+   "objectif": 0.83693,
+   "unites": 1000,
+   "risque": 0.81,
+   "marge": 33.33,
+   "reel": true,
+   "ouvert_le": "2026-12-04T09:00+00:00",
+   "t_entree": 1796374810,
+   "t_reel": 1796374835,
+   "sortie": 0.834835,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T10:35+00:00",
+   "frais_nuit": 0.0,
+   "resultat": -0.9
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T05:45+00:00",
-   "marche": "EURGBP",
-   "nom": "Euro / Livre",
-   "prix": 0.83478,
-   "jour": "HAUSSIER",
-   "h4": "HAUSSIER",
-   "h1": "BAISSIER",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h (attendu)."
-   ],
-   "alerte": null
-  },
   {
    "quand": "2026-12-04T05:50+00:00",
    "marche": "EURGBP",
@@ -1157,6 +1162,19 @@
    "raisons": [
     "Un trade a été ouvert sur ce marché il y a moins de 4 h."
    ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T10:40+00:00",
+   "marche": "EURGBP",
+   "nom": "Euro / Livre",
+   "prix": 0.83494,
+   "jour": "HAUSSIER",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "TRADE",
+   "sens": "ACHAT",
+   "raisons": [],
    "alerte": null
   }
  ],
@@ -7736,15 +7754,19 @@
   {
    "quand": "2026-12-04T10:35+00:00",
    "valeur": 86.79
+  },
+  {
+   "quand": "2026-12-04T10:40+00:00",
+   "valeur": 86.01
   }
  ],
- "valeur": 86.79,
+ "valeur": 86.01,
  "news": "",
  "methode": "c:donch20-h1",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T10:35+00:00",
+ "mis_a_jour": "2026-12-04T10:40+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 bougies 1 h · Euro / Livre",
  "regle": "Euro / Livre seulement. Le prix casse le plus haut ou le plus bas des 20 dernières bougies sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
