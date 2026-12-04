@@ -345,25 +345,6 @@
  ],
  "analyses": [
   {
-   "quand": "2026-12-04T13:35+00:00",
-   "marche": "NZDUSD",
-   "nom": "Dollar néo-zélandais / Dollar",
-   "prix": 0.53923,
-   "jour": "BAISSIER",
-   "h4": "RANGE",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu).",
-    "Annonce importante trop proche : Average Hourly Earnings m/m (USD).",
-    "Annonce importante trop proche : Non-Farm Employment Change (USD).",
-    "Annonce importante trop proche : Unemployment Rate (USD).",
-    "Annonce rouge NFP + chomage US 13h30 UTC (14h30 Paris)"
-   ],
-   "alerte": null
-  },
-  {
    "quand": "2026-12-04T13:40+00:00",
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
@@ -1264,6 +1245,21 @@
    "marche": "NZDUSD",
    "nom": "Dollar néo-zélandais / Dollar",
    "prix": 0.53821,
+   "jour": "BAISSIER",
+   "h4": "BAISSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Pas de signal : cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h (attendu)."
+   ],
+   "alerte": null
+  },
+  {
+   "quand": "2026-12-04T18:30+00:00",
+   "marche": "NZDUSD",
+   "nom": "Dollar néo-zélandais / Dollar",
+   "prix": 0.5381,
    "jour": "BAISSIER",
    "h4": "BAISSIER",
    "h1": "RANGE",
@@ -8235,6 +8231,10 @@
   {
    "quand": "2026-12-04T18:26+00:00",
    "valeur": 91.85
+  },
+  {
+   "quand": "2026-12-04T18:30+00:00",
+   "valeur": 91.85
   }
  ],
  "valeur": 91.85,
@@ -8243,7 +8243,7 @@
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T18:26+00:00",
+ "mis_a_jour": "2026-12-04T18:30+00:00",
  "erreur_calendrier": null,
  "nom": "Cassure 20 + moyenne 200 1 h · Dollar néo-zélandais / Dollar",
  "regle": "Dollar néo-zélandais / Dollar seulement. Cassure des 20 dernières bougies dans le sens de la moyenne 200 sur 1 h, objectif 2 fois le risque ; environ 30 € de garantie par trade, pause sous 50 €"
