@@ -1,68 +1,7 @@
 {
  "capital_depart": 100.0,
- "capital": 57.38,
- "positions": [
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "ACHAT",
-   "entree": 3712.8,
-   "stop": 3662.9,
-   "objectif": 3812.5,
-   "unites": 0.21,
-   "risque": 9.66,
-   "marge": 35.96,
-   "reel": true,
-   "ouvert_le": "2026-12-03T10:05+00:00",
-   "t_entree": 1796291697,
-   "t_reel": 1796292302
-  },
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "ACHAT",
-   "entree": 3763.3,
-   "stop": 3662.9,
-   "objectif": 3964.2,
-   "unites": 0.1,
-   "risque": 9.27,
-   "marge": 17.36,
-   "reel": true,
-   "ouvert_le": "2026-12-03T11:05+00:00",
-   "t_entree": 1796295298,
-   "t_reel": 1796295902
-  },
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "ACHAT",
-   "entree": 3764.1,
-   "stop": 3662.9,
-   "objectif": 3966.7,
-   "unites": 0.1,
-   "risque": 9.35,
-   "marge": 17.37,
-   "reel": true,
-   "ouvert_le": "2026-12-03T12:10+00:00",
-   "t_entree": 1796299197,
-   "t_reel": 1796299802
-  },
-  {
-   "marche": "OR",
-   "nom": "Or",
-   "sens": "ACHAT",
-   "entree": 3775.3,
-   "stop": 3662.9,
-   "objectif": 4000.2,
-   "unites": 0.09,
-   "risque": 9.36,
-   "marge": 15.71,
-   "reel": true,
-   "ouvert_le": "2026-12-03T14:10+00:00",
-   "t_entree": 1796306401,
-   "t_reel": 1796307003
-  }
- ],
+ "capital": 19.39,
+ "positions": [],
  "historique": [
   {
    "marche": "OR",
@@ -775,24 +714,89 @@
    "ferme_le": "2026-12-03T10:00+00:00",
    "frais_nuit": 0.0,
    "resultat": 19.77
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3712.8,
+   "stop": 3662.9,
+   "objectif": 3812.5,
+   "unites": 0.21,
+   "risque": 9.66,
+   "marge": 35.96,
+   "reel": true,
+   "ouvert_le": "2026-12-03T10:05+00:00",
+   "t_entree": 1796291697,
+   "t_reel": 1796292302,
+   "sortie": 3662.7000000000003,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T07:00+00:00",
+   "frais_nuit": 0.08,
+   "resultat": -9.81
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3763.3,
+   "stop": 3662.9,
+   "objectif": 3964.2,
+   "unites": 0.1,
+   "risque": 9.27,
+   "marge": 17.36,
+   "reel": true,
+   "ouvert_le": "2026-12-03T11:05+00:00",
+   "t_entree": 1796295298,
+   "t_reel": 1796295902,
+   "sortie": 3662.7000000000003,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T07:00+00:00",
+   "frais_nuit": 0.04,
+   "resultat": -9.35
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3764.1,
+   "stop": 3662.9,
+   "objectif": 3966.7,
+   "unites": 0.1,
+   "risque": 9.35,
+   "marge": 17.37,
+   "reel": true,
+   "ouvert_le": "2026-12-03T12:10+00:00",
+   "t_entree": 1796299197,
+   "t_reel": 1796299802,
+   "sortie": 3662.7000000000003,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T07:00+00:00",
+   "frais_nuit": 0.04,
+   "resultat": -9.42
+  },
+  {
+   "marche": "OR",
+   "nom": "Or",
+   "sens": "ACHAT",
+   "entree": 3775.3,
+   "stop": 3662.9,
+   "objectif": 4000.2,
+   "unites": 0.09,
+   "risque": 9.36,
+   "marge": 15.71,
+   "reel": true,
+   "ouvert_le": "2026-12-03T14:10+00:00",
+   "t_entree": 1796306401,
+   "t_reel": 1796307003,
+   "sortie": 3662.7000000000003,
+   "motif": "Stop touché",
+   "ferme_le": "2026-12-04T07:00+00:00",
+   "frais_nuit": 0.03,
+   "resultat": -9.41
   }
  ],
  "analyses": [
-  {
-   "quand": "2026-12-04T02:20+00:00",
-   "marche": "OR",
-   "nom": "Or",
-   "prix": 3749.7,
-   "jour": "RANGE",
-   "h4": "HAUSSIER",
-   "h1": "RANGE",
-   "verdict": "PAS DE TRADE",
-   "sens": null,
-   "raisons": [
-    "Déjà 4 trade(s) ouvert(s) sur ce compte."
-   ],
-   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
-  },
   {
    "quand": "2026-12-04T02:25+00:00",
    "marche": "OR",
@@ -1675,6 +1679,21 @@
    "sens": null,
    "raisons": [
     "Déjà 4 trade(s) ouvert(s) sur ce compte."
+   ],
+   "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
+  },
+  {
+   "quand": "2026-12-04T07:15+00:00",
+   "marche": "OR",
+   "nom": "Or",
+   "prix": 3661.4,
+   "jour": "RANGE",
+   "h4": "HAUSSIER",
+   "h1": "RANGE",
+   "verdict": "PAS DE TRADE",
+   "sens": null,
+   "raisons": [
+    "Impossible de placer un stop logique."
    ],
    "alerte": "Non-Farm Employment Change le 04/12 à 13:30 UTC"
   }
@@ -9251,16 +9270,20 @@
   {
    "quand": "2026-12-04T07:10+00:00",
    "valeur": 21.62
+  },
+  {
+   "quand": "2026-12-04T07:15+00:00",
+   "valeur": 19.39
   }
  ],
  "risque_trade": 10.0,
- "valeur": 21.62,
+ "valeur": 19.39,
  "news": "",
  "methode": "h4",
  "ratio": 2.0,
  "risque_vise": 1.0,
  "conditions": "réelles",
- "mis_a_jour": "2026-12-04T07:10+00:00",
+ "mis_a_jour": "2026-12-04T07:15+00:00",
  "erreur_calendrier": null,
  "nom": "Or · Tendance 4 h (risque max)",
  "regle": "Or seulement. Tendance du graphique de 4 h seul, objectif 2 fois le risque ; risque 10 € par trade (10 % des 100 € de départ), sans aucun blocage : continue même sous 0 € ; 4 trades ouverts au plus"
